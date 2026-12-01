@@ -9561,5 +9561,179 @@
                 "distractors": ["go", "goes", "went"]
             }
         ]
+    },
+
+    {
+        "title": "🧠 건망증 & 물건 찾기 (Forgetfulness & Losing Things)",
+        "type":"기초회화",
+        "date": "2026-12-01",
+        "questions": [
+            {
+                "ko": "나 분명히 여기 뒀는데 내 휴대폰 어디 갔지?",
+                "en": "I could've sworn I left my phone right here.",
+                "distractors": ["leave", "leaves", "leaving"]
+            },
+            {
+                "ko": "아, 깜빡하고 현관문 잠갔는지 기억이 안 나.",
+                "en": "I completely blanked on whether I locked the front door.",
+                "distractors": ["blank", "blanks", "blanking"]
+            },
+            {
+                "ko": "너한테 무슨 말 하려고 했는데 방금 까먹었어.",
+                "en": "I was going to tell you something, but it just slipped my mind.",
+                "distractors": ["slip", "slips", "slipping"]
+            },
+            {
+                "ko": "입안에서만 맴돌고 그 사람 이름이 생각이 안 나네.",
+                "en": "His name is on the tip of my tongue, I just can't remember it.",
+                "distractors": ["remembers", "remembered", "remembering"]
+            },
+            {
+                "ko": "정신이 하나도 없어서 지갑을 집에 두고 나왔어.",
+                "en": "I was so distracted that I left my wallet at home.",
+                "distractors": ["leave", "leaves", "leaving"]
+            },
+            {
+                "ko": "어제부터 차 키를 찾고 있는데 도무지 안 보이네.",
+                "en": "I've been looking for my car keys since yesterday, and they're nowhere to be found.",
+                "distractors": ["look", "looks", "looked"]
+            },
+            {
+                "ko": "내가 뭘 가지러 방에 들어왔는지 까먹어버렸어.",
+                "en": "I walked into this room and forgot what I came in here for.",
+                "distractors": ["forget", "forgets", "forgetting"]
+            },
+            {
+                "ko": "마지막으로 그거 본 게 어디였는지 천천히 떠올려 봐.",
+                "en": "Try to slowly retrace your steps and think about where you last saw it.",
+                "distractors": ["retraces", "retraced", "retracing"]
+            },
+            {
+                "ko": "바보같이 선글라스 머리에 쓰고 계속 찾고 있었네.",
+                "en": "I was looking everywhere for my sunglasses like an idiot, and they were on my head the whole time.",
+                "distractors": ["look", "looks", "looked"]
+            },
+            {
+                "ko": "요즘 기억력이 너무 나빠져서 뭐든 꼭 메모해 둬야 해.",
+                "en": "My memory is getting so bad lately that I have to make sure to write everything down.",
+                "distractors": ["get", "gets", "got"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 이 정도로 / 이렇게나 (this much)",
+        "type":"문장반복",
+        "date": "2026-12-01",
+        "questions": [
+            {
+                "ko": "그 프로젝트가 이렇게나 많은 시간이 걸릴 줄은 몰랐어.",
+                "en": "I didn't know that the project would take this much time.",
+                "distractors": ["takes", "took", "taking"]
+            },
+            {
+                "ko": "겨울이 시작되기도 전에 눈이 이 정도로 많이 올 줄은 예상 못 했어.",
+                "en": "I didn't expect it to snow this much before winter had even started.",
+                "distractors": ["snows", "snowed", "snowing"]
+            },
+            {
+                "ko": "단순한 작업에 이 정도로 많은 노력을 쏟을 필요는 없어.",
+                "en": "You don't need to put this much effort into a simple task.",
+                "distractors": ["needs", "needed", "needing"]
+            },
+            {
+                "ko": "평일 오후에 커피를 이 정도로 많이 마실 생각은 아니었어.",
+                "en": "I didn't mean to drink this much coffee on a weekday afternoon.",
+                "distractors": ["drinks", "drank", "drinking"]
+            },
+            {
+                "ko": "그 영화가 이렇게나 많은 관심을 받을 줄은 아무도 몰랐어.",
+                "en": "Nobody knew that the movie would get this much attention.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "갑자기 날씨가 추워져서 난방비가 이 정도로 많이 나올 줄은 몰랐어.",
+                "en": "Since the weather suddenly got cold, I didn't know the heating bill would cost this much.",
+                "distractors": ["knows", "knew", "knowing"]
+            },
+            {
+                "ko": "사소한 실수 때문에 이 정도로 스트레스를 받을 필요는 없어.",
+                "en": "You don't have to stress this much over a small mistake.",
+                "distractors": ["stresses", "stressed", "stressing"]
+            },
+            {
+                "ko": "짧은 여행을 가는데 짐을 이렇게나 많이 챙겨야 해?",
+                "en": "Do we really need to pack this much luggage for a short trip?",
+                "distractors": ["packs", "packed", "packing"]
+            },
+            {
+                "ko": "그 새로운 식당을 이 정도로 좋아하게 될 줄은 몰랐어.",
+                "en": "I didn't think I would like that new restaurant this much.",
+                "distractors": ["likes", "liked", "liking"]
+            },
+            {
+                "ko": "주말에 쉬려고 했는데 할 일이 이렇게나 많을 줄은 몰랐어.",
+                "en": "I planned to rest on the weekend, but I didn't know there would be this much work to do.",
+                "distractors": ["plan", "plans", "planning"]
+            }
+        ]
+    },
+
+    {
+        "title": "🛒 다이소 쇼핑 (Impulse Shopping at a Variety Store)",
+        "type":"롤플레잉",
+        "date": "2026-12-01",
+        "questions": [
+            {
+                "ko": "나 진짜 오늘 건전지만 딱 하나 사고 바로 나갈 거야",
+                "en": "I'm really just buying one pack of batteries today and leaving right away.",
+                "distractors": ["buy", "buys", "bought"]
+            },
+            {
+                "ko": "어 잠깐만 이 수납 바구니 우리 집 선반에 딱 맞을 것 같은데",
+                "en": "Oh, wait, this storage basket looks like it would fit my shelf perfectly.",
+                "distractors": ["look", "looked", "looking"]
+            },
+            {
+                "ko": "천 원밖에 안 하는데 안 사면 오히려 손해인 것 같지 않아",
+                "en": "It's only 1,000 won, but doesn't it feel like I'd lose out if I don't buy it?",
+                "distractors": ["feels", "felt", "feeling"]
+            },
+            {
+                "ko": "저기요 혹시 주방용품 코너는 몇 층으로 가야 있나요",
+                "en": "Excuse me, by any chance, which floor do I need to go to for the kitchenware section?",
+                "distractors": ["goes", "went", "going"]
+            },
+            {
+                "ko": "와 요즘 여기서 이런 귀엽고 신박한 것도 다 파네",
+                "en": "Whoa, they even sell cute and clever stuff like this here nowadays.",
+                "distractors": ["sells", "sold", "selling"]
+            },
+            {
+                "ko": "아 처음에 바구니 안 들고 왔는데 팔이 너무 무거워",
+                "en": "Oh, I didn't grab a basket at first, and now my arms are so heavy.",
+                "distractors": ["grabs", "grabbed", "grabbing"]
+            },
+            {
+                "ko": "이거 진짜 필요한 건지 잠깐만 진지하게 고민해 보자",
+                "en": "Let me seriously think for a second about whether I actually need this.",
+                "distractors": ["thinks", "thought", "thinking"]
+            },
+            {
+                "ko": "결국 사려던 건전지는 깜빡하고 엉뚱한 것만 잔뜩 담았네",
+                "en": "In the end, I forgot the batteries I came for and ended up grabbing a bunch of random stuff instead.",
+                "distractors": ["forget", "forgets", "forgetting"]
+            },
+            {
+                "ko": "셀프 계산대 줄이 생각보다 길어서 조금 기다려야겠다",
+                "en": "The self-checkout line is longer than I thought, so I'll have to wait a bit.",
+                "distractors": ["waits", "waited", "waiting"]
+            },
+            {
+                "ko": "분명 천 원만 쓰려고 했는데 벌써 삼만 원이 넘게 나왔어",
+                "en": "I clearly planned to spend only 1,000 won, and it's already over 30,000 won.",
+                "distractors": ["plan", "plans", "planning"]
+            }
+        ]
     }
 ]
