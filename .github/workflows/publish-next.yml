@@ -28,12 +28,12 @@ jobs:
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet -- data.json queue.json; then
+          if git diff --quiet -- site/data.json queue.json; then
             echo "No changes to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json queue.json
+          git add site/data.json queue.json
           git commit -m "$(TZ=Asia/Seoul date +%y%m%d) auto publish"
           git push
