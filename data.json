@@ -9735,5 +9735,179 @@
                 "distractors": ["plan", "plans", "planning"]
             }
         ]
+    },
+
+    {
+        "title": "⏳ 당장 내일이라도 ~할 때가 됐어 (be due for ~ any day now)",
+        "type":"문장반복",
+        "date": "2026-12-03",
+        "questions": [
+            {
+                "ko": "당장 내일이라도 승진할 때가 됐어.",
+                "en": "I am due for a promotion any day now.",
+                "distractors": ["is", "are", "be"]
+            },
+            {
+                "ko": "당장 내일이라도 큰 비가 올 때가 됐어.",
+                "en": "We are due for heavy rain any day now.",
+                "distractors": ["is", "am", "be"]
+            },
+            {
+                "ko": "당장 내일이라도 긴 휴식을 취할 때가 됐어.",
+                "en": "I am due for a long break any day now.",
+                "distractors": ["is", "are", "be"]
+            },
+            {
+                "ko": "그 차는 당장 내일이라도 점검받을 때가 됐어.",
+                "en": "The car is due for a check-up any day now.",
+                "distractors": ["are", "am", "be"]
+            },
+            {
+                "ko": "이 앱은 당장 내일이라도 업데이트가 나올 때가 됐어.",
+                "en": "This app is due for an update any day now.",
+                "distractors": ["are", "am", "be"]
+            },
+            {
+                "ko": "당장 내일이라도 첫눈이 올 때가 됐어.",
+                "en": "We are due for the first snow any day now.",
+                "distractors": ["is", "am", "be"]
+            },
+            {
+                "ko": "당장 내일이라도 머리 자를 때가 됐어.",
+                "en": "I am due for a haircut any day now.",
+                "distractors": ["is", "are", "be"]
+            },
+            {
+                "ko": "당장 내일이라도 좋은 소식이 올 때가 됐어.",
+                "en": "We are due for good news any day now.",
+                "distractors": ["is", "am", "be"]
+            },
+            {
+                "ko": "당장 내일이라도 연봉 인상을 받을 때가 됐어.",
+                "en": "I am due for a raise any day now.",
+                "distractors": ["is", "are", "be"]
+            },
+            {
+                "ko": "당장 내일이라도 큰 변화가 올 때가 됐어.",
+                "en": "We are due for a big change any day now.",
+                "distractors": ["is", "am", "be"]
+            }
+        ]
+    },
+
+    {
+        "title": "📅 약속 잡기 & 일정 조율 (Making Plans & Scheduling)",
+        "type":"기초회화",
+        "date": "2026-12-03",
+        "questions": [
+            {
+                "ko": "이번 주말에 시간 괜찮아? 같이 밥 먹을래?",
+                "en": "Are you free this weekend? Want to grab a bite together?",
+                "distractors": ["grabs", "grabbed", "grabbing"]
+            },
+            {
+                "ko": "토요일은 선약이 있고, 일요일 오후는 비어 있어.",
+                "en": "I already have plans on Saturday, but I'm free Sunday afternoon.",
+                "distractors": ["has", "had", "having"]
+            },
+            {
+                "ko": "다음 주 중에는 언제든 편한 날로 맞춰줄게.",
+                "en": "I'm flexible next week, so just pick whatever day works best for you.",
+                "distractors": ["work", "worked", "working"]
+            },
+            {
+                "ko": "미안한데 우리 약속 시간 30분만 뒤로 미뤄도 될까?",
+                "en": "Sorry, could we push our meeting back by 30 minutes?",
+                "distractors": ["pushes", "pushed", "pushing"]
+            },
+            {
+                "ko": "갑자기 급한 일이 생겨서 일정을 다시 잡아야 할 것 같아.",
+                "en": "Something came up, so I think we need to reschedule.",
+                "distractors": ["reschedules", "rescheduled", "rescheduling"]
+            },
+            {
+                "ko": "정확한 시간은 내일 아침에 다시 확인해서 연락할게.",
+                "en": "I'll double-check my schedule and text you tomorrow morning.",
+                "distractors": ["texts", "texted", "texting"]
+            },
+            {
+                "ko": "다들 모이기 편하게 중간 지점에서 만나는 게 어때?",
+                "en": "How about we meet halfway so it's easier for everyone?",
+                "distractors": ["meets", "met", "meeting"]
+            },
+            {
+                "ko": "미리 예약해 두는 게 좋겠지? 내가 지금 전화해 볼게.",
+                "en": "We should make a reservation in advance, right? I'll call them now.",
+                "distractors": ["makes", "made", "making"]
+            },
+            {
+                "ko": "혹시 당일 취소해야 하면 적어도 몇 시간 전에는 말해줘.",
+                "en": "If you have to cancel on the day, please let me know at least a few hours in advance.",
+                "distractors": ["cancels", "canceled", "canceling"]
+            },
+            {
+                "ko": "그럼 금요일 저녁 7시에 보는 걸로 확정하자!",
+                "en": "Let's lock it in for Friday at 7 PM!",
+                "distractors": ["locks", "locked", "locking"]
+            }
+        ]
+    },
+
+    {
+        "title": "🪛 가구 조립하기 (Assembling Furniture)",
+        "type":"롤플레잉",
+        "date": "2026-12-03",
+        "questions": [
+            {
+                "ko": "설명서 그림이 너무 불친절해서 도대체 뭘 하라는 건지 모르겠어",
+                "en": "The manual's drawings are so confusing that I have no idea what on earth I'm supposed to do.",
+                "distractors": ["has", "had", "having"]
+            },
+            {
+                "ko": "어 잠깐만 여기 들어갈 나사가 하나 모자란 것 같은데",
+                "en": "Oh, wait, I think we're missing one screw that goes right here.",
+                "distractors": ["miss", "misses", "missed"]
+            },
+            {
+                "ko": "나사 크기 다 비슷해 보이는데 이거 맞는 거 맞지",
+                "en": "All the screws look the same size, so this is the right one, right?",
+                "distractors": ["looks", "looked", "looking"]
+            },
+            {
+                "ko": "야 거기 판자 흔들리지 않게 양손으로 꽉 좀 잡아줘",
+                "en": "Hey, please hold that board tight with both hands so it doesn't wobble.",
+                "distractors": ["holds", "held", "holding"]
+            },
+            {
+                "ko": "이거 드라이버로 돌리는데 구멍이 안 맞아서 안 들어가",
+                "en": "I'm turning the screwdriver, but the holes don't line up, so it won't go in.",
+                "distractors": ["turn", "turns", "turned"]
+            },
+            {
+                "ko": "망했다 방금 다 조립했는데 앞뒤를 거꾸로 끼웠어",
+                "en": "We're doomed! I just finished putting it together, but I put it on backwards.",
+                "distractors": ["finish", "finishes", "finishing"]
+            },
+            {
+                "ko": "이걸 언제 다 다시 풀고 처음부터 조립하냐",
+                "en": "When on earth are we going to unscrew all this and start over?",
+                "distractors": ["unscrews", "unscrewed", "unscrewing"]
+            },
+            {
+                "ko": "내 손목 지금 너무 아파서 전동 드릴 하나 사고 싶어",
+                "en": "My wrist hurts so much right now that I want to buy a power drill.",
+                "distractors": ["buys", "bought", "buying"]
+            },
+            {
+                "ko": "드디어 다 세웠는데 살짝 삐뚤어진 것 같지 않아",
+                "en": "We finally stood it up, but doesn't it look a little crooked to you?",
+                "distractors": ["stand", "stands", "standing"]
+            },
+            {
+                "ko": "다음부터는 그냥 돈 좀 더 주고 완성품 살래",
+                "en": "Next time, I'll just pay a bit more and buy it already assembled.",
+                "distractors": ["pays", "paid", "paying"]
+            }
+        ]
     }
 ]
