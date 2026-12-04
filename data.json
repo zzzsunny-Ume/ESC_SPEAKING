@@ -9909,5 +9909,179 @@
                 "distractors": ["pays", "paid", "paying"]
             }
         ]
+    },
+
+    {
+        "title": "🙏 진심으로 사과하기 & 화해하기 (Sincere Apologies & Making Up)",
+        "type":"기초회화",
+        "date": "2026-12-04",
+        "questions": [
+            {
+                "ko": "아까 내가 너무 예민하게 굴어서 진짜 미안해.",
+                "en": "I'm really sorry for being so sensitive earlier.",
+                "distractors": ["be", "am", "was"]
+            },
+            {
+                "ko": "너한테 상처 주려고 한 말은 절대 아니었어.",
+                "en": "I never meant to hurt your feelings.",
+                "distractors": ["mean", "means", "meaning"]
+            },
+            {
+                "ko": "내 입장에서만 생각하고 네 기분을 미처 못 살폈어.",
+                "en": "I was only thinking about myself and didn't even consider your feelings.",
+                "distractors": ["think", "thinks", "thought"]
+            },
+            {
+                "ko": "네가 왜 그렇게 화났는지 충분히 이해해.",
+                "en": "I totally understand why you're so upset with me.",
+                "distractors": ["understands", "understood", "understanding"]
+            },
+            {
+                "ko": "변명할 여지가 없어, 이번 건 백 퍼센트 내 잘못이야.",
+                "en": "There's no excuse. This one is one hundred percent my fault.",
+                "distractors": ["am", "was", "be"]
+            },
+            {
+                "ko": "서로 오해가 좀 있었던 것 같은데 대화로 잘 풀어보자.",
+                "en": "It seems like there was a misunderstanding, so let's talk it out well.",
+                "distractors": ["seem", "seemed", "seeming"]
+            },
+            {
+                "ko": "이번 한 번만 눈감아 주면 다음부턴 절대 안 그럴게.",
+                "en": "If you let it slide this once, I promise it won't happen again.",
+                "distractors": ["let", "lets", "letting"]
+            },
+            {
+                "ko": "사과해 줘서 고마워, 나도 이제 마음 다 풀렸어.",
+                "en": "Thanks for apologizing, I'm completely over it now.",
+                "distractors": ["apologize", "apologizes", "apologized"]
+            },
+            {
+                "ko": "과거 일은 다 잊고 우리 예전처럼 편하게 지내자.",
+                "en": "Let's put it behind us and go back to how we used to be.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "앞으로는 말하기 전에 한 번 더 생각하고 조심할게.",
+                "en": "I'll be more careful and think before I speak from now on.",
+                "distractors": ["speaks", "spoke", "speaking"]
+            }
+        ]
+    },
+
+    {
+        "title": "🎤 코인노래방 (Coin Karaoke)",
+        "type":"롤플레잉",
+        "date": "2026-12-04",
+        "questions": [
+            {
+                "ko": "천 원만 더 넣으면 서비스로 두 곡이나 더 준대",
+                "en": "If we put in just one more thousand won, we get two songs for free.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "방금 예약한 노래 취소하고 신나는 댄스곡으로 바꿀래",
+                "en": "Cancel the song we just queued and switch it to an upbeat dance track.",
+                "distractors": ["cancels", "canceled", "canceling"]
+            },
+            {
+                "ko": "간주 점프 버튼 좀 빨리 눌러줘 목 아파서 못 기다리겠어",
+                "en": "Please hit the skip button for the instrumental part fast, my throat hurts too much to wait.",
+                "distractors": ["hits", "hitting", "hitted"]
+            },
+            {
+                "ko": "야 지금 내 파트니까 화음 넣지 말고 조용히 좀 해봐",
+                "en": "Hey, since it's my part right now, stop harmonizing and please be quiet.",
+                "distractors": ["stops", "stopped", "stop"]
+            },
+            {
+                "ko": "이 노래 원키로 부르려니까 고음이 안 올라가서 목 찢어질 것 같아",
+                "en": "Singing this in the original key, I can't reach the high notes, and my throat feels like it's tearing.",
+                "distractors": ["kill", "kills", "killed"]
+            },
+            {
+                "ko": "키 두 개만 낮춰줘 이대로 부르면 내일 아침에 목소리 아예 안 나와",
+                "en": "Lower the key by two, or I'll completely lose my voice tomorrow morning.",
+                "distractors": ["loses", "lost", "losing"]
+            },
+            {
+                "ko": "에코 빵빵하게 좀 키워줘 그래야 내가 가수처럼 잘 부르는 것 같지",
+                "en": "Turn up the echo really loud so I sound like a real singer.",
+                "distractors": ["sounds", "sounded", "sounding"]
+            },
+            {
+                "ko": "마지막 곡 남았으니까 다 같이 일어나서 탬버린 흔들자",
+                "en": "There's one song left, so everyone stand up and shake the tambourines.",
+                "distractors": ["shakes", "shook", "shaking"]
+            },
+            {
+                "ko": "아 1절만 부르고 끝났는데 벌써 시간이 다 돼서 반주 끊겼어",
+                "en": "The music already cut off right after the first verse because we ran out of time.",
+                "distractors": ["cut", "cuts", "cutting"]
+            },
+            {
+                "ko": "목은 다 쉬었는데 스트레스 확 풀려서 기분은 진짜 최고야",
+                "en": "My voice is totally hoarse, but my stress is gone and I feel amazing.",
+                "distractors": ["feels", "felt", "feeling"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 차라리 ~하는 편이 낫겠다 (be better off ~ing)",
+        "type":"문장반복",
+        "date": "2026-12-04",
+        "questions": [
+            {
+                "ko": "차라리 지하철을 타는 편이 낫겠다.",
+                "en": "We're better off taking the subway.",
+                "distractors": ["take", "takes", "took"]
+            },
+            {
+                "ko": "차라리 오늘 밤에 집에 머무는 편이 낫겠다.",
+                "en": "I'm better off staying home tonight.",
+                "distractors": ["stay", "stays", "stayed"]
+            },
+            {
+                "ko": "차라리 그에게 진실을 말하는 편이 낫겠다.",
+                "en": "You're better off telling him the truth.",
+                "distractors": ["tell", "tells", "told"]
+            },
+            {
+                "ko": "차라리 새 노트북을 사는 편이 낫겠다.",
+                "en": "I'm better off buying a new laptop.",
+                "distractors": ["buy", "buys", "bought"]
+            },
+            {
+                "ko": "차라리 조금 더 기다리는 편이 낫겠다.",
+                "en": "We're better off waiting a little longer.",
+                "distractors": ["wait", "waits", "waited"]
+            },
+            {
+                "ko": "차라리 그 제안을 거절하는 편이 낫겠다.",
+                "en": "You're better off turning down the offer.",
+                "distractors": ["turn", "turns", "turned"]
+            },
+            {
+                "ko": "차라리 지금 일찍 자는 편이 낫겠다.",
+                "en": "I'm better off going to bed early now.",
+                "distractors": ["go", "goes", "went"]
+            },
+            {
+                "ko": "차라리 전문가에게 물어보는 편이 낫겠다.",
+                "en": "We're better off asking an expert.",
+                "distractors": ["ask", "asks", "asked"]
+            },
+            {
+                "ko": "차라리 내일 다시 시도하는 편이 낫겠다.",
+                "en": "I'm better off trying again tomorrow.",
+                "distractors": ["try", "tries", "tried"]
+            },
+            {
+                "ko": "차라리 이 일에 대해 잊어버리는 편이 낫겠다.",
+                "en": "You're better off forgetting about this.",
+                "distractors": ["forget", "forgets", "forgot"]
+            }
+        ]
     }
 ]
