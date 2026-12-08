@@ -10083,5 +10083,179 @@
                 "distractors": ["forget", "forgets", "forgot"]
             }
         ]
+    },
+
+    {
+        "title": "🤫 비밀 공유 & 소문 (Sharing Secrets & Rumors)",
+        "type":"기초회화",
+        "date": "2026-12-08",
+        "questions": [
+            {
+                "ko": "이거 진짜 너한테만 말하는 건데, 아무한테도 말하면 안 돼.",
+                "en": "I'm really only telling you this, so don't say a word to anyone.",
+                "distractors": ["tell", "tells", "told"]
+            },
+            {
+                "ko": "내 입은 완전 무거우니까 걱정하지 말고 다 말해봐.",
+                "en": "My lips are totally sealed, so don't worry and tell me everything.",
+                "distractors": ["is", "was", "be"]
+            },
+            {
+                "ko": "너 혹시 그 둘이 사귄다는 소문 들었어?",
+                "en": "Did you hear the rumor that those two are dating?",
+                "distractors": ["hears", "heard", "hearing"]
+            },
+            {
+                "ko": "소문이 벌써 온 동네에 다 퍼졌더라.",
+                "en": "Word got around the whole neighborhood already, everyone knows.",
+                "distractors": ["get", "gets", "getting"]
+            },
+            {
+                "ko": "깜짝 파티 준비 중이니까 절대 눈치채게 하지 마.",
+                "en": "We're planning a surprise party, so absolutely don't spill the beans.",
+                "distractors": ["spills", "spilled", "spilling"]
+            },
+            {
+                "ko": "나 사실 어제 진짜 충격적인 사실을 하나 알게 됐어.",
+                "en": "I actually found out something really shocking yesterday.",
+                "distractors": ["find", "finds", "finding"]
+            },
+            {
+                "ko": "그건 그냥 헛소문일 뿐이야, 절대 믿지 마.",
+                "en": "That's just pure gossip, so don't believe a word of it.",
+                "distractors": ["believes", "believed", "believing"]
+            },
+            {
+                "ko": "내가 그 사람 비밀을 우연히 알게 돼서 좀 난처해.",
+                "en": "I accidentally found out their secret, so it's a bit awkward.",
+                "distractors": ["find", "finds", "finding"]
+            },
+            {
+                "ko": "다른 사람들 귀에 들어가면 골치 아파지니까 조용히 하자.",
+                "en": "Let's keep this on the down-low, because it'll get messy if others find out.",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "약속할게, 이 이야기는 무덤까지 가지고 갈게.",
+                "en": "I promise, I'll take this to my grave.",
+                "distractors": ["takes", "took", "taking"]
+            }
+        ]
+    },
+
+    {
+        "title": "🚄 기차 막차 타기 & 질주 (Catching a Train at the Last Minute)",
+        "type":"롤플레잉",
+        "date": "2026-12-08",
+        "questions": [
+            {
+                "ko": "기차 출발하기 딱 3분 전인데 이제 막 역에 도착했어",
+                "en": "I just arrived at the station with exactly three minutes left before departure.",
+                "distractors": ["arrive", "arrives", "arriving"]
+            },
+            {
+                "ko": "에스컬레이터에서 걸어 내려가지 말고 무조건 뛰어야 해",
+                "en": "Don't just walk down the escalator, we have to run!",
+                "distractors": ["runs", "ran", "running"]
+            },
+            {
+                "ko": "저기 전광판에 몇 번 승강장인지 빨리 좀 봐줘",
+                "en": "Check that screen up there fast to see which platform number we need.",
+                "distractors": ["checks", "checked", "checking"]
+            },
+            {
+                "ko": "다행히 기차가 아직 안 떠났는데 문 닫히기 직전이야",
+                "en": "Thankfully the train still hasn't left, but the doors are about to close.",
+                "distractors": ["leave", "leaves", "leaving"]
+            },
+            {
+                "ko": "승무원님 잠깐만요 저희 지금 바로 탈게요",
+                "en": "Excuse me, ma'am, hold on, we're getting on right now.",
+                "distractors": ["holds", "held", "holding"]
+            },
+            {
+                "ko": "하필 우리 자리가 맨 끝인 12호차라서 한참 걸어가야 해",
+                "en": "Of all things, our seats are in car 12 at the very end, so we have a long walk.",
+                "distractors": ["is", "was", "be"]
+            },
+            {
+                "ko": "선반에 캐리어 올리려는데 너무 무거워서 팔 빠질 것 같아",
+                "en": "Trying to lift this suitcase onto the rack feels like my arms will fall off.",
+                "distractors": ["feel", "felt", "feeling"]
+            },
+            {
+                "ko": "자리에 앉자마자 기차가 스르륵 출발해서 진짜 안도의 한숨 쉬었어",
+                "en": "The train started moving smoothly right as we sat down, and I sighed in huge relief.",
+                "distractors": ["start", "starts", "starting"]
+            },
+            {
+                "ko": "뛰느라 땀이 너무 나서 아메리카노 한 잔 사 올 걸 후회돼",
+                "en": "I'm sweating so much from running that I regret not grabbing an iced Americano.",
+                "distractors": ["sweat", "sweats", "sweated"]
+            },
+            {
+                "ko": "다음부터는 아무리 귀찮아도 무조건 출발 20분 전에는 역에 올 거야",
+                "en": "Next time, I will definitely get to the station twenty minutes early, no matter how much of a hassle it is.",
+                "distractors": ["gets", "got", "getting"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 ~하는 데 애를 먹다 (have a hard time ~ing)",
+        "type":"문장반복",
+        "date": "2026-12-08",
+        "questions": [
+            {
+                "ko": "그의 억양을 이해하는 데 애를 먹었어.",
+                "en": "I had a hard time understanding his accent.",
+                "distractors": ["understand", "understands", "understood"]
+            },
+            {
+                "ko": "주말에 주차 공간을 찾는 데 애를 먹었어.",
+                "en": "I had a hard time finding a parking spot on the weekend.",
+                "distractors": ["find", "finds", "found"]
+            },
+            {
+                "ko": "요즘 밤에 잠드는 데 애를 먹고 있어.",
+                "en": "I am having a hard time falling asleep at night these days.",
+                "distractors": ["fall", "falls", "fell"]
+            },
+            {
+                "ko": "그 복잡한 규칙들을 기억하는 데 애를 먹었어.",
+                "en": "I had a hard time remembering the complicated rules.",
+                "distractors": ["remember", "remembers", "remembered"]
+            },
+            {
+                "ko": "아침에 일찍 일어나는 데 애를 먹고 있어.",
+                "en": "I am having a hard time waking up early in the morning.",
+                "distractors": ["wake", "wakes", "woke"]
+            },
+            {
+                "ko": "그녀의 마음을 바꾸는 데 애를 먹었어.",
+                "en": "I had a hard time changing her mind.",
+                "distractors": ["change", "changes", "changed"]
+            },
+            {
+                "ko": "시끄러운 카페에서 집중하는 데 애를 먹었어.",
+                "en": "I had a hard time focusing in the noisy cafe.",
+                "distractors": ["focus", "focuses", "focused"]
+            },
+            {
+                "ko": "그에게 거절하는 데 애를 먹었어.",
+                "en": "I had a hard time saying no to him.",
+                "distractors": ["say", "says", "said"]
+            },
+            {
+                "ko": "새 소프트웨어에 익숙해지는 데 애를 먹고 있어.",
+                "en": "I am having a hard time getting used to the new software.",
+                "distractors": ["get", "gets", "got"]
+            },
+            {
+                "ko": "그 무거운 상자들을 옮기는 데 애를 먹었어.",
+                "en": "I had a hard time moving the heavy boxes.",
+                "distractors": ["move", "moves", "moved"]
+            }
+        ]
     }
 ]
