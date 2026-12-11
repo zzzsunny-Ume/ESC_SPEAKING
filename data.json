@@ -10257,5 +10257,179 @@
                 "distractors": ["move", "moves", "moved"]
             }
         ]
+    },
+
+    {
+        "title": "📜 그럼 ~하겠네 / 안 하겠네)",
+        "type":"문장반복",
+        "date": "2026-12-11",
+        "questions": [
+            {
+                "ko": "그럼 오늘 밤 파티에는 안 가겠네.",
+                "en": "Guess you won't go to the party tonight.",
+                "distractors": ["goes", "went", "going"]
+            },
+            {
+                "ko": "그럼 그 제안을 수락하지 않겠네.",
+                "en": "Guess you won't accept the offer.",
+                "distractors": ["accepts", "accepted", "accepting"]
+            },
+            {
+                "ko": "그럼 내일 아침 일찍 일어나지 않겠네.",
+                "en": "Guess you won't wake up early tomorrow morning.",
+                "distractors": ["wakes", "woke", "waking"]
+            },
+            {
+                "ko": "그럼 그 새 노트북을 사지 않겠네.",
+                "en": "Guess you won't buy the new laptop.",
+                "distractors": ["buys", "bought", "buying"]
+            },
+            {
+                "ko": "그럼 회의에 참석하지 않겠네.",
+                "en": "Guess you won't attend the meeting.",
+                "distractors": ["attends", "attended", "attending"]
+            },
+            {
+                "ko": "그럼 점심을 따로 주문하겠네.",
+                "en": "Guess you'll order lunch separately.",
+                "distractors": ["orders", "ordered", "ordering"]
+            },
+            {
+                "ko": "그럼 그에게 진실을 말하겠네.",
+                "en": "Guess you'll tell him the truth.",
+                "distractors": ["tells", "told", "telling"]
+            },
+            {
+                "ko": "그럼 이번 주말에 여행을 가겠네.",
+                "en": "Guess you'll go on a trip this weekend.",
+                "distractors": ["goes", "went", "going"]
+            },
+            {
+                "ko": "그럼 오늘 저녁에 운동을 하겠네.",
+                "en": "Guess you'll work out tonight.",
+                "distractors": ["works", "worked", "working"]
+            },
+            {
+                "ko": "그럼 그냥 집에 머무르겠네.",
+                "en": "Guess you'll just stay home.",
+                "distractors": ["stays", "stayed", "staying"]
+            }
+        ]
+    },
+
+    {
+        "title": "🌙 새벽 감성 & 속 깊은 대화 (Late-Night Deep Talks)",
+        "type":"기초회화",
+        "date": "2026-12-11",
+        "questions": [
+            {
+                "ko": "솔직히 말해서, 요즘 내 미래가 조금 막막하게 느껴져.",
+                "en": "To be honest, I feel a bit lost about my future lately.",
+                "distractors": ["feels", "felt", "feeling"]
+            },
+            {
+                "ko": "다른 사람한테는 한 번도 못 꺼낸 이야기인데 너한테만 말하는 거야.",
+                "en": "I've never opened up about this to anyone else, only to you.",
+                "distractors": ["open", "opens", "opening"]
+            },
+            {
+                "ko": "너랑 이렇게 속 깊은 대화를 나누니까 마음이 한결 가벼워진다.",
+                "en": "Having a deep talk like this with you makes me feel so much lighter.",
+                "distractors": ["make", "made", "making"]
+            },
+            {
+                "ko": "우리가 벌써 어른이 돼서 이런 고민을 한다는 게 신기해.",
+                "en": "It's crazy that we're already grown up and dealing with these things.",
+                "distractors": ["deal", "deals", "dealt"]
+            },
+            {
+                "ko": "결국 인생에서 제일 중요한 건 나 자신을 아끼는 거 같아.",
+                "en": "At the end of the day, I think the most important thing in life is taking care of myself.",
+                "distractors": ["take", "takes", "took"]
+            },
+            {
+                "ko": "네 가치관이나 인생 목표가 뭔지 진지하게 들어보고 싶어.",
+                "en": "I genuinely want to hear about your values and life goals.",
+                "distractors": ["wants", "wanted", "wanting"]
+            },
+            {
+                "ko": "예전에는 사소한 거에 목숨 걸었는데, 이제는 좀 내려놓게 됐어.",
+                "en": "I used to sweat the small stuff, but now I've learned to let some things go.",
+                "distractors": ["sweats", "sweated", "sweating"]
+            },
+            {
+                "ko": "이야기하다 보니까 벌써 새벽 3시네, 시간 가는 줄 몰랐어.",
+                "en": "We've been talking so long that it's already 3 AM. I lost track of time.",
+                "distractors": ["lose", "loses", "losing"]
+            },
+            {
+                "ko": "너처럼 내 말을 판단하지 않고 들어주는 친구가 있어서 다행이야.",
+                "en": "I'm glad I have a friend like you who listens without judging.",
+                "distractors": ["listen", "listened", "listening"]
+            },
+            {
+                "ko": "오늘 우리가 나눈 이 대화는 오래오래 기억에 남을 것 같아.",
+                "en": "I feel like our conversation today will stay with me for a long time.",
+                "distractors": ["stays", "stayed", "staying"]
+            }
+        ]
+    },
+
+    {
+        "title": "🕹️ 인형뽑기 (Playing a Claw Machine)",
+        "type":"롤플레잉",
+        "date": "2026-12-11",
+        "questions": [
+            {
+                "ko": "이거 딱 한 번만 더 하면 무조건 뽑힐 것 같은 각이야",
+                "en": "One more try, and this is definitely going to drop.",
+                "distractors": ["drops", "dropped", "dropping"]
+            },
+            {
+                "ko": "방금 집게가 인형 머리까지 확실하게 잡았는데 힘없이 놓쳤어",
+                "en": "The claw grabbed its head firmly just now, but let go weakly.",
+                "distractors": ["grab", "grabs", "grabbing"]
+            },
+            {
+                "ko": "사장님이 집게 힘을 너무 약하게 설정해 놓으신 거 아니야",
+                "en": "Did the owner set the claw strength way too weak?",
+                "distractors": ["sets", "setting", "setting"]
+            },
+            {
+                "ko": "내 앞에 있던 사람이 돈을 많이 넣었으니까 이제 나올 차례야",
+                "en": "The person before me spent a lot, so it's finally due to pay out.",
+                "distractors": ["spend", "spends", "spending"]
+            },
+            {
+                "ko": "조이스틱 오른쪽으로 아주 살짝만 더 움직여 봐",
+                "en": "Move the joystick just a tiny bit more to the right.",
+                "distractors": ["moves", "moved", "moving"]
+            },
+            {
+                "ko": "구멍 바로 코앞에 걸려 있어서 건드리기만 해도 떨어지겠어",
+                "en": "It's hanging right at the edge, so just a nudge will drop it.",
+                "distractors": ["hang", "hangs", "hung"]
+            },
+            {
+                "ko": "아깝게 빗나갔는데 지금 포기하면 여태 쓴 돈이 너무 아깝잖아",
+                "en": "That was so close, but it feels like a waste to quit now after spending all this.",
+                "distractors": ["feel", "felt", "feeling"]
+            },
+            {
+                "ko": "지폐 교환기에서 천 원짜리 다섯 장만 얼른 더 바꿔 올게",
+                "en": "I'll go change five more bills at the machine real quick.",
+                "distractors": ["changes", "changed", "changing"]
+            },
+            {
+                "ko": "와 드디어 뽑았다 소리 지를 뻔했어",
+                "en": "Whoa, I finally got it! I almost screamed out loud.",
+                "distractors": ["scream", "screams", "screaming"]
+            },
+            {
+                "ko": "인형 하나 뽑으려고 이만 원이나 썼지만 기분은 최고야",
+                "en": "I spent as much as twenty thousand won for one plushie, but I feel amazing.",
+                "distractors": ["spend", "spends", "spending"]
+            }
+        ]
     }
 ]
