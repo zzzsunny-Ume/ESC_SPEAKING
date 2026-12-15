@@ -10431,5 +10431,179 @@
                 "distractors": ["spend", "spends", "spending"]
             }
         ]
+    },
+
+    {
+        "title": "💇‍♀️ 미용실 대참사 (Haircut Disaster)",
+        "type":"롤플레잉",
+        "date": "2026-12-15",
+        "questions": [
+            {
+                "ko": "기장만 살짝 다듬어 달라고 했는데 귀가 다 보이게 잘렸네",
+                "en": "I asked for just a tiny trim and now my whole ears are showing",
+                "distractors": ["ask", "asks", "asking"]
+            },
+            {
+                "ko": "거울 속 내 모습이 너무 낯설어서 순간 할 말을 잃었어",
+                "en": "I was speechless for a second because my reflection looked so unfamiliar",
+                "distractors": ["look", "looks", "looking"]
+            },
+            {
+                "ko": "앞머리는 눈썹 아래로 내려달랬는데 쥐 파먹은 것처럼 짧아졌어",
+                "en": "I asked for bangs just below my eyebrows, and they ended up short, as if a mouse had nibbled on them.",
+                "distractors": ["end", "ends", "ending"]
+            },
+            {
+                "ko": "디자이너님이 마음에 드시냐고 웃으면서 물어보시는데 거절을 못 하겠어",
+                "en": "The stylist is smiling and asking if I like it, and I can't say no.",
+                "distractors": ["smile", "smiles", "smiled"]
+            },
+            {
+                "ko": "네 너무 깔끔하고 가벼워서 딱 좋은 것 같아요라고 영혼 없이 대답했어",
+                "en": "I answered half-heartedly, \"Yes, it's so clean and light, it looks perfect.\"",
+                "distractors": ["answer", "answers", "answering"]
+            },
+            {
+                "ko": "이미 잘린 머리카락을 다시 붙일 수도 없으니 그냥 체념해야지",
+                "en": "I just have to accept it, since the cut hair can't be glued back on.",
+                "distractors": ["accepts", "accepted", "accepting"]
+            },
+            {
+                "ko": "드라이로 세팅해 주실 때는 그나마 괜찮은데 내일 혼자 감으면 큰일 났어",
+                "en": "It looks okay at least right after they blow-dry it, but I'm doomed if I wash it myself tomorrow.",
+                "distractors": ["look", "looked", "looking"]
+            },
+            {
+                "ko": "모자 챙겨 올 걸 후회하면서 계산대에서 카드 내밀었어",
+                "en": "I handed over my card at the counter, regretting not bringing a hat.",
+                "distractors": ["hand", "hands", "handing"]
+            },
+            {
+                "ko": "당분간 머리카락 빨리 자라는 샴푸라도 사서 써야 할 판이야",
+                "en": "I might have to buy shampoo that makes my hair grow faster, at least for now.",
+                "distractors": ["buys", "bought", "buying"]
+            },
+            {
+                "ko": "미용실 나와서 바로 앞 카페 유리창에 비친 내 모습 보고 한숨 쉬었어",
+                "en": "I sighed looking at myself in the cafe window right outside the salon.",
+                "distractors": ["sigh", "sighs", "sighing"]
+            }
+        ]
+    },
+
+    {
+        "title": "💓 썸 타는 중 & 설레는 감정 (Having a Crush & Flirting)",
+        "type":"기초회화",
+        "date": "2026-12-15",
+        "questions": [
+            {
+                "ko": "나 요즘 그 사람 생각만 하면 나도 모르게 자꾸 웃음이 나.",
+                "en": "I can't help but keep smiling whenever I think about him lately.",
+                "distractors": ["smile", "smiles", "smiled"]
+            },
+            {
+                "ko": "우리 아직 사귀는 건 아닌데, 그냥 친구 사이는 확실히 아니야.",
+                "en": "We're not official yet, but we're definitely more than just friends.",
+                "distractors": ["is", "was", "be"]
+            },
+            {
+                "ko": "방금 그 사람한테 답장 왔는데 심장 터질 것 같아!",
+                "en": "He just texted me back, and my heart is about to burst!",
+                "distractors": ["text", "texts", "texting"]
+            },
+            {
+                "ko": "그 사람 눈을 마주칠 때마다 괜히 얼굴이 빨개지고 어색해져.",
+                "en": "Every time we make eye contact, I blush and get awkward for no reason.",
+                "distractors": ["makes", "made", "making"]
+            },
+            {
+                "ko": "먼저 연락해 볼까 말까 하루 종일 휴대폰만 만지작거리고 있어.",
+                "en": "I've been fiddling with my phone all day, debating whether to text him first.",
+                "distractors": ["fiddle", "fiddles", "fiddled"]
+            },
+            {
+                "ko": "나한테만 이렇게 다정하게 굴면 괜히 오해하게 되잖아.",
+                "en": "If you act this sweet only to me, I'm going to get the wrong idea.",
+                "distractors": ["acts", "acted", "acting"]
+            },
+            {
+                "ko": "둘이 같이 있을 때 분위기가 묘하게 설레고 긴장돼.",
+                "en": "The vibe is strangely exciting and nerve-wracking whenever we're alone together.",
+                "distractors": ["are", "were", "be"]
+            },
+            {
+                "ko": "그 사람도 나한테 어느 정도 마음이 있는 건지 너무 궁금해.",
+                "en": "I'm dying to know if he has any feelings for me too.",
+                "distractors": ["die", "dies", "died"]
+            },
+            {
+                "ko": "말 한마디 한마디에 신경 쓰여서 평소답지 않게 자꾸 뚝딱거리네.",
+                "en": "I'm overthinking every word I say, so I keep acting clumsy, which isn't like me at all.",
+                "distractors": ["overthink", "overthinks", "overthought"]
+            },
+            {
+                "ko": "조만간 용기 내서 이번 주말에 단둘이 만나자고 물어보려고.",
+                "en": "Soon, I'm going to work up the nerve to ask him to hang out one-on-one this weekend.",
+                "distractors": ["works", "worked", "working"]
+            }
+        ]
+    },
+
+    {
+        "title": "😈 ~하고 싶은 마음이 굴뚝같아 / 자꾸 ~하고 싶어지네 (be tempted to ~)",
+        "type":"문장반복",
+        "date": "2026-12-15",
+        "questions": [
+            {
+                "ko": "밤늦게 야식 시키고 싶은 걸 꾹 참는 중이야.",
+                "en": "I am tempted to order a late-night snack, but I'm holding back.",
+                "distractors": ["orders", "ordered", "ordering"]
+            },
+            {
+                "ko": "그 새 휴대폰을 당장 지르고 싶은 마음이 굴뚝같아.",
+                "en": "I am really tempted to buy that new phone right away.",
+                "distractors": ["buys", "bought", "buying"]
+            },
+            {
+                "ko": "오늘 그냥 하루 쉴까 싶은 생각이 자꾸 드네.",
+                "en": "I keep getting tempted to just take the day off today.",
+                "distractors": ["takes", "took", "taking"]
+            },
+            {
+                "ko": "그에게 먼저 문자를 보내고 싶어지네.",
+                "en": "I am tempted to text him first.",
+                "distractors": ["texts", "texted", "texting"]
+            },
+            {
+                "ko": "결말을 미리 검색해 보고 싶은 걸 꾹 참고 있어.",
+                "en": "I am tempted to look up the ending in advance, but I'm holding back.",
+                "distractors": ["looks", "looked", "looking"]
+            },
+            {
+                "ko": "오늘 운동 째고 싶은 마음이 굴뚝같아.",
+                "en": "I am really tempted to skip working out today.",
+                "distractors": ["skips", "skipped", "skipping"]
+            },
+            {
+                "ko": "그 비밀을 다 말해버리고 싶어 미치겠어.",
+                "en": "I am so tempted to spill the whole secret that it's driving me crazy.",
+                "distractors": ["spills", "spilled", "spilling"]
+            },
+            {
+                "ko": "커피를 한 잔 더 마시고 싶어지네.",
+                "en": "I am tempted to have another cup of coffee.",
+                "distractors": ["has", "had", "having"]
+            },
+            {
+                "ko": "알람을 끄고 다시 자고 싶은 마음이 굴뚝같아.",
+                "en": "I am really tempted to turn off the alarm and go back to sleep.",
+                "distractors": ["turns", "turned", "turning"]
+            },
+            {
+                "ko": "그 제안을 바로 수락해 버리고 싶어지네.",
+                "en": "I am tempted to accept the offer right now.",
+                "distractors": ["accepts", "accepted", "accepting"]
+            }
+        ]
     }
 ]
