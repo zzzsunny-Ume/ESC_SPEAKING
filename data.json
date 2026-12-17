@@ -10550,7 +10550,7 @@
     },
 
     {
-        "title": "😈 ~하고 싶은 마음이 굴뚝같아 / 자꾸 ~하고 싶어지네 (be tempted to ~)",
+        "title": "📜 ~하고 싶은 마음이 굴뚝같아 / 자꾸 ~하고 싶어지네 (be tempted to ~)",
         "type":"문장반복",
         "date": "2026-12-15",
         "questions": [
@@ -10603,6 +10603,180 @@
                 "ko": "그 제안을 바로 수락해 버리고 싶어지네.",
                 "en": "I am tempted to accept the offer right now.",
                 "distractors": ["accepts", "accepted", "accepting"]
+            }
+        ]
+    },
+
+    {
+        "title": "😳 당황 & 민망함 / 어색한 상황 넘기기 (Embarrassment & Awkward Moments)",
+        "type":"기초회화",
+        "date": "2026-12-17",
+        "questions": [
+            {
+                "ko": "아, 진짜 부끄러워서 지금 당장 쥐구멍에라도 숨고 싶어.",
+                "en": "Ugh, I'm so embarrassed I just want to crawl into a hole right now.",
+                "distractors": ["crawls", "crawled", "crawling"]
+            },
+            {
+                "ko": "나 방금 말실수한 것 같아, 그냥 못 들은 척해 줄 수 있어?",
+                "en": "I think I slipped up just now, could you just pretend you didn't hear that?",
+                "distractors": ["slip", "slips", "slipping"]
+            },
+            {
+                "ko": "아까는 분위기가 너무 싸해져서 식은땀이 다 나더라.",
+                "en": "The mood got so tense earlier that I was breaking out in a cold sweat.",
+                "distractors": ["break", "breaks", "broke"]
+            },
+            {
+                "ko": "어머, 세상에! 내가 다른 사람이랑 완전히 착각했네.",
+                "en": "Oh my goodness, I completely mistook you for someone else!",
+                "distractors": ["mistake", "mistakes", "mistaking"]
+            },
+            {
+                "ko": "민망하게 왜 그래, 그냥 웃고 넘어가자.",
+                "en": "Why are you making it awkward? Let's just laugh it off.",
+                "distractors": ["laughs", "laughed", "laughing"]
+            },
+            {
+                "ko": "나 말고 다른 사람한테 인사한 거였는데, 혼자 손 흔들어서 완전 민망했어.",
+                "en": "They were saying hi to someone else, and I waved all by myself. I felt so awkward.",
+                "distractors": ["wave", "waves", "waving"]
+            },
+            {
+                "ko": "방금 전까지 그 사람 얘기하고 있었는데 딱 나타나서 깜짝 놀랐잖아.",
+                "en": "We were just talking about him, and he popped up right then. I was so startled!",
+                "distractors": ["pop", "pops", "popping"]
+            },
+            {
+                "ko": "내 의도는 그게 아니었는데 말이 이상하게 꼬여버렸네.",
+                "en": "That wasn't what I meant, and my words came out all wrong.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "내가 어젯밤에 무슨 헛소리를 했는지 기억도 안 나, 진짜 이불킥 각이야.",
+                "en": "I can't even remember what nonsense I said last night, I'm cringing so hard.",
+                "distractors": ["cringe", "cringes", "cringed"]
+            },
+            {
+                "ko": "아무 일도 없었던 것처럼 자연스럽게 넘어가 줘서 고마워.",
+                "en": "Thanks for playing it cool and acting like nothing happened.",
+                "distractors": ["play", "plays", "played"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 참고 견디다 / 감수하다 (put up with ~)",
+        "type":"문장반복",
+        "date": "2026-12-17",
+        "questions": [
+            {
+                "ko": "그 시끄러운 소음을 더 이상 참고 견딜 수 없어.",
+                "en": "I can't put up with that loud noise anymore.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "매일 긴 출퇴근 시간을 감수해야 해.",
+                "en": "I have to put up with a long commute every day.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "그녀의 변덕스러운 성격을 참고 견디고 있어.",
+                "en": "I am putting up with her moody personality.",
+                "distractors": ["put", "puts", "putted"]
+            },
+            {
+                "ko": "여름 내내 이 끔찍한 더위를 견뎌야 해.",
+                "en": "I have to put up with this terrible heat all summer.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "이 느린 인터넷 속도를 더 이상 못 참겠어.",
+                "en": "I can't put up with this slow internet speed anymore.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "팀원들의 잦은 지각을 계속 참아줬어.",
+                "en": "I kept putting up with the teammates' frequent lateness.",
+                "distractors": ["put", "puts", "putted"]
+            },
+            {
+                "ko": "당분간 이 좁은 방을 참고 써야 해.",
+                "en": "I have to put up with this tiny room for now.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "그의 무례한 태도를 참고 견딜 필요가 없어.",
+                "en": "You don't need to put up with his rude attitude.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "공사 소음 때문에 한 달 동안 불편을 감수했어.",
+                "en": "I put up with the inconvenience for a month due to construction noise.",
+                "distractors": ["puts", "putting", "putted"]
+            },
+            {
+                "ko": "어쩔 수 없이 이 지루한 회의를 견디고 있어.",
+                "en": "I have no choice but to put up with this boring meeting.",
+                "distractors": ["puts", "putting", "putted"]
+            }
+        ]
+    },
+
+    {
+        "title": "🚌 버스 정류장 지나침 (Missing My Bus Stop)",
+        "type":"롤플레잉",
+        "date": "2026-12-17",
+        "questions": [
+            {
+                "ko": "다음 정류장이 내가 내릴 곳인데 이어폰 끼고 멍때리고 있었어",
+                "en": "The next stop is mine but I was zoning out with my earphones on",
+                "distractors": ["zone", "zones", "zoned"]
+            },
+            {
+                "ko": "벨을 딱 타이밍 맞춰서 눌렀다고 생각했는데 잘못 눌렀나 봐",
+                "en": "I thought I rang the bell right on time, but I must have pressed it wrong",
+                "distractors": ["press", "presses", "pressing"]
+            },
+            {
+                "ko": "창밖을 보니까 내릴 정류장을 이미 한참 지나쳐 버렸네",
+                "en": "I looked out the window and realized I had already passed my stop by quite a bit",
+                "distractors": ["pass", "passes", "passing"]
+            },
+            {
+                "ko": "기사님께 지금 바로 세워달라고 말하려다가 타이밍을 놓쳤어",
+                "en": "I was about to ask the driver to stop right now but missed my chance",
+                "distractors": ["miss", "misses", "missing"]
+            },
+            {
+                "ko": "괜히 다음 정류장까지 그냥 쭉 타고 가는 게 나을 것 같아",
+                "en": "It seems pointless to get off early, so it's better to just ride all the way to the next stop",
+                "distractors": ["seem", "seemed", "seeming"]
+            },
+            {
+                "ko": "어차피 걸어 돌아가야 하는데 밤바람 맞으면서 산책한다고 치자",
+                "en": "I have to walk back anyway, so I'll just call it an evening walk and enjoy the night breeze",
+                "distractors": ["calls", "called", "calling"]
+            },
+            {
+                "ko": "하필 오늘따라 다리도 아픈데 한 정류장 더 걷게 생겼네",
+                "en": "Of all days, my legs hurt today too, and now I have to walk one more stop",
+                "distractors": ["walks", "walked", "walking"]
+            },
+            {
+                "ko": "내리면서 카드 찍을 때 괜히 뻘쭘해서 작게 감사합니다 했어",
+                "en": "When I tapped my card while getting off, I felt awkward, so I mumbled thanks",
+                "distractors": ["mumble", "mumbles", "mumbling"]
+            },
+            {
+                "ko": "버스 문 닫히자마자 한숨 한 번 쉬고 빠른 걸음으로 돌아갔어",
+                "en": "I let out a sigh right as the doors closed and walked back briskly",
+                "distractors": ["walk", "walks", "walking"]
+            },
+            {
+                "ko": "다음부터는 이어폰 한쪽 빼고 정류장 안내 방송 꼭 들을 거야",
+                "en": "I'll make sure to take one earphone out and listen to the stop announcements",
+                "distractors": ["takes", "took", "taking"]
             }
         ]
     }
