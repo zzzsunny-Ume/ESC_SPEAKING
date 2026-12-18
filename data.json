@@ -10779,5 +10779,179 @@
                 "distractors": ["takes", "took", "taking"]
             }
         ]
+    },
+
+    {
+        "title": "☕ 카페에서 자리 뺏김 (Someone Took My Seat at a Cafe)",
+        "type":"롤플레잉",
+        "date": "2026-12-18",
+        "questions": [
+            {
+                "ko": "잠깐만요 여기 제 자리였는데 가방이 어디 갔죠",
+                "en": "Excuse me, this was my seat. Where did my bag go?",
+                "distractors": ["is", "are", "were"]
+            },
+            {
+                "ko": "화장실 딱 오 분 다녀왔는데 누가 다 치워버렸네",
+                "en": "I was only gone to the restroom for five minutes, and someone cleared everything away.",
+                "distractors": ["clear", "clears", "clearing"]
+            },
+            {
+                "ko": "어 저기 구석 의자에 제 가방이 덩그러니 놓여 있네요",
+                "en": "Oh, there's my bag sitting alone on that corner chair.",
+                "distractors": ["sit", "sits", "sat"]
+            },
+            {
+                "ko": "저기요 여기 앉으신 분 혹시 제 가방 옮기셨나요",
+                "en": "Excuse me, did you by any chance move my bag when you sat here?",
+                "distractors": ["moves", "moved", "moving"]
+            },
+            {
+                "ko": "말도 없이 남의 물건을 이렇게 치우시면 좀 당황스럽죠",
+                "en": "It's kind of awkward when you move my stuff like this without even asking, right?",
+                "distractors": ["moves", "moved", "moving"]
+            },
+            {
+                "ko": "짐만 두고 간 지 몰랐다고 하시는데 아메리카노도 있었잖아요",
+                "en": "You say you didn't know I had only left my bag here, but my Americano was right there too.",
+                "distractors": ["knows", "knew", "knowing"]
+            },
+            {
+                "ko": "아 직원분이 분실물인 줄 알고 치워두신 건 아니겠죠",
+                "en": "Wait, the staff didn't move it thinking it was a lost item, did they?",
+                "distractors": ["think", "thinks", "thought"]
+            },
+            {
+                "ko": "지금 자리도 없는데 제 물건 챙겨서 어디로 가야 하나요",
+                "en": "There are no seats left, so where am I supposed to go with my stuff now?",
+                "distractors": ["suppose", "supposes", "supposing"]
+            },
+            {
+                "ko": "기분 좋게 커피 마시러 왔다가 시작부터 확 잡쳤네",
+                "en": "I came here to enjoy a nice cup of coffee, and my mood was totally ruined right from the start.",
+                "distractors": ["ruin", "ruins", "ruining"]
+            },
+            {
+                "ko": "다음부터는 아무리 잠깐이라도 귀중품은 꼭 챙겨서 다닐래",
+                "en": "From now on, I'll always take my valuables with me, even for a quick break.",
+                "distractors": ["takes", "took", "taking"]
+            }
+        ]
+    },
+
+    {
+        "title": "😲 놀라움 & 충격 / 의외의 사실에 리액션할 때 (Surprise & Shock)",
+        "type":"기초회화",
+        "date": "2026-12-18",
+        "questions": [
+            {
+                "ko": "거짓말하지 마, 그게 진짜로 일어난 일이라고?",
+                "en": "Stop lying to me. Did that really happen?",
+                "distractors": ["lie", "lies", "lied"]
+            },
+            {
+                "ko": "어머, 세상에! 방금 들은 얘기 때문에 소름이 다 돋았어.",
+                "en": "Oh my gosh, what I just heard gave me goosebumps all over.",
+                "distractors": ["give", "gives", "giving"]
+            },
+            {
+                "ko": "난 진짜 상상도 못 했어, 완전 예상 밖인데?",
+                "en": "I really never saw that coming. That's totally unexpected!",
+                "distractors": ["see", "sees", "seeing"]
+            },
+            {
+                "ko": "잠깐만, 나 지금 제대로 들은 거 맞아? 다시 한번 말해줄래?",
+                "en": "Wait, did I hear you right just now? Could you say that again?",
+                "distractors": ["hears", "heard", "hearing"]
+            },
+            {
+                "ko": "입이 떡 벌어질 정도네, 도대체 어떻게 그런 일이 가능해?",
+                "en": "My jaw just dropped. How is that even possible?",
+                "distractors": ["drop", "drops", "dropping"]
+            },
+            {
+                "ko": "역시 인생은 한 치 앞도 모른다니까, 정말 놀라운 반전이네.",
+                "en": "Yeah, life is so unpredictable, you never know what's going to happen. What a crazy plot twist!",
+                "distractors": ["knows", "knew", "knowing"]
+            },
+            {
+                "ko": "방금 전까지 멀쩡했는데 갑자기 그럴 리가 없잖아!",
+                "en": "Everything was fine just a second ago, so there's no way that suddenly happened!",
+                "distractors": ["happen", "happens", "happening"]
+            },
+            {
+                "ko": "놀라서 심장이 철렁 내려앉았잖아, 다음부턴 미리 좀 말해줘.",
+                "en": "I was so startled my heart skipped a beat. Give me a heads-up next time.",
+                "distractors": ["skip", "skips", "skipping"]
+            },
+            {
+                "ko": "그 사람이 그런 선택을 할 줄은 꿈에도 몰랐어.",
+                "en": "I never in a million years thought he would make that choice.",
+                "distractors": ["think", "thinks", "thinking"]
+            },
+            {
+                "ko": "진짜 말문이 막혀서 무슨 말부터 해야 할지 모르겠네.",
+                "en": "I'm completely speechless. I don't even know what to say first.",
+                "distractors": ["knows", "knew", "knowing"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 알아내다 / 파악하다 / 감 잡다 (figure out ~)",
+        "type":"문장반복",
+        "date": "2026-12-18",
+        "questions": [
+            {
+                "ko": "그 버그를 어떻게 고치는지 알아냈어.",
+                "en": "I figured out how to fix the bug.",
+                "distractors": ["figure", "figures", "figuring"]
+            },
+            {
+                "ko": "내일 일정은 아직 파악 중이야.",
+                "en": "I'm still figuring out tomorrow's schedule.",
+                "distractors": ["figure", "figures", "figured"]
+            },
+            {
+                "ko": "가는 길은 금방 알아낼 수 있을 거야.",
+                "en": "I'll be able to figure out the way there pretty quickly.",
+                "distractors": ["figures", "figured", "figuring"]
+            },
+            {
+                "ko": "무슨 문제인지 아직 못 알아냈어.",
+                "en": "I haven't figured out what the problem is yet.",
+                "distractors": ["figure", "figures", "figuring"]
+            },
+            {
+                "ko": "그걸 어떻게 해결할지 같이 찾아보자.",
+                "en": "Let's figure out how to solve it together.",
+                "distractors": ["figures", "figured", "figuring"]
+            },
+            {
+                "ko": "그 사람 성격을 도무지 파악할 수가 없어.",
+                "en": "I can't figure that person out at all.",
+                "distractors": ["figures", "figured", "figuring"]
+            },
+            {
+                "ko": "새 앱 사용법은 금방 익혔어.",
+                "en": "I figured out how to use the new app right away.",
+                "distractors": ["figure", "figures", "figuring"]
+            },
+            {
+                "ko": "어디서 잘못됐는지 결국 찾아냈어.",
+                "en": "I finally figured out where it went wrong.",
+                "distractors": ["figure", "figures", "figuring"]
+            },
+            {
+                "ko": "이번 주말에 뭐 할지 아직 못 정했어.",
+                "en": "I haven't figured out what to do this weekend yet.",
+                "distractors": ["figure", "figures", "figuring"]
+            },
+            {
+                "ko": "천천히 알아가면 돼.",
+                "en": "Just figure it out as you go.",
+                "distractors": ["figures", "figured", "figuring"]
+            }
+        ]
     }
 ]
