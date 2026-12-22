@@ -65,6 +65,7 @@ homeworkSearch.addEventListener('input', (e) => {
 
 homeView.addEventListener('scroll', scheduleVirtualListRender, { passive: true });
 window.addEventListener('resize', scheduleVirtualListRender);
+selectedArea.addEventListener('scroll', updateSelectedFade, { passive: true });
 
 function normalizeSearchText(value) {
     return String(value || "")
@@ -383,6 +384,7 @@ function renderBlank(data) {
     sentence.append(before, blankInput, after);
     selectedArea.replaceChildren(sentence);
     availableArea.replaceChildren(createElement('p', 'blank-hint', '빈칸에 들어갈 영어를 입력하세요'));
+    updateSelectedFade();
     checkBtn.disabled = true;
     blankInput.focus({ preventScroll: true });
 }
@@ -395,6 +397,8 @@ function normalizeAnswer(value) {
 function renderWords(resetAvailableScroll = false, addedTile = -1) {
     // 버튼을 다시 그려도 사용자가 보고 있던 대기 단어 목록의 위치를 유지합니다.
     const availableScrollTop = resetAvailableScroll ? 0 : availableArea.scrollTop;
+
+    const selectedScrollTop = resetAvailableScroll ? 0 : selectedArea.scrollTop;
 
     selectedArea.replaceChildren(...selectedTiles.map(tile => {
         const btn = createElement('button', tile === addedTile ? 'word-btn enter' : 'word-btn', wordTiles[tile]);
@@ -414,8 +418,16 @@ function renderWords(resetAvailableScroll = false, addedTile = -1) {
 
     checkBtn.disabled = selectedTiles.length === 0;
 
-    selectedArea.scrollTop = selectedArea.scrollHeight;
+    // 단어를 넣으면 맨 아래를, 뺄 때는 보고 있던 위치를 보여줍니다.
+    selectedArea.scrollTop = addedTile >= 0 ? selectedArea.scrollHeight : selectedScrollTop;
+    updateSelectedFade();
     availableArea.scrollTop = availableScrollTop;
+}
+
+function updateSelectedFade() {
+    const { scrollTop, scrollHeight, clientHeight } = selectedArea;
+    selectedArea.classList.toggle('more-above', !blankInput && scrollTop > 4);
+    selectedArea.classList.toggle('more-below', !blankInput && scrollTop + clientHeight < scrollHeight - 4);
 }
 
 function moveToSelected(tile) {
