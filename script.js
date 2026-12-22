@@ -16,6 +16,7 @@ let wordTiles = [];      // 섞인 단어 타일 (문제가 바뀔 때까지 자
 let selectedTiles = [];  // 선택한 순서대로 담긴 wordTiles 의 인덱스
 let advanceTimer;        // 정답 후 다음 화면으로 넘어가는 타이머
 let correctAnswerWords = [];
+let blankInput = null;   // 빈칸 채우기 문제의 입력칸 (단어 배열 문제에서는 null)
 
 // DOM 요소
 const homeView = document.getElementById('home-view');
@@ -73,7 +74,10 @@ function normalizeSearchText(value) {
 
 function createSearchText(pkg) {
     const questionText = (pkg.questions || [])
-        .flatMap(question => [question.ko, question.en, ...(question.distractors || [])])
+        .flatMap(question => [
+            question.ko, question.en, ...(question.distractors || []),
+            question.meaning, question.sentence, ...(question.answers || [])
+        ])
         .join(" ");
 
     return normalizeSearchText([pkg.title, pkg.type, pkg.date, questionText].join(" "));
@@ -295,19 +299,61 @@ function loadQuestion(index) {
     if (!currentQuestions || currentQuestions.length === 0) return;
 
     const data = currentQuestions[index];
-    correctAnswerWords = data.en.split(" ");
-    
-    wordTiles = shuffleArray([...correctAnswerWords, ...data.distractors]);
-    selectedTiles = [];
     setCorrectState(false);
     progressText.innerText = `${index + 1} / ${currentQuestions.length}`;
     progressTrack.replaceChildren(...currentQuestions.map((_, i) =>
         createElement('i', i < index ? 'done' : i === index ? 'now' : '')
     ));
+    blankInput = null;
+    gameView.classList.toggle('is-blank', Boolean(data.sentence));
+
+    if (data.sentence) {
+        koreanText.innerText = data.meaning;
+        renderBlank(data);
+        return;
+    }
+
     koreanText.innerText = data.ko;
-    
+    correctAnswerWords = data.en.split(" ");
+    wordTiles = shuffleArray([...correctAnswerWords, ...data.distractors]);
+    selectedTiles = [];
+
     // 새 문제를 시작할 때만 대기 단어 목록을 맨 위에서 보여줍니다.
     renderWords(true);
+}
+
+// 빈칸 채우기: 문장 속 ___ 자리에 입력칸을 넣습니다.
+function renderBlank(data) {
+    const [before, after = ""] = data.sentence.split("___");
+
+    blankInput = createElement('input', 'blank-input');
+    blankInput.type = 'text';
+    blankInput.autocomplete = 'off';
+    blankInput.autocapitalize = 'none';
+    blankInput.spellcheck = false;
+    blankInput.enterKeyHint = 'done';
+    blankInput.setAttribute('autocorrect', 'off');
+    blankInput.setAttribute('aria-label', '빈칸에 들어갈 영어');
+    blankInput.addEventListener('input', () => {
+        checkBtn.disabled = !blankInput.value.trim();
+    });
+    blankInput.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' || e.isComposing) return;
+        e.preventDefault();
+        if (!checkBtn.disabled) checkAnswer();
+    });
+
+    const sentence = createElement('p', 'blank-sentence');
+    sentence.append(before, blankInput, after);
+    selectedArea.replaceChildren(sentence);
+    availableArea.replaceChildren(createElement('p', 'blank-hint', '빈칸에 들어갈 영어를 입력하세요'));
+    checkBtn.disabled = true;
+    blankInput.focus({ preventScroll: true });
+}
+
+// 대소문자, 띄어쓰기, 하이픈, 따옴표 모양 차이는 오답으로 보지 않습니다.
+function normalizeAnswer(value) {
+    return normalizeSearchText(value.replace(/[’‘]/g, "'").replace(/[-‐–]/g, " "));
 }
 
 function renderWords(resetAvailableScroll = false, addedTile = -1) {
@@ -387,10 +433,20 @@ function checkAnswer() {
     // 다음 문제로 넘어가는 동안 다시 눌러도 문제를 건너뛰지 않게 합니다.
     if (gameView.classList.contains('is-correct')) return;
 
-    const userAnswer = selectedTiles.map(tile => wordTiles[tile]).join(" ");
-    const actualAnswer = correctAnswerWords.join(" ");
+    let actualAnswer;
+    let isCorrect;
+    if (blankInput) {
+        const { answers, sentence } = currentQuestions[currentIndex];
+        isCorrect = answers.some(answer => normalizeAnswer(answer) === normalizeAnswer(blankInput.value));
+        // answers 는 기본형 → 문장에 맞는 형태 순서라 마지막 답을 문장에 넣어 보여줍니다.
+        actualAnswer = sentence.replace("___", answers[answers.length - 1]);
+    } else {
+        actualAnswer = correctAnswerWords.join(" ");
+        isCorrect = selectedTiles.map(tile => wordTiles[tile]).join(" ") === actualAnswer;
+    }
 
-    if (userAnswer === actualAnswer) {
+    if (isCorrect) {
+        if (blankInput) blankInput.readOnly = true;
         setCorrectState(true);
         progressTrack.children[currentIndex].className = 'done';
         showBurst();
