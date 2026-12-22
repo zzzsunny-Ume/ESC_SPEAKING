@@ -10953,5 +10953,179 @@
                 "distractors": ["figures", "figured", "figuring"]
             }
         ]
+    },
+
+    {
+        "title": "🙋 부탁하기 & 도움 요청하기 (Asking for Favors & Help)",
+        "type":"기초회화",
+        "date": "2026-12-22",
+        "questions": [
+            {
+                "ko": "있잖아, 작은 부탁 하나만 들어줄 수 있어?",
+                "en": "Hey, could you do me a small favor?",
+                "distractors": ["does", "did", "doing"]
+            },
+            {
+                "ko": "이것 좀 잠깐만 들고 있어 줄래? 손이 꽉 찼어.",
+                "en": "Can you hold this for a sec? My hands are full.",
+                "distractors": ["holds", "held", "holding"]
+            },
+            {
+                "ko": "이거 옮기는 것 좀 도와줄 수 있어?",
+                "en": "Could you give me a hand moving this?",
+                "distractors": ["gives", "gave", "giving"]
+            },
+            {
+                "ko": "괜찮으면 내 노트북 좀 봐줄래? 전원이 안 켜져.",
+                "en": "If you don't mind, could you take a look at my laptop? It won't turn on.",
+                "distractors": ["takes", "took", "taking"]
+            },
+            {
+                "ko": "정말 미안한데, 내일 나 좀 대신해 줄 수 있어?",
+                "en": "I'm really sorry, but could you cover for me tomorrow?",
+                "distractors": ["covers", "covered", "covering"]
+            },
+            {
+                "ko": "가는 길이면 나 공항에 좀 내려 줄 수 있어?",
+                "en": "If it's on your way, could you drop me off at the airport?",
+                "distractors": ["drops", "dropped", "dropping"]
+            },
+            {
+                "ko": "만 원만 빌려줄 수 있어? 내일 갚을게.",
+                "en": "Can you lend me 10,000 won? I'll pay you back tomorrow.",
+                "distractors": ["pays", "paid", "paying"]
+            },
+            {
+                "ko": "너 바쁜 거 아는데, 이 보고서 좀 훑어봐 줄 수 있어?",
+                "en": "I know you're busy, but could you look over this report?",
+                "distractors": ["looks", "looked", "looking"]
+            },
+            {
+                "ko": "전혀 부담 갖지 마, 안 되면 그냥 거절해도 돼.",
+                "en": "No pressure at all. You can just say no if you can't.",
+                "distractors": ["says", "said", "saying"]
+            },
+            {
+                "ko": "진짜 고마워, 하나 빚졌다! 다음에 내가 갚을게.",
+                "en": "Thanks so much, I owe you one! I'll return the favor next time.",
+                "distractors": ["owes", "owed", "owing"]
+            }
+        ]
+    },
+
+    {
+        "title": "🔋 도어락 배터리 방전 (Locked Out by a Dead Door Lock)",
+        "type":"롤플레잉",
+        "date": "2026-12-22",
+        "questions": [
+            {
+                "ko": "밤 열한 시에 집에 왔는데 도어락이 아예 반응을 안 해",
+                "en": "I got home at eleven at night, but my door lock won't respond at all.",
+                "distractors": ["responds", "responded", "responding"]
+            },
+            {
+                "ko": "번호판에 불조차 안 들어오는 거 보니까 배터리가 나갔나 봐",
+                "en": "The keypad won't even light up, so the battery must be dead.",
+                "distractors": ["lights", "lit", "lighting"]
+            },
+            {
+                "ko": "게다가 하필 오늘 내 폰 배터리가 오 퍼센트밖에 안 남았어",
+                "en": "And today of all days, my phone is down to five percent.",
+                "distractors": ["was", "been", "being"]
+            },
+            {
+                "ko": "도어락 밑에 구 볼트 건전지를 대면 밖에서도 열 수 있다고 들었어",
+                "en": "I heard you can open it from outside by holding a 9-volt battery to the bottom.",
+                "distractors": ["hold", "holds", "held"]
+            },
+            {
+                "ko": "아파트 앞 편의점까지 뛰어가서 사천 원짜리 건전지를 샀어",
+                "en": "I ran to the convenience store outside my building and bought a 4,000-won battery.",
+                "distractors": ["run", "runs", "running"]
+            },
+            {
+                "ko": "근데 건전지를 갖다 대고 있는데도 도어락이 꿈쩍도 안 해",
+                "en": "But even with the battery pressed against it, the lock won't budge.",
+                "distractors": ["budges", "budged", "budging"]
+            },
+            {
+                "ko": "알고 보니 내내 건전지를 반대로 대고 있었더라",
+                "en": "It turns out I was holding the battery the wrong way the whole time.",
+                "distractors": ["turn", "turned", "turning"]
+            },
+            {
+                "ko": "방향을 바꿔서 대니까 삐리릭 소리가 나면서 드디어 문이 열렸어",
+                "en": "When I flipped it around, the lock beeped and the door finally opened.",
+                "distractors": ["open", "opens", "opening"]
+            },
+            {
+                "ko": "들어와서 제일 먼저 한 일은 도어락 건전지 가는 거였어",
+                "en": "The first thing I did inside was replace the batteries in the door lock.",
+                "distractors": ["replaces", "replaced", "replacing"]
+            },
+            {
+                "ko": "앞으로는 도어락이 삑삑거리기 시작하면 바로 건전지 바꿀 거야",
+                "en": "From now on, I'll change the batteries as soon as the lock starts beeping.",
+                "distractors": ["changes", "changed", "changing"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 (병에) 걸리다 / 아프기 시작하다 (come down with ~)",
+        "type":"문장반복",
+        "date": "2026-12-22",
+        "questions": [
+            {
+                "ko": "나 감기 걸리려는 것 같아.",
+                "en": "I think I'm coming down with a cold.",
+                "distractors": ["come", "comes", "came"]
+            },
+            {
+                "ko": "우리 아들이 현장학습 바로 전에 독감에 걸렸어.",
+                "en": "My son came down with the flu right before his field trip.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "회식 끝나고 팀원 절반이 식중독에 걸렸어.",
+                "en": "Half of my team came down with food poisoning after the company dinner.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "이번 겨울엔 감기에 한 번도 안 걸렸어.",
+                "en": "I haven't come down with a single cold this winter.",
+                "distractors": ["comes", "came", "coming"]
+            },
+            {
+                "ko": "그녀는 열이 나서 콘서트를 취소해야 했어.",
+                "en": "She came down with a fever and had to cancel the concert.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "요즘 사무실 사람들이 다 뭔가에 걸리는 것 같아.",
+                "en": "It seems like everyone at the office is coming down with something lately.",
+                "distractors": ["come", "comes", "came"]
+            },
+            {
+                "ko": "열이 나면 그냥 집에 있어.",
+                "en": "If you come down with a fever, just stay home.",
+                "distractors": ["comes", "came", "coming"]
+            },
+            {
+                "ko": "나는 환절기만 되면 항상 뭔가에 걸려.",
+                "en": "I always come down with something when the seasons change.",
+                "distractors": ["comes", "came", "coming"]
+            },
+            {
+                "ko": "걔 결혼식 전날 코로나에 걸렸어.",
+                "en": "He came down with COVID the day before his wedding.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "우리 애가 뭔가 걸린 것 같아서 일찍 퇴근할게.",
+                "en": "My kid might be coming down with something, so I'm leaving work early.",
+                "distractors": ["come", "comes", "came"]
+            }
+        ]
     }
 ]
