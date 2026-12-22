@@ -9,11 +9,12 @@ let filteredHomeworkPackages = [];
 let visibleHomeworkRange = "";
 let scrollAnimationFrame;
 
-const HOMEWORK_ROW_HEIGHT = 94;
+const HOMEWORK_ROW_HEIGHT = 92; // style.css 의 .homework-item 높이와 같아야 합니다.
 const HOMEWORK_OVERSCAN = 6;
 
-let selectedWords = [];
-let availableWords = [];
+let wordTiles = [];      // 섞인 단어 타일 (문제가 바뀔 때까지 자리가 고정됩니다)
+let selectedTiles = [];  // 선택한 순서대로 담긴 wordTiles 의 인덱스
+let advanceTimer;        // 정답 후 다음 화면으로 넘어가는 타이머
 let correctAnswerWords = [];
 
 // DOM 요소
@@ -22,13 +23,14 @@ const gameView = document.getElementById('game-view');
 const completeView = document.getElementById('complete-view'); 
 const homeworkList = document.getElementById('homework-list');
 const progressText = document.getElementById('progress-text');
+const progressTrack = document.getElementById('progress-track');
 const koreanText = document.getElementById('korean-text');
 const selectedArea = document.getElementById('selected-area');
 const availableArea = document.getElementById('available-area');
 const checkBtn = document.getElementById('check-btn');
 const errorModal = document.getElementById('error-modal');
 const correctAnswerDisplay = document.getElementById('correct-answer-text');
-const emojiContainer = document.getElementById('emoji-container');
+const burstContainer = document.getElementById('burst-container');
 const typeFilter = document.getElementById('type-filter'); // 필터 요소 추가
 const homeworkSearch = document.getElementById('homework-search');
 
@@ -38,9 +40,16 @@ document.getElementById('retry-btn').addEventListener('click', retryQuestion);
 document.getElementById('back-btn').addEventListener('click', showHomeView);
 document.getElementById('go-home-btn').addEventListener('click', showHomeView);
 
-// 필터 변경 이벤트 리스너 추가
-typeFilter.addEventListener('change', (e) => {
-    currentFilter = e.target.value;
+// 필터 칩 선택
+typeFilter.addEventListener('click', (e) => {
+    const chip = e.target.closest('.filter-chip');
+    if (!chip) return;
+
+    currentFilter = chip.dataset.type;
+    typeFilter.querySelectorAll('.filter-chip').forEach(el => {
+        el.setAttribute('aria-pressed', String(el === chip));
+    });
+    chip.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
     renderHomeList();
 });
 
@@ -90,11 +99,46 @@ async function initApp() {
         });
 
         homeworkPackages.sort((a, b) => new Date(b.date) - new Date(a.date));
+        renderTypeFilter();
         renderHomeList();
     } catch (error) {
-        document.querySelector('.widget-header span').innerText = "오류 발생";
-        homeworkList.innerHTML = "<p style='color:red; font-size:14px;'>데이터 로드에 실패했습니다.</p>";
+        document.getElementById('brand-name').innerText = "오류 발생";
+        homeworkList.innerHTML = "<p class='empty-message'>데이터 로드에 실패했습니다.</p>";
     }
+}
+
+// 데이터에 있는 유형만 숙제가 많은 순서로 보여줍니다.
+function renderTypeFilter() {
+    const counts = new Map();
+    homeworkPackages.forEach(({ type }) => {
+        if (type) counts.set(type, (counts.get(type) || 0) + 1);
+    });
+    const types = [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a));
+
+    typeFilter.replaceChildren(...['all', ...types].map(type => {
+        const chip = createElement('button', 'filter-chip', type === 'all' ? '전체' : type);
+        chip.dataset.type = type;
+        chip.setAttribute('aria-pressed', String(type === currentFilter));
+        return chip;
+    }));
+}
+
+function createElement(tag, className, text) {
+    const element = document.createElement(tag);
+    element.className = className;
+    if (text !== undefined) element.textContent = text;
+    return element;
+}
+
+// "🔋 도어락 배터리 방전 (Lock...)" → 이모지 / 제목 / 괄호 속 영어로 나눕니다.
+function splitTitle(title) {
+    const [, emoji = '', rest] = title.match(/^((?:\p{RI}{2}|\p{Extended_Pictographic}(?:\uFE0F|\p{Emoji_Modifier}|\u200D\p{Extended_Pictographic})*)?)\s*(.*)$/su);
+    const [, main, sub = ''] = rest.match(/^(.+?)(?:\s*\(([^()]*[A-Za-z][^()]*)\))?$/s) || [null, rest];
+    return { emoji, main, sub };
+}
+
+function formatDate(date) {
+    return String(date).replaceAll('-', '.');
 }
 
 function renderHomeList() {
@@ -119,13 +163,20 @@ function renderHomeList() {
         return;
     }
 
-    const spacer = document.createElement('div');
-    spacer.className = 'virtual-list-spacer';
+    // 전체 목록에서는 가장 최신 숙제를 큰 카드로 먼저 보여줍니다.
+    if (currentFilter === "all" && !searchQuery) {
+        const [latest, ...rest] = filteredHomeworkPackages;
+        filteredHomeworkPackages = rest;
+        homeworkList.append(createFeaturedCard(latest), createElement('div', 'list-label', `지난 숙제 ${rest.length}개`));
+    } else {
+        homeworkList.append(createElement('div', 'list-label', `숙제 ${filteredHomeworkPackages.length}개`));
+    }
+
+    const spacer = createElement('div', 'virtual-list-spacer');
     spacer.style.height = `${filteredHomeworkPackages.length * HOMEWORK_ROW_HEIGHT}px`;
 
-    const itemsLayer = document.createElement('div');
-    itemsLayer.className = 'virtual-list-items';
-    homeworkList.append(spacer, itemsLayer);
+    spacer.append(createElement('div', 'virtual-list-items'));
+    homeworkList.append(spacer);
 
     // 검색이나 필터가 바뀔 때는 새 결과의 첫 항목부터 보여줍니다.
     homeworkList.scrollTop = 0;
@@ -147,10 +198,11 @@ function renderVisibleHomeworkItems() {
     if (!itemsLayer || filteredHomeworkPackages.length === 0) return;
 
     const viewportHeight = homeworkList.clientHeight;
-    const startIndex = Math.max(0, Math.floor(homeworkList.scrollTop / HOMEWORK_ROW_HEIGHT) - HOMEWORK_OVERSCAN);
+    const scrollTop = homeworkList.scrollTop - itemsLayer.parentElement.offsetTop;
+    const startIndex = Math.max(0, Math.floor(scrollTop / HOMEWORK_ROW_HEIGHT) - HOMEWORK_OVERSCAN);
     const endIndex = Math.min(
         filteredHomeworkPackages.length,
-        Math.ceil((homeworkList.scrollTop + viewportHeight) / HOMEWORK_ROW_HEIGHT) + HOMEWORK_OVERSCAN
+        Math.ceil((scrollTop + viewportHeight) / HOMEWORK_ROW_HEIGHT) + HOMEWORK_OVERSCAN
     );
     const nextRange = `${startIndex}:${endIndex}`;
 
@@ -166,17 +218,42 @@ function renderVisibleHomeworkItems() {
     itemsLayer.style.transform = `translateY(${startIndex * HOMEWORK_ROW_HEIGHT}px)`;
 }
 
+function createFeaturedCard(pkg) {
+    const { main, sub } = splitTitle(pkg.title);
+    const card = createElement('button', 'featured');
+    card.innerHTML = '<svg class="card-clover" aria-hidden="true"><use href="#clover"/></svg>';
+
+    const foot = createElement('span', 'featured-foot');
+    foot.append(
+        createElement('span', '', `${pkg.type || '미분류'} · ${pkg.questions.length}문장 · ${formatDate(pkg.date)}`),
+        createElement('span', 'featured-go', '시작하기')
+    );
+    card.append(createElement('span', 'featured-label', '최신 숙제'), createElement('span', 'featured-title', main));
+    if (sub) card.append(createElement('span', 'featured-sub', sub));
+    card.append(foot);
+    card.onclick = () => startHomework(pkg.id);
+    return card;
+}
+
 function createHomeworkItem(pkg) {
-    const itemRow = document.createElement('div');
-    itemRow.className = 'homework-item';
+    const { emoji, main, sub } = splitTitle(pkg.title);
+    const itemRow = createElement('button', 'homework-item');
     itemRow.title = pkg.title;
-    itemRow.innerHTML = `
-        <div class="item-title-row">
-            <div class="item-title">${pkg.title}</div>
-            <span class="item-type-badge">${pkg.type || '미분류'}</span>
-        </div>
-        <div class="item-date">${pkg.date}</div>
-    `;
+
+    const icon = createElement('span', 'item-icon');
+    icon.setAttribute('aria-hidden', 'true');
+    icon.append(createElement('span', '', emoji));
+
+    const body = createElement('span', 'item-body');
+    body.append(createElement('div', sub ? 'item-title has-sub' : 'item-title', main));
+    if (sub) body.append(createElement('div', 'item-sub', sub));
+
+    const meta = createElement('div', 'item-meta');
+    meta.append(createElement('b', '', pkg.type || '미분류'), ` · ${formatDate(pkg.date)}`);
+    body.append(meta);
+
+    itemRow.append(icon, body);
+    itemRow.insertAdjacentHTML('beforeend', '<svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>');
     itemRow.onclick = () => startHomework(pkg.id);
     return itemRow;
 }
@@ -198,6 +275,8 @@ function startHomework(packageId) {
 }
 
 function showHomeView() {
+    clearTimeout(advanceTimer);
+    setCorrectState(false);
     gameView.classList.add('hidden');
     completeView.classList.add('hidden');
     homeView.classList.remove('hidden');
@@ -218,75 +297,76 @@ function loadQuestion(index) {
     const data = currentQuestions[index];
     correctAnswerWords = data.en.split(" ");
     
-    availableWords = [...correctAnswerWords, ...data.distractors];
-    shuffleArray(availableWords);
-    
-    selectedWords = [];
+    wordTiles = shuffleArray([...correctAnswerWords, ...data.distractors]);
+    selectedTiles = [];
+    setCorrectState(false);
     progressText.innerText = `${index + 1} / ${currentQuestions.length}`;
+    progressTrack.replaceChildren(...currentQuestions.map((_, i) =>
+        createElement('i', i < index ? 'done' : i === index ? 'now' : '')
+    ));
     koreanText.innerText = data.ko;
     
     // 새 문제를 시작할 때만 대기 단어 목록을 맨 위에서 보여줍니다.
     renderWords(true);
 }
 
-function renderWords(resetAvailableScroll = false) {
+function renderWords(resetAvailableScroll = false, addedTile = -1) {
     // 버튼을 다시 그려도 사용자가 보고 있던 대기 단어 목록의 위치를 유지합니다.
     const availableScrollTop = resetAvailableScroll ? 0 : availableArea.scrollTop;
 
-    selectedArea.innerHTML = "";
-    availableArea.innerHTML = "";
+    selectedArea.replaceChildren(...selectedTiles.map(tile => {
+        const btn = createElement('button', tile === addedTile ? 'word-btn enter' : 'word-btn', wordTiles[tile]);
+        btn.onclick = () => moveToAvailable(tile);
+        return btn;
+    }));
 
-    selectedWords.forEach((word, idx) => {
-        const btn = document.createElement('button');
-        btn.className = 'word-btn';
-        btn.innerText = word;
-        btn.onclick = () => moveToAvailable(idx);
-        selectedArea.appendChild(btn);
-    });
+    // 사용한 단어는 빈자리로 남겨 나머지 단어가 움직이지 않게 합니다.
+    availableArea.replaceChildren(...wordTiles.map((word, tile) => {
+        const used = selectedTiles.includes(tile);
+        const btn = createElement('button', used ? 'word-btn used' : 'word-btn', word);
+        btn.disabled = used;
+        if (used) btn.setAttribute('aria-hidden', 'true');
+        btn.onclick = () => moveToSelected(tile);
+        return btn;
+    }));
 
-    availableWords.forEach((word, idx) => {
-        const btn = document.createElement('button');
-        btn.className = 'word-btn';
-        btn.innerText = word;
-        btn.onclick = () => moveToSelected(idx);
-        availableArea.appendChild(btn);
-    });
-
-    checkBtn.disabled = selectedWords.length === 0;
+    checkBtn.disabled = selectedTiles.length === 0;
 
     selectedArea.scrollTop = selectedArea.scrollHeight;
     availableArea.scrollTop = availableScrollTop;
 }
 
-function moveToSelected(index) {
-    const word = availableWords.splice(index, 1)[0];
-    selectedWords.push(word);
+function moveToSelected(tile) {
+    selectedTiles.push(tile);
+    renderWords(false, tile);
+}
+
+function moveToAvailable(tile) {
+    selectedTiles = selectedTiles.filter(selected => selected !== tile);
     renderWords();
 }
 
-function moveToAvailable(index) {
-    const word = selectedWords.splice(index, 1)[0];
-    availableWords.push(word);
-    renderWords();
+function setCorrectState(isCorrect) {
+    gameView.classList.toggle('is-correct', isCorrect);
+    checkBtn.innerText = isCorrect ? '정답이에요!' : '확인';
 }
 
-function showEmojiBurst() {
-    const emojis = ['✨', '🎉', '👏', '🤩', '🔥', '💯'];
-    const particleCount = 12; 
+// 같은 색조의 클로버 조각이 퍼지는 정답 효과
+function showBurst() {
+    const tones = ['--tone-4', '--tone-6', '--tone-7', '--glow'];
 
-    for (let i = 0; i < particleCount; i++) {
-        const particle = document.createElement('div');
-        particle.className = 'emoji-particle';
-        particle.innerText = emojis[Math.floor(Math.random() * emojis.length)];
-        
-        const tx = (Math.random() - 0.5) * 300; 
-        const ty = (Math.random() - 0.5) * 300; 
-        
-        particle.style.setProperty('--tx', `${tx}px`);
-        particle.style.setProperty('--ty', `${ty}px`);
-        
-        emojiContainer.appendChild(particle);
-        
+    for (let i = 0; i < 14; i++) {
+        const particle = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        particle.setAttribute('class', 'burst-particle');
+        particle.innerHTML = '<use href="#clover"/>';
+
+        particle.style.setProperty('--tone', `var(${tones[i % tones.length]})`);
+        particle.style.setProperty('--size', `${16 + Math.random() * 26}px`);
+        particle.style.setProperty('--tx', `${(Math.random() - 0.5) * 340}px`);
+        particle.style.setProperty('--ty', `${(Math.random() - 0.5) * 340}px`);
+        particle.style.setProperty('--turn', `${(Math.random() - 0.5) * 240}deg`);
+
+        burstContainer.appendChild(particle);
         setTimeout(() => particle.remove(), 1000);
     }
 }
@@ -295,33 +375,40 @@ function showCompleteScreen() {
     gameView.classList.add('hidden');
     completeView.classList.remove('hidden');
 
-    document.getElementById('complete-hw-title').innerText = currentHomeworkTitle;
+    document.getElementById('complete-hw-title').innerText = splitTitle(currentHomeworkTitle).main;
+    document.getElementById('complete-count').innerText = `${currentQuestions.length}문장 완료`;
     
     const now = new Date();
     const formattedTime = `${now.getFullYear()}. ${String(now.getMonth() + 1).padStart(2, '0')}. ${String(now.getDate()).padStart(2, '0')} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
-    document.getElementById('complete-time').innerText = `인증 일시: ${formattedTime}`;
+    document.getElementById('complete-time').innerText = formattedTime;
 }
 
 function checkAnswer() {
-    const userAnswer = selectedWords.join(" ");
+    // 다음 문제로 넘어가는 동안 다시 눌러도 문제를 건너뛰지 않게 합니다.
+    if (gameView.classList.contains('is-correct')) return;
+
+    const userAnswer = selectedTiles.map(tile => wordTiles[tile]).join(" ");
     const actualAnswer = correctAnswerWords.join(" ");
 
     if (userAnswer === actualAnswer) {
-        showEmojiBurst(); 
+        setCorrectState(true);
+        progressTrack.children[currentIndex].className = 'done';
+        showBurst();
         currentIndex++;
         
         if (currentIndex < currentQuestions.length) {
-            setTimeout(() => {
+            advanceTimer = setTimeout(() => {
                 loadQuestion(currentIndex);
-            }, 500);
+            }, 700);
         } else {
-            setTimeout(() => {
+            advanceTimer = setTimeout(() => {
                 showCompleteScreen();
-            }, 600);
+            }, 800);
         }
     } else {
         correctAnswerDisplay.innerText = actualAnswer;
         errorModal.style.display = "flex";
+        document.getElementById('retry-btn').focus({ focusVisible: false });
     }
 }
 

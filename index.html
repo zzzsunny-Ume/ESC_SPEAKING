@@ -3,28 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f3faf6">
     <title>English Ordering Widget</title>
+    <link rel="preload" href="fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- 공용 클로버 심볼 -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <path id="leaf" d="M12 11.6C7.4 9.4 6.4 3.9 9.3 3c1.4-.4 2.5.6 2.7 1.7.2-1.1 1.3-2.1 2.7-1.7 2.9.9 1.9 6.4-2.7 8.6Z"/>
+            <symbol id="clover" viewBox="0 0 24 24">
+                <g transform="rotate(45 12 12)">
+                    <use href="#leaf"/>
+                    <use href="#leaf" transform="rotate(90 12 12)"/>
+                    <use href="#leaf" transform="rotate(180 12 12)"/>
+                    <use href="#leaf" transform="rotate(270 12 12)"/>
+                </g>
+            </symbol>
+        </defs>
+    </svg>
+
     <div class="widget-container">
         <div id="home-view" class="view-panel">
-            <div class="widget-header">
-                <span>🍀ESC_SPEAKING🍀</span>
-                <select id="type-filter" class="type-filter">
-                    <option value="all">전체</option>
-                    <option value="롤플레잉">롤플레잉</option>
-                    <option value="기초회화">기초회화</option>
-                    <option value="문장반복">문장반복</option>
-                    <option value="대화">대화</option>
-                    <option value="오픽">오픽</option>
-                </select>
-            </div>
+            <header class="widget-header">
+                <svg class="brand-mark" aria-hidden="true"><use href="#clover"/></svg>
+                <span id="brand-name">ESC_SPEAKING</span>
+            </header>
             <div class="search-box">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
                 <input id="homework-search" type="search" placeholder="제목 · 내용 검색" autocomplete="off" aria-label="숙제 제목과 내용 검색">
             </div>
+            <div id="type-filter" class="type-filter" role="group" aria-label="숙제 유형"></div>
             <div id="homework-list" class="list-container"></div>
             <footer class="site-footer">
                 <p>이 페이지의 모든 콘텐츠는 ESC(이상한 스피킹 클럽) 운영자에게 귀속됩니다.</p>
@@ -34,38 +46,48 @@
 
         <div id="game-view" class="view-panel hidden">
             <div class="game-header">
-                <button id="back-btn" class="back-btn">✕</button>
+                <button id="back-btn" class="back-btn" aria-label="홈으로 돌아가기">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+                </button>
+                <div class="progress-track" id="progress-track" aria-hidden="true"></div>
                 <div class="progress" id="progress-text">1 / 10</div>
             </div>
-            
+
             <div class="korean-text" id="korean-text">로딩 중...</div>
             <div class="selected-area" id="selected-area"></div>
             <div class="available-area" id="available-area"></div>
-            
+
             <button class="check-btn" id="check-btn" disabled>확인</button>
         </div>
 
         <div id="complete-view" class="view-panel hidden">
             <div class="complete-content">
-                <div class="complete-icon">🏆</div>
-                <div class="complete-title">Mission Complete!</div>
-                <div class="complete-homework-title" id="complete-hw-title">숙제 제목</div>
-                <div class="complete-time" id="complete-time">클리어 시간</div>
-                
+                <div class="complete-card">
+                    <svg class="card-clover" aria-hidden="true"><use href="#clover"/></svg>
+                    <div class="complete-brand">ESC_SPEAKING</div>
+                    <div class="complete-title">Mission<br>Complete!</div>
+                    <div class="complete-homework-title" id="complete-hw-title">숙제 제목</div>
+                    <div class="complete-meta">
+                        <span id="complete-count"></span>
+                        <span id="complete-time">클리어 시간</span>
+                    </div>
+                </div>
                 <div class="complete-message">
-                    이 화면을 캡처해서<br>톡방에 보내어 인증해주세요 📸
+                    이 화면을 캡처해서<br>톡방에 보내어 인증해주세요
                 </div>
             </div>
             <button class="check-btn" id="go-home-btn">홈으로 돌아가기</button>
         </div>
 
-        <div id="emoji-container"></div>
+        <div id="burst-container" aria-hidden="true"></div>
 
-        <div class="modal" id="error-modal">
-            <div class="modal-title">오답입니다 😢</div>
-            <div class="modal-subtitle">올바른 문장</div>
-            <div class="modal-correct-text" id="correct-answer-text"></div>
-            <button class="modal-btn" id="retry-btn">다시 하기</button>
+        <div class="modal" id="error-modal" role="alertdialog" aria-modal="true" aria-labelledby="error-title" aria-describedby="correct-answer-text">
+            <div class="modal-sheet">
+                <div class="modal-title" id="error-title">오답입니다</div>
+                <div class="modal-subtitle">올바른 문장</div>
+                <div class="modal-correct-text" id="correct-answer-text"></div>
+                <button class="modal-btn" id="retry-btn">다시 하기</button>
+            </div>
         </div>
     </div>
 
