@@ -8,6 +8,7 @@ let searchRenderTimer;
 let filteredHomeworkPackages = [];
 let visibleHomeworkRange = "";
 let scrollAnimationFrame;
+let lastHomeScroll = 0;  // 스크롤 방향 판단과 홈 복귀 시 위치 복원에 사용
 
 const HOMEWORK_ROW_HEIGHT = 92; // style.css 의 .homework-item 높이와 같아야 합니다.
 const HOMEWORK_OVERSCAN = 6;
@@ -33,6 +34,7 @@ const errorModal = document.getElementById('error-modal');
 const correctAnswerDisplay = document.getElementById('correct-answer-text');
 const burstContainer = document.getElementById('burst-container');
 const typeFilter = document.getElementById('type-filter'); // 필터 요소 추가
+const homeTools = document.getElementById('home-tools');
 const homeworkSearch = document.getElementById('homework-search');
 
 // 이벤트 리스너
@@ -61,7 +63,7 @@ homeworkSearch.addEventListener('input', (e) => {
     searchRenderTimer = setTimeout(renderHomeList, 80);
 });
 
-homeworkList.addEventListener('scroll', scheduleVirtualListRender, { passive: true });
+homeView.addEventListener('scroll', scheduleVirtualListRender, { passive: true });
 window.addEventListener('resize', scheduleVirtualListRender);
 
 function normalizeSearchText(value) {
@@ -146,6 +148,10 @@ function formatDate(date) {
 }
 
 function renderHomeList() {
+    // 검색이나 필터가 바뀔 때는 새 결과의 첫 항목부터 보여줍니다.
+    const listTop = homeworkList.offsetTop - homeTools.offsetHeight;
+    if (homeView.scrollTop > listTop) homeView.scrollTop = lastHomeScroll = listTop;
+
     homeworkList.innerHTML = "";
     const searchTerms = searchQuery ? searchQuery.split(" ") : [];
     
@@ -183,8 +189,6 @@ function renderHomeList() {
     spacer.append(createElement('div', 'virtual-list-items'));
     homeworkList.append(spacer);
 
-    // 검색이나 필터가 바뀔 때는 새 결과의 첫 항목부터 보여줍니다.
-    homeworkList.scrollTop = 0;
     visibleHomeworkRange = "";
     renderVisibleHomeworkItems();
 }
@@ -194,16 +198,30 @@ function scheduleVirtualListRender() {
 
     scrollAnimationFrame = requestAnimationFrame(() => {
         scrollAnimationFrame = undefined;
+        updateHomeTools();
         renderVisibleHomeworkItems();
     });
+}
+
+// 아래로 내리면 검색창을 접고 유형 버튼만 남기며, 위로 올리면 다시 펼칩니다.
+function updateHomeTools() {
+    if (homeView.classList.contains('hidden')) return;
+
+    const scrollTop = homeView.scrollTop;
+    const moved = scrollTop - lastHomeScroll;
+    const isPinned = scrollTop > homeworkList.offsetTop - homeTools.offsetHeight + homeworkSearch.offsetHeight;
+
+    if (!isPinned) homeTools.classList.remove('compact');
+    else if (Math.abs(moved) > 4) homeTools.classList.toggle('compact', moved > 0 && document.activeElement !== homeworkSearch);
+    lastHomeScroll = scrollTop;
 }
 
 function renderVisibleHomeworkItems() {
     const itemsLayer = homeworkList.querySelector('.virtual-list-items');
     if (!itemsLayer || filteredHomeworkPackages.length === 0) return;
 
-    const viewportHeight = homeworkList.clientHeight;
-    const scrollTop = homeworkList.scrollTop - itemsLayer.parentElement.offsetTop;
+    const viewportHeight = homeView.clientHeight;
+    const scrollTop = homeView.getBoundingClientRect().top - itemsLayer.parentElement.getBoundingClientRect().top;
     const startIndex = Math.max(0, Math.floor(scrollTop / HOMEWORK_ROW_HEIGHT) - HOMEWORK_OVERSCAN);
     const endIndex = Math.min(
         filteredHomeworkPackages.length,
@@ -284,6 +302,7 @@ function startHomework(packageId) {
     currentHomeworkTitle = targetPackage.title; 
     currentIndex = 0;
     
+    lastHomeScroll = homeView.scrollTop;
     homeView.classList.add('hidden');
     completeView.classList.add('hidden');
     gameView.classList.remove('hidden');
@@ -296,7 +315,11 @@ function showHomeView() {
     setCorrectState(false);
     gameView.classList.add('hidden');
     completeView.classList.add('hidden');
-    homeView.classList.remove('hidden');
+    if (homeView.classList.contains('hidden')) {
+        homeView.classList.remove('hidden');
+        homeView.scrollTop = lastHomeScroll; // 보던 위치로 돌아갑니다.
+        renderVisibleHomeworkItems();
+    }
     errorModal.style.display = "none";
 }
 
