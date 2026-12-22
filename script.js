@@ -167,11 +167,12 @@ function renderHomeList() {
         return;
     }
 
-    // 전체 목록에서는 가장 최신 숙제를 큰 카드로 먼저 보여줍니다.
+    // 전체 목록에서는 가장 최근 날짜의 숙제를 모두 큰 카드에 모아 보여줍니다.
     if (currentFilter === "all" && !searchQuery) {
-        const [latest, ...rest] = filteredHomeworkPackages;
-        filteredHomeworkPackages = rest;
-        homeworkList.append(createFeaturedCard(latest), createElement('div', 'list-label', `지난 숙제 ${rest.length}개`));
+        const latestDate = filteredHomeworkPackages[0].date;
+        const latest = filteredHomeworkPackages.filter(pkg => pkg.date === latestDate);
+        filteredHomeworkPackages = filteredHomeworkPackages.slice(latest.length);
+        homeworkList.append(createFeaturedCard(latest), createElement('div', 'list-label', `지난 숙제 ${filteredHomeworkPackages.length}개`));
     } else {
         homeworkList.append(createElement('div', 'list-label', `숙제 ${filteredHomeworkPackages.length}개`));
     }
@@ -222,21 +223,33 @@ function renderVisibleHomeworkItems() {
     itemsLayer.style.transform = `translateY(${startIndex * HOMEWORK_ROW_HEIGHT}px)`;
 }
 
-function createFeaturedCard(pkg) {
-    const { main, sub } = splitTitle(pkg.title);
-    const card = createElement('button', 'featured');
+function createFeaturedCard(packages) {
+    const card = createElement('section', 'featured');
     card.innerHTML = '<svg class="card-clover" aria-hidden="true"><use href="#clover"/></svg>';
 
-    const foot = createElement('span', 'featured-foot');
-    foot.append(
-        createElement('span', '', `${pkg.type || '미분류'} · ${pkg.questions.length}문장 · ${formatDate(pkg.date)}`),
-        createElement('span', 'featured-go', '시작하기')
+    const head = createElement('div', 'featured-head');
+    head.append(
+        createElement('span', 'featured-label', `최신 숙제 ${packages.length}개`),
+        createElement('span', '', formatDate(packages[0].date))
     );
-    card.append(createElement('span', 'featured-label', '최신 숙제'), createElement('span', 'featured-title', main));
-    if (sub) card.append(createElement('span', 'featured-sub', sub));
-    card.append(foot);
-    card.onclick = () => startHomework(pkg.id);
+    card.append(head, ...packages.map(createFeaturedItem));
     return card;
+}
+
+function createFeaturedItem(pkg) {
+    const { main, sub } = splitTitle(pkg.title);
+    const item = createElement('button', 'featured-item');
+    item.title = pkg.title;
+
+    const body = createElement('span', 'item-body');
+    body.append(createElement('div', 'featured-title', main));
+    if (sub) body.append(createElement('div', 'featured-sub', sub));
+    body.append(createElement('div', 'featured-meta', `${pkg.type || '미분류'} · ${pkg.questions.length}문장`));
+
+    item.append(body);
+    item.insertAdjacentHTML('beforeend', '<span class="featured-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>');
+    item.onclick = () => startHomework(pkg.id);
+    return item;
 }
 
 function createHomeworkItem(pkg) {
