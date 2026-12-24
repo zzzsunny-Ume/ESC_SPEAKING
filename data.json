@@ -11127,5 +11127,179 @@
                 "distractors": ["come", "comes", "came"]
             }
         ]
+    },
+
+    {
+        "title": "🎉 축하하기 & 기쁜 소식 나누기 (Congratulations & Sharing Good News)",
+        "type":"기초회화",
+        "date": "2026-12-24",
+        "questions": [
+            {
+                "ko": "와, 축하해! 너라면 해낼 줄 알았어.",
+                "en": "Wow, congratulations! I knew you could do it.",
+                "distractors": ["know", "knows", "knowing"]
+            },
+            {
+                "ko": "너 승진했다고 들었어! 진짜 잘됐다.",
+                "en": "I heard you got promoted! I'm so happy for you.",
+                "distractors": ["hear", "hears", "hearing"]
+            },
+            {
+                "ko": "넌 충분히 그럴 자격 있어. 이걸 위해 정말 열심히 했잖아.",
+                "en": "You totally deserve it. You worked so hard for this.",
+                "distractors": ["deserves", "deserved", "deserving"]
+            },
+            {
+                "ko": "이건 꼭 축하해야지! 오늘 저녁은 내가 쏠게.",
+                "en": "This calls for a celebration! Dinner's on me tonight.",
+                "distractors": ["call", "called", "calling"]
+            },
+            {
+                "ko": "너 진짜 자랑스럽다. 그동안 노력한 게 드디어 결실을 맺었네!",
+                "en": "I'm so proud of you. All your hard work finally paid off!",
+                "distractors": ["pay", "pays", "paying"]
+            },
+            {
+                "ko": "나 합격한 거 알자마자 바로 너한테 전화한 거야!",
+                "en": "I called you right after I found out I passed!",
+                "distractors": ["find", "finds", "finding"]
+            },
+            {
+                "ko": "나 엄청난 소식 있어. 우리 결혼해!",
+                "en": "I have some big news. We're getting married!",
+                "distractors": ["get", "gets", "got"]
+            },
+            {
+                "ko": "와, 완전 좋은 소식이다! 너희 둘 진짜 잘 어울려.",
+                "en": "Wow, that's great news! You two look so good together.",
+                "distractors": ["looks", "looked", "looking"]
+            },
+            {
+                "ko": "다들 잔 들자! 민지의 새 출발을 위하여!",
+                "en": "Everyone, let's raise a glass! Here's to Minji's fresh start!",
+                "distractors": ["raises", "raised", "raising"]
+            },
+            {
+                "ko": "축하하는 의미로 너 주려고 작은 거 하나 샀어. 마음에 들면 좋겠다.",
+                "en": "I got you a little something to celebrate. I hope you like it.",
+                "distractors": ["hopes", "hoped", "hoping"]
+            }
+        ]
+    },
+
+    {
+        "title": "🎧 재택 화상회의 마이크 켜짐 (My Mic Was On During a Video Meeting)",
+        "type":"롤플레잉",
+        "date": "2026-12-24",
+        "questions": [
+            {
+                "ko": "나 아홉 시에 화상회의 시작하는데 방금 일어났어",
+                "en": "My video meeting starts at nine, and I just woke up.",
+                "distractors": ["wake", "wakes", "waking"]
+            },
+            {
+                "ko": "좋아 그냥 카메라 꺼둔 채로 침대에서 접속해야지",
+                "en": "Okay, I'll just keep my camera off and join from bed.",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "팀장님이 벌써 이십 분째 매출 얘기만 하고 있어",
+                "en": "My team leader has been going on about sales for twenty minutes already.",
+                "distractors": ["go", "goes", "went"]
+            },
+            {
+                "ko": "너무 지루하다 라면이나 후딱 끓여야겠다",
+                "en": "This is so boring. I'm going to whip up some ramyeon real quick.",
+                "distractors": ["whips", "whipped", "whipping"]
+            },
+            {
+                "ko": "면을 후루룩 먹으면서 이 회의 완전 시간 낭비라고 중얼거렸어",
+                "en": "While slurping my noodles, I muttered that this meeting was a total waste of time.",
+                "distractors": ["mutter", "mutters", "muttering"]
+            },
+            {
+                "ko": "갑자기 누가 채팅창에 내 마이크 켜져 있다고 썼어",
+                "en": "Suddenly, someone typed in the chat that my mic was on.",
+                "distractors": ["type", "types", "typing"]
+            },
+            {
+                "ko": "화면을 봤더니 다들 조용히 내 소리를 듣고 있었어",
+                "en": "I looked at the screen, and everyone was quietly listening to me.",
+                "distractors": ["listen", "listens", "listened"]
+            },
+            {
+                "ko": "그러자 팀장님이 솔직한 피드백 고맙다고 하셨어",
+                "en": "Then my team leader thanked me for the honest feedback.",
+                "distractors": ["thank", "thanks", "thanking"]
+            },
+            {
+                "ko": "진짜 쥐구멍에라도 들어가서 숨고 싶었어",
+                "en": "I really wanted to crawl into a hole and hide.",
+                "distractors": ["crawls", "crawled", "crawling"]
+            },
+            {
+                "ko": "이제부터는 입 열기도 전에 음소거부터 할 거야",
+                "en": "From now on, I'm muting myself before I even open my mouth.",
+                "distractors": ["mute", "mutes", "muted"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 (잘못하고도) 무사히 넘어가다 / 안 걸리다 (get away with ~)",
+        "type":"문장반복",
+        "date": "2026-12-24",
+        "questions": [
+            {
+                "ko": "걔는 맨날 지각해도 그냥 넘어가.",
+                "en": "He always gets away with being late.",
+                "distractors": ["get", "got", "getting"]
+            },
+            {
+                "ko": "네가 그러고도 안 걸렸다니 믿을 수가 없어.",
+                "en": "I can't believe you got away with that.",
+                "distractors": ["get", "gets", "getting"]
+            },
+            {
+                "ko": "너 이러고도 그냥 넘어가진 못할 거야.",
+                "en": "You won't get away with this.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "남동생은 엄마한테 거짓말하고 무사히 넘어간 적이 한 번도 없어.",
+                "en": "My little brother has never gotten away with lying to our mom.",
+                "distractors": ["get", "got", "getting"]
+            },
+            {
+                "ko": "결혼식에 운동화 신고 가도 넘어갈 수 있을 것 같아?",
+                "en": "Do you think I can get away with wearing sneakers to the wedding?",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "상사가 자리에 없어서 그녀는 회의를 빠지고도 안 걸렸어.",
+                "en": "She got away with skipping the meeting because the boss was out.",
+                "distractors": ["get", "gets", "getting"]
+            },
+            {
+                "ko": "이 빵집에서는 새치기하면 누구도 그냥 못 넘어가.",
+                "en": "Nobody gets away with cutting in line at this bakery.",
+                "distractors": ["get", "got", "getting"]
+            },
+            {
+                "ko": "난 뭘 슬쩍 넘어가려는 게 아니야.",
+                "en": "I'm not trying to get away with anything.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "걔는 거기 주차해도 안 걸릴 줄 알았는데 딱지 뗐어.",
+                "en": "He thought he could get away with parking there, but he got a ticket.",
+                "distractors": ["gets", "gotten", "getting"]
+            },
+            {
+                "ko": "우리 회사에서 그랬으면 절대 그냥 못 넘어가.",
+                "en": "You'd never get away with that at my company.",
+                "distractors": ["gets", "got", "getting"]
+            }
+        ]
     }
 ]
