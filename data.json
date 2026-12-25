@@ -11301,5 +11301,179 @@
                 "distractors": ["gets", "got", "getting"]
             }
         ]
+    },
+
+    {
+        "title": "🙌 고마움 표현하기 & 감사 인사 (Saying Thanks & Showing Appreciation)",
+        "type":"기초회화",
+        "date": "2026-12-25",
+        "questions": [
+            {
+                "ko": "고마워, 너 없었으면 못 했을 거야.",
+                "en": "Thanks, I couldn't have done it without you.",
+                "distractors": ["does", "did", "doing"]
+            },
+            {
+                "ko": "일부러 나 데리러 와 줘서 고마워.",
+                "en": "Thanks for going out of your way to pick me up.",
+                "distractors": ["go", "goes", "went"]
+            },
+            {
+                "ko": "나 생각해 줘서 고마워. 진짜 감동이야.",
+                "en": "Thanks for thinking of me. I'm really touched.",
+                "distractors": ["think", "thinks", "thought"]
+            },
+            {
+                "ko": "너 완전 구세주야! 나 우산 깜빡하고 안 가져왔거든.",
+                "en": "You're a lifesaver! I forgot to bring my umbrella.",
+                "distractors": ["forget", "forgets", "forgotten"]
+            },
+            {
+                "ko": "오늘 회의 때 내 편 들어줘서 고마워.",
+                "en": "Thanks for having my back in the meeting today.",
+                "distractors": ["have", "has", "had"]
+            },
+            {
+                "ko": "도와줘서 진짜 고마워. 나한테는 큰 의미야.",
+                "en": "I really appreciate your help. It means a lot to me.",
+                "distractors": ["appreciates", "appreciated", "appreciating"]
+            },
+            {
+                "ko": "너 덕분에 오늘 하루 완전 행복해졌어. 고마워!",
+                "en": "You totally made my day. Thank you!",
+                "distractors": ["make", "makes", "making"]
+            },
+            {
+                "ko": "아, 나 뭐 안 사 줘도 됐는데. 정말 고마워!",
+                "en": "Aw, you didn't have to get me anything. Thank you so much!",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "정말 아무리 고마워해도 부족해.",
+                "en": "I really can't thank you enough.",
+                "distractors": ["thanks", "thanked", "thanking"]
+            },
+            {
+                "ko": "별말을 다 하네. 도와줄 수 있어서 기뻤어.",
+                "en": "Don't mention it. I was happy to help.",
+                "distractors": ["mentions", "mentioned", "mentioning"]
+            }
+        ]
+    },
+
+    {
+        "title": "🍦 아이스크림 가게 꼬마 손님 (A Little Customer at the Ice Cream Shop)",
+        "type":"롤플레잉",
+        "date": "2026-12-25",
+        "questions": [
+            {
+                "ko": "어서 오세요 드시고 가실 건가요 아니면 포장이세요",
+                "en": "Welcome! Will you be eating here, or is it to go?",
+                "distractors": ["eats", "ate", "eaten"]
+            },
+            {
+                "ko": "파인트는 맛을 세 가지 고르실 수 있어요",
+                "en": "With a pint, you can pick three flavors.",
+                "distractors": ["picks", "picked", "picking"]
+            },
+            {
+                "ko": "어떤 꼬마가 동전을 한 움큼 쥐고 혼자 들어왔어",
+                "en": "A little boy walked in alone, holding a handful of coins.",
+                "distractors": ["walk", "walks", "walking"]
+            },
+            {
+                "ko": "엄마 생신이라서 엄마가 제일 좋아하는 맛을 사 드리고 싶대",
+                "en": "He said it's his mom's birthday, and he wants to get her favorite flavor.",
+                "distractors": ["want", "wanted", "wanting"]
+            },
+            {
+                "ko": "같이 동전을 세어 봤는데 천 원이 모자랐어",
+                "en": "We counted the coins together, and he was 1,000 won short.",
+                "distractors": ["count", "counts", "counting"]
+            },
+            {
+                "ko": "모자란 돈은 내 돈 천 원을 몰래 넣어서 채웠어",
+                "en": "I slipped in 1,000 won of my own to cover the rest.",
+                "distractors": ["slip", "slips", "slipping"]
+            },
+            {
+                "ko": "엄마한테 내가 생신 축하드린다고 꼭 전해 줘",
+                "en": "Make sure you tell your mom happy birthday from me.",
+                "distractors": ["tells", "told", "telling"]
+            },
+            {
+                "ko": "집에 가는 동안 안 녹게 드라이아이스 넣어서 포장해 줄게",
+                "en": "I'll pack it with dry ice so it doesn't melt on the way home.",
+                "distractors": ["packs", "packed", "packing"]
+            },
+            {
+                "ko": "다음 주에 그 꼬마가 엄마랑 같이 다시 와서 나한테 편지를 건네줬어",
+                "en": "The next week, the boy came back with his mom and handed me a letter.",
+                "distractors": ["hand", "hands", "handing"]
+            },
+            {
+                "ko": "삐뚤빼뚤한 글씨로 그 천 원 갚겠다고 써 있었어",
+                "en": "In shaky handwriting, it said he would pay me back the 1,000 won.",
+                "distractors": ["pays", "paid", "paying"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 (잊어버린 실력을) 다시 다듬다 / 다시 공부하다 (brush up on ~)",
+        "type":"문장반복",
+        "date": "2026-12-25",
+        "questions": [
+            {
+                "ko": "나 여행 가기 전에 일본어 다시 공부해야 해.",
+                "en": "I need to brush up on my Japanese before my trip.",
+                "distractors": ["brushes", "brushed", "brushing"]
+            },
+            {
+                "ko": "그녀는 면접 전에 엑셀 실력을 다시 다듬었어.",
+                "en": "She brushed up on her Excel skills before the interview.",
+                "distractors": ["brush", "brushes", "brushing"]
+            },
+            {
+                "ko": "나 토익 때문에 문법을 다시 공부하고 있어.",
+                "en": "I've been brushing up on my grammar for the TOEIC.",
+                "distractors": ["brush", "brushes", "brushed"]
+            },
+            {
+                "ko": "우리 스쿠버다이빙 가기 전에 나 수영 실력 좀 다시 다듬어야겠어.",
+                "en": "I should brush up on my swimming before we go scuba diving.",
+                "distractors": ["brushes", "brushed", "brushing"]
+            },
+            {
+                "ko": "이번 회의 때문에 뭘 다시 공부해 올 필요는 없어.",
+                "en": "You don't need to brush up on anything for this meeting.",
+                "distractors": ["brushes", "brushed", "brushing"]
+            },
+            {
+                "ko": "너 발표 전에 그 수치들 다시 확인해 두는 게 좋겠어.",
+                "en": "You should brush up on those numbers before your presentation.",
+                "distractors": ["brushes", "brushed", "brushing"]
+            },
+            {
+                "ko": "나 기타 안 친 지 10년이라 기본기를 다시 연습해야 해.",
+                "en": "I haven't played guitar in ten years, so I need to brush up on the basics.",
+                "distractors": ["brushes", "brushed", "brushing"]
+            },
+            {
+                "ko": "너 중국 출장 가기 전에 중국어 다시 공부했어?",
+                "en": "Did you brush up on your Chinese before your business trip to China?",
+                "distractors": ["brushes", "brushed", "brushing"]
+            },
+            {
+                "ko": "우리는 점검 전에 다 같이 안전 규정을 다시 숙지했어.",
+                "en": "We all brushed up on the safety rules before the inspection.",
+                "distractors": ["brush", "brushes", "brushing"]
+            },
+            {
+                "ko": "우리 엄마는 매일 아침 팟캐스트로 영어 감을 되살리셔.",
+                "en": "My mom brushes up on her English with podcasts every morning.",
+                "distractors": ["brush", "brushed", "brushing"]
+            }
+        ]
     }
 ]
