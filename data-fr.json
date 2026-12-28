@@ -6034,5 +6034,461 @@
                 "distractors": ["compter", "compté", "comptiez"]
             }
         ]
+    },
+    {
+        "title": "📜 신중히 고민하다 (La nuit porte conseil)",
+        "type": "문장반복",
+        "date": "2026-10-01",
+        "questions": [
+            {
+                "ko": "당장 결정하지 말고, 일단 하룻밤 자면서 생각해 봐.",
+                "fr": "Ne décide pas tout de suite, prends le temps d'y réfléchir pendant la nuit.",
+                "distractors": ["décider", "décidé", "décidais"]
+            },
+            {
+                "ko": "대답하기 전에 하루 정도 생각해 볼 시간이 필요해.",
+                "fr": "J'ai besoin d'une journée pour y réfléchir avant de répondre.",
+                "distractors": ["réfléchis", "réfléchi", "répondu"]
+            },
+            {
+                "ko": "하룻밤 자면서 생각해 보고 내일 아침에 알려줄게.",
+                "fr": "Je vais y réfléchir cette nuit et je te dirai demain matin.",
+                "distractors": ["dire", "dit", "disais"]
+            },
+            {
+                "ko": "중요한 결정이니까 서두르지 말고 천천히 고민해 봐.",
+                "fr": "C'est une décision importante, ne te précipite pas et prends le temps d'y réfléchir.",
+                "distractors": ["précipiter", "précipité", "précipitais"]
+            },
+            {
+                "ko": "우리가 그 제안에 대해 하루 더 생각해 보는 게 좋겠어.",
+                "fr": "On ferait mieux de réfléchir encore un jour à cette proposition.",
+                "distractors": ["faire", "fait", "faisait"]
+            },
+            {
+                "ko": "어젯밤에 곰곰이 생각해 봤는데, 안 하는 게 낫겠어.",
+                "fr": "J'y ai bien réfléchi cette nuit, et je pense qu'il vaut mieux ne pas le faire.",
+                "distractors": ["faisait", "fait", "fera"]
+            },
+            {
+                "ko": "지금 당장 대답할 필요 없으니까 며칠 더 생각해 봐.",
+                "fr": "Pas besoin de répondre tout de suite, réfléchis-y encore quelques jours.",
+                "distractors": ["répondu", "réponds", "répondais"]
+            },
+            {
+                "ko": "내가 이 문제를 며칠만 더 신중하게 고민해 봐도 될까?",
+                "fr": "Est-ce que je peux réfléchir sérieusement à ce problème encore quelques jours ?",
+                "distractors": ["pouvoir", "pu", "pouvais"]
+            },
+            {
+                "ko": "하룻밤 푹 자면서 생각해 봤더니 아주 좋은 아이디어가 떠올랐어.",
+                "fr": "J'ai dormi dessus et une super idée m'est venue.",
+                "distractors": ["dormir", "dors", "dormais"]
+            },
+            {
+                "ko": "마음을 바꾸기 전에 제발 하룻밤만 더 생각해 줘.",
+                "fr": "Avant de changer d'avis, s'il te plaît, réfléchis-y encore une nuit.",
+                "distractors": ["changé", "change", "changeais"]
+            }
+        ]
+    },
+    {
+        "title": "💬 구동사 Take 1 (Verbes avec « take » 1)",
+        "type": "구동사",
+        "date": "2026-10-01",
+        "questions": [
+            {
+                "ko": "너무 더워서 재킷을 벗었어.",
+                "fr": "Il faisait trop chaud, alors j'ai enlevé ma veste.",
+                "distractors": ["enlever", "enlève", "enlevais"]
+            },
+            {
+                "ko": "비행기가 곧 이륙할 거야.",
+                "fr": "L'avion va bientôt décoller.",
+                "distractors": ["décollé", "décolle", "décollait"]
+            },
+            {
+                "ko": "피곤하면 내가 운전을 대신할게.",
+                "fr": "Si tu es fatigué, je prends le volant à ta place.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "내일부턴 그가 내 업무를 떠맡을 거야.",
+                "fr": "À partir de demain, c'est lui qui va reprendre mon travail.",
+                "distractors": ["repris", "reprend", "reprenait"]
+            },
+            {
+                "ko": "가방에서 책을 꺼내세요.",
+                "fr": "Sortez vos livres de vos sacs.",
+                "distractors": ["sortir", "sorti", "sortiez"]
+            },
+            {
+                "ko": "오늘 밤엔 내가 너한테 근사한 저녁을 살게. (데리고 나갈게)",
+                "fr": "Ce soir, je t'invite à un bon dîner.",
+                "distractors": ["inviter", "invité", "invitais"]
+            },
+            {
+                "ko": "난 성격이 우리 엄마를 많이 닮았어.",
+                "fr": "J'ai beaucoup le caractère de ma mère.",
+                "distractors": ["avoir", "eu", "avais"]
+            },
+            {
+                "ko": "넌 아빠랑 엄마 중에 누굴 더 닮았어?",
+                "fr": "Tu ressembles plus à ton père ou à ta mère ?",
+                "distractors": ["ressembler", "ressemblé", "ressemblais"]
+            },
+            {
+                "ko": "나 최근에 건강을 위해서 러닝을 시작했어.",
+                "fr": "Récemment, je me suis mis à la course à pied pour ma santé.",
+                "distractors": ["mettre", "mets", "mettais"]
+            },
+            {
+                "ko": "주말에 할 만한 새로운 취미를 시작하고 싶어.",
+                "fr": "J'aimerais commencer un nouveau loisir pour le week-end.",
+                "distractors": ["commencé", "commence", "commençais"]
+            }
+        ]
+    },
+    {
+        "title": "💬 구동사 Take 2 (Verbes avec « take » 2)",
+        "type": "구동사",
+        "date": "2026-10-01",
+        "questions": [
+            {
+                "ko": "방금 네가 한 말 취소해.",
+                "fr": "Retire ce que tu viens de dire.",
+                "distractors": ["retirer", "retiré", "retirais"]
+            },
+            {
+                "ko": "이 셔츠를 반품하고 싶어요.",
+                "fr": "Je voudrais rendre cette chemise.",
+                "distractors": ["rendu", "rends", "rendais"]
+            },
+            {
+                "ko": "내 전화번호 좀 적어줄래?",
+                "fr": "Tu peux noter mon numéro de téléphone ?",
+                "distractors": ["noté", "note", "notais"]
+            },
+            {
+                "ko": "벽에 있는 저 포스터들 이제 떼어내자.",
+                "fr": "Décrochons enfin ces affiches du mur.",
+                "distractors": ["décrocher", "décroché", "décrochait"]
+            },
+            {
+                "ko": "나 요즘 너무 많은 일을 맡고 있어.",
+                "fr": "En ce moment, j'en prends beaucoup trop sur moi.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "내가 기꺼이 그 프로젝트를 맡을게.",
+                "fr": "Je veux bien me charger de ce projet.",
+                "distractors": ["chargé", "charge", "chargeais"]
+            },
+            {
+                "ko": "걔는 기계 분해하는 걸 좋아해.",
+                "fr": "Il adore démonter les machines.",
+                "distractors": ["démonté", "démonte", "démontait"]
+            },
+            {
+                "ko": "청소하려면 그걸 다 분해해야 해.",
+                "fr": "Pour le nettoyer, il faut tout démonter.",
+                "distractors": ["démonté", "démonte", "démontait"]
+            },
+            {
+                "ko": "정보가 너무 많아서 한 번에 이해하기 힘들어.",
+                "fr": "Il y a trop d'informations, c'est difficile de tout assimiler d'un coup.",
+                "distractors": ["assimilé", "assimile", "assimilait"]
+            },
+            {
+                "ko": "방금 무슨 일이 일어난 건지 받아들이기 힘들었어.",
+                "fr": "J'ai eu du mal à accepter ce qui venait de se passer.",
+                "distractors": ["accepté", "accepte", "acceptais"]
+            }
+        ]
+    },
+    {
+        "title": "🍿Movies & Cinema (Films et cinéma)",
+        "type": "기초회화",
+        "date": "2026-10-06",
+        "questions": [
+            {
+                "ko": "우리 무슨 영화 볼지 미리 예매했어?",
+                "fr": "Tu as réservé à l'avance pour le film qu'on va voir ?",
+                "distractors": ["réserver", "réserve", "réservais"]
+            },
+            {
+                "ko": "팝콘은 캐러멜이랑 어니언 반반으로 하자.",
+                "fr": "Pour le pop-corn, prenons moitié caramel, moitié oignon.",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "나 스포일러 당하기 싫어서 영화 후기도 아예 안 봤어.",
+                "fr": "Je ne voulais pas me faire spoiler, alors je n'ai lu aucune critique.",
+                "distractors": ["lire", "lis", "lisais"]
+            },
+            {
+                "ko": "영화 자막판으로 볼래, 아니면 더빙판으로 볼래?",
+                "fr": "Tu veux voir le film en VO sous-titrée ou en VF ?",
+                "distractors": ["vouloir", "voulu", "voulais"]
+            },
+            {
+                "ko": "영화 상영 중에는 휴대폰을 무음으로 전환해 주세요.",
+                "fr": "Veuillez mettre votre téléphone en silencieux pendant la séance.",
+                "distractors": ["mets", "mis", "mettiez"]
+            },
+            {
+                "ko": "영화 결말이 너무 충격적이라서 한참 동안 여운이 남았어.",
+                "fr": "La fin du film était tellement choquante que j'y ai repensé longtemps.",
+                "distractors": ["repenser", "repense", "repensais"]
+            },
+            {
+                "ko": "쿠키 영상이 있다고 하니까 엔딩 크레딧 끝날 때까지 앉아 있자.",
+                "fr": "Il paraît qu'il y a une scène post-générique, restons jusqu'à la fin du générique.",
+                "distractors": ["rester", "resté", "restait"]
+            },
+            {
+                "ko": "맨 앞줄은 목이 너무 아프니까 차라리 맨 뒷자리로 예매하자.",
+                "fr": "Au premier rang, on a mal au cou, réservons plutôt au dernier rang.",
+                "distractors": ["réserver", "réservé", "réservait"]
+            },
+            {
+                "ko": "내 옆 사람이 계속 떠들어서 영화에 전혀 집중할 수가 없었어.",
+                "fr": "La personne à côté de moi n'arrêtait pas de parler, je n'ai pas du tout pu me concentrer sur le film.",
+                "distractors": ["pouvoir", "peux", "pouvais"]
+            },
+            {
+                "ko": "나 그 감독이 만든 전작들을 다 챙겨 볼 정도로 완전 팬이야.",
+                "fr": "Je suis tellement fan de ce réalisateur que j'ai vu tous ses films précédents.",
+                "distractors": ["voir", "vois", "voyais"]
+            }
+        ]
+    },
+    {
+        "title": "📜당분간 (Pour le moment)",
+        "type": "문장반복",
+        "date": "2026-10-06",
+        "questions": [
+            {
+                "ko": "일단 당분간은 이 방법을 쓰도록 합시다.",
+                "fr": "Pour le moment, utilisons cette méthode.",
+                "distractors": ["utiliser", "utilisé", "utilisait"]
+            },
+            {
+                "ko": "더 좋은 곳을 찾을 때까지 당분간은 여기에 머물 거야.",
+                "fr": "Je vais rester ici pour le moment, jusqu'à ce que je trouve mieux.",
+                "distractors": ["reste", "resté", "restais"]
+            },
+            {
+                "ko": "당장은 이걸로도 충분할 것 같아.",
+                "fr": "Pour l'instant, ça devrait suffire.",
+                "distractors": ["suffit", "suffi", "suffisait"]
+            },
+            {
+                "ko": "당분간은 새로운 직원을 뽑지 않을 예정이야.",
+                "fr": "Pour le moment, on ne prévoit pas d'embaucher.",
+                "distractors": ["prévoir", "prévu", "prévoyait"]
+            },
+            {
+                "ko": "당분간은 그냥 실내에 있자.",
+                "fr": "Restons à l'intérieur pour le moment.",
+                "distractors": ["rester", "resté", "restait"]
+            },
+            {
+                "ko": "당분간은 제가 이 프로젝트를 맡아서 진행할게요.",
+                "fr": "Pour le moment, c'est moi qui vais m'occuper de ce projet.",
+                "distractors": ["occuper", "occupé", "occupais"]
+            },
+            {
+                "ko": "당분간은 이대로 두자.",
+                "fr": "Laissons ça comme ça pour le moment.",
+                "distractors": ["laisser", "laissé", "laissait"]
+            },
+            {
+                "ko": "당분간은 모임을 온라인으로만 진행할게요.",
+                "fr": "Pour le moment, les réunions se feront uniquement en ligne.",
+                "distractors": ["fait", "font", "faisaient"]
+            },
+            {
+                "ko": "내 노트북이 고장 나서 당분간은 네 걸 좀 써도 될까?",
+                "fr": "Mon ordinateur portable est en panne, je peux utiliser le tien pour le moment ?",
+                "distractors": ["utilisé", "utilise", "utilisais"]
+            },
+            {
+                "ko": "이번 주말에는 아무것도 안 하고 당분간은 푹 쉴 생각이야.",
+                "fr": "Ce week-end, je compte ne rien faire et me reposer un bon moment.",
+                "distractors": ["fais", "fait", "faisais"]
+            }
+        ]
+    },
+    {
+        "title": "💬구동사 Take 3 (Verbes avec « take » 3)",
+        "type": "구동사",
+        "date": "2026-10-08",
+        "questions": [
+            {
+                "ko": "다 드신 접시는 치워드릴까요?",
+                "fr": "Je peux débarrasser vos assiettes ?",
+                "distractors": ["débarrasse", "débarrassé", "débarrassais"]
+            },
+            {
+                "ko": "그가 내 스마트폰을 빼앗아 갔어.",
+                "fr": "Il m'a pris mon smartphone.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "우리 강아지가 처음부터 너를 정말 좋아하네.",
+                "fr": "Mon chien t'a vraiment adopté dès le début.",
+                "distractors": ["adopter", "adopte", "adoptait"]
+            },
+            {
+                "ko": "그녀는 새 학교를 금방 마음에 들어 했어.",
+                "fr": "Elle s'est vite attachée à sa nouvelle école.",
+                "distractors": ["attacher", "attache", "attachait"]
+            },
+            {
+                "ko": "제가 이 시스템 사용법을 차근차근 설명해 드릴게요.",
+                "fr": "Je vais vous expliquer pas à pas comment utiliser ce système.",
+                "distractors": ["expliqué", "explique", "expliquais"]
+            },
+            {
+                "ko": "그 과정을 저한테 한 번만 다시 설명해 주실래요?",
+                "fr": "Vous pourriez me réexpliquer ce processus une fois ?",
+                "distractors": ["pouvoir", "pu", "pouvez"]
+            },
+            {
+                "ko": "매니저님이 할 말이 있다며 나를 따로 부르셨어.",
+                "fr": "Le manager m'a pris à part en disant qu'il avait quelque chose à me dire.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "그녀가 조용히 나를 한쪽으로 데리고 갔어.",
+                "fr": "Elle m'a discrètement pris à part.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "기분 안 좋은 건 알지만 나한테 화풀이하지 마!",
+                "fr": "Je sais que tu es de mauvaise humeur, mais ne te défoule pas sur moi !",
+                "distractors": ["défouler", "défoulé", "défoulais"]
+            },
+            {
+                "ko": "그는 직장에서 받은 스트레스를 가족에게 화풀이하곤 해.",
+                "fr": "Il a tendance à passer ses nerfs sur sa famille à cause du stress au travail.",
+                "distractors": ["passe", "passé", "passait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 이야기를 꺼내다 (Aborder un sujet)",
+        "type": "문장반복",
+        "date": "2026-10-08",
+        "questions": [
+            {
+                "ko": "네가 그 이야기를 꺼내줘서 정말 다행이야.",
+                "fr": "Heureusement que tu as abordé ce sujet.",
+                "distractors": ["aborder", "aborde", "abordais"]
+            },
+            {
+                "ko": "내일 회의에서 그 문제를 꺼내는 게 좋겠어.",
+                "fr": "On ferait bien d'aborder ce problème à la réunion de demain.",
+                "distractors": ["aborder", "abordé", "abordait"]
+            },
+            {
+                "ko": "내가 어제 그 화제를 꺼냈을 때, 그는 놀랐어.",
+                "fr": "Quand j'ai abordé le sujet hier, il a été surpris.",
+                "distractors": ["aborder", "aborde", "abordais"]
+            },
+            {
+                "ko": "왜 갑자기 지금 그 얘기를 꺼내는 거야?",
+                "fr": "Pourquoi tu remets ça sur le tapis tout d'un coup ?",
+                "distractors": ["remettre", "remis", "remettais"]
+            },
+            {
+                "ko": "그가 먼저 그 얘기를 꺼낼 때까지 그냥 기다리자.",
+                "fr": "Attendons simplement qu'il aborde le sujet en premier.",
+                "distractors": ["aborder", "abordé", "abordait"]
+            },
+            {
+                "ko": "나는 분위기를 망치고 싶지 않아서 그 이야기를 꺼내지 않았어.",
+                "fr": "Je ne voulais pas gâcher l'ambiance, alors je n'en ai pas parlé.",
+                "distractors": ["parler", "parle", "parlais"]
+            },
+            {
+                "ko": "좋은 지적이야. 그 이야기를 꺼내줘서 고마워.",
+                "fr": "Bonne remarque. Merci d'avoir soulevé ce point.",
+                "distractors": ["soulever", "soulève", "soulevais"]
+            },
+            {
+                "ko": "다음 모임 때 이 안건을 다시 꼭 꺼내 줘.",
+                "fr": "À la prochaine réunion, remets absolument ce point à l'ordre du jour.",
+                "distractors": ["remettre", "remis", "remettais"]
+            },
+            {
+                "ko": "나는 우리 부모님한테 아직 그 얘기를 꺼내지 않았어.",
+                "fr": "Je n'en ai pas encore parlé à mes parents.",
+                "distractors": ["parler", "parle", "parlais"]
+            },
+            {
+                "ko": "굳이 과거의 실수를 다시 꺼낼 필요는 없잖아.",
+                "fr": "Pas besoin de ressortir les erreurs du passé.",
+                "distractors": ["ressorti", "ressort", "ressortait"]
+            }
+        ]
+    },
+    {
+        "title": "📸 사진 촬영 & 공유 (Prendre et partager des photos)",
+        "type": "기초회화",
+        "date": "2026-10-08",
+        "questions": [
+            {
+                "ko": "여기서 내 사진 한 장만 찍어줄래?",
+                "fr": "Tu peux me prendre en photo ici ?",
+                "distractors": ["prends", "pris", "prenais"]
+            },
+            {
+                "ko": "사진이 좀 흔들렸네. 다시 한 번 찍자.",
+                "fr": "La photo est un peu floue. On la refait.",
+                "distractors": ["refaire", "refaisait", "refera"]
+            },
+            {
+                "ko": "발끝 맞춰서 전신이 다 나오게 찍어줘.",
+                "fr": "Prends-moi en entier, des pieds à la tête.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "다 같이 모여봐! 우리 단체 셀카 찍자.",
+                "fr": "Venez tous ! On fait un selfie de groupe.",
+                "distractors": ["faire", "faisait", "fera"]
+            },
+            {
+                "ko": "하나 둘 셋 하면 찍을게. 하나, 둘, 셋!",
+                "fr": "Je prends la photo à trois. Un, deux, trois !",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "역광이라서 얼굴이 어둡게 나와. 자리를 바꾸자.",
+                "fr": "On est à contre-jour, ton visage est sombre. Changeons de place.",
+                "distractors": ["changer", "changé", "changeait"]
+            },
+            {
+                "ko": "나 이 사진 눈 감았어. 이거 말고 다른 거 올려.",
+                "fr": "J'ai les yeux fermés sur cette photo. Publie-en une autre.",
+                "distractors": ["publier", "publié", "publiais"]
+            },
+            {
+                "ko": "오늘 찍은 사진들 단톡방에 앨범으로 다 올려줘.",
+                "fr": "Mets toutes les photos d'aujourd'hui dans un album sur le groupe.",
+                "distractors": ["mettre", "mis", "mettais"]
+            },
+            {
+                "ko": "이 사진 진짜 잘 나왔다. 당장 프사로 바꿔야지.",
+                "fr": "Cette photo est super réussie. Je la mets tout de suite en photo de profil.",
+                "distractors": ["mettre", "mis", "mettais"]
+            },
+            {
+                "ko": "배경에 모르는 사람들이 너무 많이 찍혔어.",
+                "fr": "Il y a trop d'inconnus en arrière-plan.",
+                "distractors": ["était", "être", "sera"]
+            }
+        ]
     }
 ]
