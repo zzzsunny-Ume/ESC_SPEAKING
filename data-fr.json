@@ -340,5 +340,1596 @@
                 "distractors": ["achète", "acheter", "achetais"]
             }
         ]
+    },
+    {
+        "title": "🫂 이상형 (Mon type idéal)",
+        "type": "대화",
+        "date": "2026-06-05",
+        "questions": [
+            {
+                "ko": "넌 어떤 스타일의 사람을 좋아해?",
+                "fr": "Tu aimes quel genre de personne ?",
+                "distractors": ["aime", "aimé", "aimer"]
+            },
+            {
+                "ko": "난 대화가 잘 통하는 사람이 좋아",
+                "fr": "Moi, j'aime les gens avec qui le courant passe bien.",
+                "distractors": ["passait", "passé", "passer"]
+            },
+            {
+                "ko": "외모는 별로 안 봐?",
+                "fr": "Tu ne fais pas trop attention au physique ?",
+                "distractors": ["fait", "faire", "faisais"]
+            },
+            {
+                "ko": "그냥 깔끔한 스타일이면 괜찮아",
+                "fr": "Du moment que la personne a un style soigné, ça me va.",
+                "distractors": ["allait", "aller", "va-t-il"]
+            },
+            {
+                "ko": "성격은 어땠으면 좋겠어?",
+                "fr": "Et côté caractère, tu aimerais quoi ?",
+                "distractors": ["aimes", "aimé", "aimer"]
+            },
+            {
+                "ko": "유머러스하고 긍정적인 사람이면 좋겠어",
+                "fr": "J'aimerais quelqu'un de drôle et de positif.",
+                "distractors": ["aime", "aimé", "aimer"]
+            },
+            {
+                "ko": "착한 사람 좋아하는구나",
+                "fr": "Ah, tu aimes les gens gentils.",
+                "distractors": ["aime", "aimé", "aimer"]
+            },
+            {
+                "ko": "맞아, 배려심 있는 사람이 끌리더라",
+                "fr": "Oui, je suis attiré par les gens attentionnés.",
+                "distractors": ["attire", "attirer", "attirait"]
+            },
+            {
+                "ko": "난 나랑 취미가 같은 사람이 좋아",
+                "fr": "Moi, j'aime les gens qui ont les mêmes loisirs que moi.",
+                "distractors": ["aime", "aimé", "aimer"]
+            },
+            {
+                "ko": "그것도 중요하지, 같이 즐길 수 있으니까",
+                "fr": "C'est important aussi, on peut s'amuser ensemble.",
+                "distractors": ["pouvait", "pu", "pouvoir"]
+            }
+        ]
+    },
+    {
+        "title": "🥛 식혜 (Le sikhye)",
+        "type": "롤플레잉",
+        "date": "2026-06-09",
+        "questions": [
+            {
+                "ko": "식혜라는 한국 전통 음료를 마셔본 적 있어요?",
+                "fr": "Vous avez déjà goûté une boisson traditionnelle coréenne qui s'appelle le sikhye ?",
+                "distractors": ["goûte", "goûter", "goûtait"]
+            },
+            {
+                "ko": "이건 쌀로 만든 달콤하고 시원한 음료예요",
+                "fr": "C'est une boisson sucrée et rafraîchissante faite à base de riz.",
+                "distractors": ["fait", "faire", "faisait"]
+            },
+            {
+                "ko": "한국 사람들이 식사 후에 즐겨 마시는 국민 음료랍니다",
+                "fr": "C'est la boisson nationale que les Coréens aiment boire après le repas.",
+                "distractors": ["aime", "aimer", "aimait"]
+            },
+            {
+                "ko": "맛은 은은하게 달콤하고 아주 깔끔해요",
+                "fr": "Le goût est légèrement sucré et très léger.",
+                "distractors": ["sucre", "sucrer", "sucrait"]
+            },
+            {
+                "ko": "안에 들어있는 밥알을 씹는 식감이 정말 좋아요",
+                "fr": "La texture des grains de riz qu'on mâche est vraiment agréable.",
+                "distractors": ["mâcher", "mâché", "mâchait"]
+            },
+            {
+                "ko": "100% 천연 재료로 만들어서 아주 건강한 맛이에요",
+                "fr": "C'est fait avec des ingrédients 100 % naturels, alors c'est très sain.",
+                "distractors": ["faire", "faisait", "ferait"]
+            },
+            {
+                "ko": "특히 아주 차갑게 해서 마시면 최고예요",
+                "fr": "C'est surtout meilleur quand on le boit bien frais.",
+                "distractors": ["boire", "bu", "buvait"]
+            },
+            {
+                "ko": "찜질방에 가면 꼭 마셔야 하는 필수 코스이기도 하죠",
+                "fr": "C'est aussi un incontournable quand on va au jjimjilbang.",
+                "distractors": ["aller", "allé", "allait"]
+            },
+            {
+                "ko": "한번 마셔보면 분명히 좋아하실 거예요",
+                "fr": "Si vous y goûtez une fois, vous allez sûrement adorer.",
+                "distractors": ["goûter", "goûté", "goûtait"]
+            },
+            {
+                "ko": "정말 매력적인 한국의 맛이니까 꼭 도전해 보세요!",
+                "fr": "C'est un goût coréen vraiment charmant, alors essayez-le !",
+                "distractors": ["essayer", "essayé", "essayait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 어차피 ~하게 되어있어 (Tôt ou tard, ~)",
+        "type": "문장반복",
+        "date": "2026-06-09",
+        "questions": [
+            {
+                "ko": "시간이 지나면 다 밝혀지게 되어 있어",
+                "fr": "Avec le temps, tout finit toujours par se savoir.",
+                "distractors": ["finir", "fini", "finissait"]
+            },
+            {
+                "ko": "열심히 하면 언젠가 성공하기 마련이야",
+                "fr": "Si tu travailles dur, tu finiras forcément par réussir un jour.",
+                "distractors": ["finit", "finir", "fini"]
+            },
+            {
+                "ko": "살다 보면 실수를 할 수도 있는 법이지",
+                "fr": "Dans la vie, il arrive qu'on fasse des erreurs.",
+                "distractors": ["arrivait", "arriver", "arrivé"]
+            },
+            {
+                "ko": "그런 식으로 운전하면 사고 나게 되어 있어",
+                "fr": "Si tu conduis comme ça, tu vas forcément avoir un accident.",
+                "distractors": ["conduire", "conduit", "conduisais"]
+            },
+            {
+                "ko": "우리 조만간 다시 만나게 될 거야",
+                "fr": "On finira bien par se revoir bientôt.",
+                "distractors": ["finit", "finir", "fini"]
+            },
+            {
+                "ko": "처음에는 누구나 긴장하기 마련이야",
+                "fr": "Au début, tout le monde est forcément stressé.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "비밀은 결국 탄로나게 되어 있어",
+                "fr": "Les secrets finissent toujours par être découverts.",
+                "distractors": ["finir", "fini", "finissait"]
+            },
+            {
+                "ko": "날씨가 추워지면 감기에 걸리기 쉽지",
+                "fr": "Quand il commence à faire froid, on attrape facilement un rhume.",
+                "distractors": ["attraper", "attrapé", "attrapait"]
+            },
+            {
+                "ko": "계속 미루다 보면 언젠가 후회하게 되어 있어",
+                "fr": "Si tu repousses tout le temps, tu finiras par le regretter.",
+                "distractors": ["finit", "finir", "fini"]
+            },
+            {
+                "ko": "오해가 있으면 갈등이 생길 수밖에 없어",
+                "fr": "S'il y a un malentendu, il y aura forcément des conflits.",
+                "distractors": ["avait", "avoir", "aurait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 완전 동의해 (Je suis à fond pour ~)",
+        "type": "문장반복",
+        "date": "2026-06-11",
+        "questions": [
+            {
+                "ko": "나 그거 완전 찬성이지",
+                "fr": "Je suis à fond pour.",
+                "distractors": ["étais", "être", "sera"]
+            },
+            {
+                "ko": "난 주말에 집에서 쉬는 거 적극 찬성해",
+                "fr": "Je suis à fond pour qu'on reste se reposer à la maison le week-end.",
+                "distractors": ["rester", "resté", "restait"]
+            },
+            {
+                "ko": "난 네가 새로운 도전 해보는 거 완전 지지해",
+                "fr": "Je te soutiens à fond pour ton nouveau défi.",
+                "distractors": ["soutenir", "soutenu", "soutenait"]
+            },
+            {
+                "ko": "난 계획을 좀 바꾸는 것도 완전히 괜찮아",
+                "fr": "Changer un peu le plan, ça me va complètement.",
+                "distractors": ["allait", "aller", "irait"]
+            },
+            {
+                "ko": "난 솔직하게 다 털어놓는 게 맞다고 봐",
+                "fr": "Je pense qu'il vaut mieux tout dire honnêtement.",
+                "distractors": ["valait", "valoir", "vaudra"]
+            },
+            {
+                "ko": "난 마감일 연장하는 거 완전 대찬성이야",
+                "fr": "Je suis carrément pour qu'on repousse la date limite.",
+                "distractors": ["repousser", "repoussé", "repoussait"]
+            },
+            {
+                "ko": "난 메뉴 색다른 거 시켜보는 거 완전 좋지",
+                "fr": "Commander un plat différent, je suis à fond pour.",
+                "distractors": ["commande", "commandé", "commandais"]
+            },
+            {
+                "ko": "난 자동화할 수 있는 건 다 자동화해야 한다고 생각해",
+                "fr": "Je pense qu'il faut automatiser tout ce qui peut l'être.",
+                "distractors": ["fallait", "falloir", "faudra"]
+            },
+            {
+                "ko": "난 가성비 좋은 곳이라면 어디든 대환영이야",
+                "fr": "Tant que c'est un bon rapport qualité-prix, je suis partant pour n'importe où.",
+                "distractors": ["partir", "parti", "partait"]
+            },
+            {
+                "ko": "난 회의는 짧게 끝낼수록 좋다는 입장이야",
+                "fr": "Pour moi, plus une réunion est courte, mieux c'est.",
+                "distractors": ["était", "être", "sera"]
+            }
+        ]
+    },
+    {
+        "title": "🎫 티켓팅 (La course aux billets)",
+        "type": "대화",
+        "date": "2026-06-11",
+        "questions": [
+            {
+                "ko": "야, 컴퓨터 켜놓고 대기 중이야?",
+                "fr": "Eh, t'as allumé ton ordi et t'attends ?",
+                "distractors": ["allume", "allumer", "allumais"]
+            },
+            {
+                "ko": "응, 서버시간 켜놓고 새로고침 대기 중",
+                "fr": "Oui, j'ai l'heure du serveur ouverte et j'attends pour rafraîchir.",
+                "distractors": ["attendre", "attendu", "attendais"]
+            },
+            {
+                "ko": "나 진짜 심장 터질 것 같아, 손 떨려",
+                "fr": "Mon cœur va exploser, j'en tremble des mains.",
+                "distractors": ["explose", "explosé", "explosait"]
+            },
+            {
+                "ko": "정신 바짝 차려, 8시 정각에 바로 클릭해야 돼",
+                "fr": "Reste concentré, il faut cliquer pile à 20 h.",
+                "distractors": ["clique", "cliqué", "cliquait"]
+            },
+            {
+                "ko": "대기 번호 몇 만 번 떴어? 나 망한 듯",
+                "fr": "Ton numéro dans la file, c'est quoi, des dizaines de milliers ? Je crois que c'est mort.",
+                "distractors": ["croire", "cru", "croyais"]
+            },
+            {
+                "ko": "헐, 나 들어갔어! 포도알 몇 개 보여!",
+                "fr": "Oh, je suis entré ! Je vois quelques places libres !",
+                "distractors": ["entrer", "entre", "entrais"]
+            },
+            {
+                "ko": "아무 데나 빨리 이선좌 뜨기 전에 잡아!",
+                "fr": "Prends n'importe laquelle, vite, avant qu'on te la pique !",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "결제 단계에서 튕기면 진짜 울 거야",
+                "fr": "Si ça plante au moment du paiement, je vais pleurer.",
+                "distractors": ["planter", "planté", "plantait"]
+            },
+            {
+                "ko": "나 성공했어! 무통장 입금으로 질렀다!",
+                "fr": "J'ai réussi ! J'ai payé par virement !",
+                "distractors": ["réussir", "réussis", "réussissais"]
+            },
+            {
+                "ko": "대박, 대단하다! 내 티켓도 구한 거 맞지?",
+                "fr": "Génial, t'es trop fort ! Tu as eu ma place aussi, hein ?",
+                "distractors": ["avoir", "avais", "aurais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 그럴 줄 알았어 (Je le savais)",
+        "type": "문장반복",
+        "date": "2026-06-15",
+        "questions": [
+            {
+                "ko": "그럴 줄 알았어",
+                "fr": "Je le savais.",
+                "distractors": ["sais", "su", "savoir"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 걔 늦을 줄 알았지",
+                "fr": "Je le savais, je savais qu'il serait en retard.",
+                "distractors": ["sait", "su", "savoir"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 네가 그거 좋아할 줄 알았다고",
+                "fr": "Je le savais, je savais que ça te plairait.",
+                "distractors": ["sait", "su", "savoir"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 비 오기 시작하네",
+                "fr": "Je le savais, il commence à pleuvoir.",
+                "distractors": ["commencer", "commencé", "commençait"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 이럴 대답이 나올 줄 알았지",
+                "fr": "Je le savais, je savais que tu répondrais ça.",
+                "distractors": ["sait", "su", "savoir"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 결국 네가 해낼 줄 알았어",
+                "fr": "Je le savais, je savais que tu finirais par y arriver.",
+                "distractors": ["sait", "su", "savoir"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 생각보다 쉽지 않더라니까",
+                "fr": "Je le savais, je t'avais dit que ce n'était pas aussi facile que prévu.",
+                "distractors": ["dis", "dire", "disais"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 걔네 둘이 잘될 줄 알았어",
+                "fr": "Je le savais, je savais que ça marcherait entre eux deux.",
+                "distractors": ["sait", "su", "savoir"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 내가 깜빡할 줄 알았다니까",
+                "fr": "Je le savais, je savais que j'allais oublier.",
+                "distractors": ["sait", "su", "savoir"]
+            },
+            {
+                "ko": "그럴 줄 알았어, 가격이 그 새 올랐네",
+                "fr": "Je le savais, les prix ont déjà augmenté.",
+                "distractors": ["augmente", "augmenter", "augmentait"]
+            }
+        ]
+    },
+    {
+        "title": "🗺️ 길안내 (Indiquer le chemin)",
+        "type": "롤플레잉",
+        "date": "2026-06-15",
+        "questions": [
+            {
+                "ko": "건너편에서 8번 버스를 타고 세 정거장 가세요",
+                "fr": "Prenez le bus 8 en face et faites trois arrêts.",
+                "distractors": ["prendre", "pris", "prenez-vous"]
+            },
+            {
+                "ko": "그 정류장의 이름은 기업은행 본점이에요",
+                "fr": "Cet arrêt s'appelle « Siège de la IBK ».",
+                "distractors": ["appelait", "appeler", "appelé"]
+            },
+            {
+                "ko": "거기에서 8000번 버스로 갈아타세요",
+                "fr": "Là, changez pour le bus 8000.",
+                "distractors": ["changer", "changé", "changeait"]
+            },
+            {
+                "ko": "택시는 너무 비싸니까 버스를 타세요",
+                "fr": "Le taxi coûte trop cher, alors prenez le bus.",
+                "distractors": ["coûter", "coûtait", "coûté"]
+            },
+            {
+                "ko": "이 지하철은 반대 방향으로 가요",
+                "fr": "Ce métro va dans la direction opposée.",
+                "distractors": ["aller", "allait", "irait"]
+            },
+            {
+                "ko": "개찰구에서 쉽게 역무원과 통화하는 버튼을 찾을 수 있어요",
+                "fr": "Aux portiques, vous trouverez facilement le bouton pour appeler un agent.",
+                "distractors": ["trouver", "trouvé", "trouvait"]
+            },
+            {
+                "ko": "그 버튼을 누르고 반대편으로 가겠다고 말하세요",
+                "fr": "Appuyez sur ce bouton et dites que vous voulez aller de l'autre côté.",
+                "distractors": ["appuyer", "appuyé", "appuyait"]
+            },
+            {
+                "ko": "그럼 반대편 문을 열어줄 거에요",
+                "fr": "Ils vous ouvriront alors la porte de l'autre côté.",
+                "distractors": ["ouvrir", "ouvert", "ouvrait"]
+            },
+            {
+                "ko": "거기서 지하철을 타고 10정거장 가세요",
+                "fr": "De là, prenez le métro et faites dix arrêts.",
+                "distractors": ["prendre", "pris", "prenait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 너 원래 ~하잖아 (D'habitude, tu ~)",
+        "type": "문장반복",
+        "date": "2026-06-18",
+        "questions": [
+            {
+                "ko": "너 원래 아침 챙겨 먹잖아",
+                "fr": "D'habitude, tu prends toujours ton petit-déj, non ?",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "너 원래 주말에는 늦잠 자잖아",
+                "fr": "D'habitude, tu fais la grasse matinée le week-end, non ?",
+                "distractors": ["faire", "fait", "faisais"]
+            },
+            {
+                "ko": "너 원래 이런 거 좋아하잖아",
+                "fr": "D'habitude, t'adores ce genre de trucs, non ?",
+                "distractors": ["adorer", "adoré", "adorais"]
+            },
+            {
+                "ko": "너 원래 불평 잘 안 하잖아",
+                "fr": "D'habitude, tu ne te plains pas beaucoup.",
+                "distractors": ["plaindre", "plaint", "plaignais"]
+            },
+            {
+                "ko": "너 원래 커피 안 마시잖아",
+                "fr": "D'habitude, tu ne bois pas de café.",
+                "distractors": ["boire", "bu", "buvais"]
+            },
+            {
+                "ko": "너 원래 나한테 먼저 전화 잘 안 하잖아",
+                "fr": "D'habitude, ce n'est pas toi qui m'appelles en premier.",
+                "distractors": ["appeler", "appelé", "appelais"]
+            },
+            {
+                "ko": "너 원래 이렇게 옷 안 입잖아",
+                "fr": "D'habitude, tu ne t'habilles pas comme ça.",
+                "distractors": ["habiller", "habillé", "habillais"]
+            },
+            {
+                "ko": "너 원래 의견 잘 안 굽히잖아",
+                "fr": "D'habitude, tu ne cèdes pas facilement.",
+                "distractors": ["céder", "cédé", "cédais"]
+            },
+            {
+                "ko": "너 원래 약속 시간 잘 지키잖아",
+                "fr": "D'habitude, tu es toujours à l'heure.",
+                "distractors": ["être", "été", "étais"]
+            },
+            {
+                "ko": "너 원래 비밀 잘 지키잖아",
+                "fr": "D'habitude, tu sais bien garder les secrets.",
+                "distractors": ["savoir", "su", "savais"]
+            }
+        ]
+    },
+    {
+        "title": "🌦️ 기상 캐스터 (La météo)",
+        "type": "롤플레잉",
+        "date": "2026-06-18",
+        "questions": [
+            {
+                "ko": "오늘 전국적으로 화창한 날씨가 이어지겠습니다",
+                "fr": "Aujourd'hui, le beau temps se poursuivra sur tout le pays.",
+                "distractors": ["poursuivre", "poursuivi", "poursuivait"]
+            },
+            {
+                "ko": "낮 최고 기온은 평년보다 조금 높겠습니다",
+                "fr": "Les températures maximales seront un peu plus élevées que les normales de saison.",
+                "distractors": ["sont", "être", "étaient"]
+            },
+            {
+                "ko": "외출하실 때 자외선 차단에 신경 써 주시기 바랍니다",
+                "fr": "Pensez à vous protéger des UV quand vous sortez.",
+                "distractors": ["penser", "pensé", "pensait"]
+            },
+            {
+                "ko": "대기가 다소 건조하니 화재 예방에 유의하세요",
+                "fr": "L'air est assez sec, alors faites attention aux risques d'incendie.",
+                "distractors": ["faire", "fait", "faisait"]
+            },
+            {
+                "ko": "내일 오후부터는 전국에 비 소식이 있습니다",
+                "fr": "À partir de demain après-midi, de la pluie est prévue sur tout le pays.",
+                "distractors": ["prévoir", "prévu", "prévoyait"]
+            },
+            {
+                "ko": "이번 비는 모레 오전까지 이어질 전망입니다",
+                "fr": "Cette pluie devrait durer jusqu'à après-demain matin.",
+                "distractors": ["doit", "devoir", "dû"]
+            },
+            {
+                "ko": "비가 내리면서 기온이 크게 떨어지겠습니다",
+                "fr": "Avec la pluie, les températures vont fortement baisser.",
+                "distractors": ["baisse", "baissé", "baissait"]
+            },
+            {
+                "ko": "일교차가 크니 옷차림에 각별히 유의해 주십시오",
+                "fr": "L'écart de température sera important, alors faites bien attention à votre tenue.",
+                "distractors": ["faire", "fait", "faisait"]
+            },
+            {
+                "ko": "우산을 미리 챙기시는 것이 좋겠습니다",
+                "fr": "Il vaudrait mieux prévoir un parapluie.",
+                "distractors": ["vaut", "valoir", "valait"]
+            },
+            {
+                "ko": "이상 날씨 소식이었습니다",
+                "fr": "C'était la météo.",
+                "distractors": ["est", "être", "sera"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~하려던 건 아니었어 (Je ne voulais pas ~)",
+        "type": "문장반복",
+        "date": "2026-06-23",
+        "questions": [
+            {
+                "ko": "너한테 상처 주려던 건 아니었어",
+                "fr": "Je ne voulais pas te blesser.",
+                "distractors": ["blesse", "blessé", "blessais"]
+            },
+            {
+                "ko": "기분 나쁘게 하려던 의도는 아니었어",
+                "fr": "Je n'avais pas l'intention de te vexer.",
+                "distractors": ["vexe", "vexé", "vexais"]
+            },
+            {
+                "ko": "방해하려던 건 아니었어",
+                "fr": "Je ne voulais pas te déranger.",
+                "distractors": ["dérange", "dérangé", "dérangeais"]
+            },
+            {
+                "ko": "전화를 자꾸 하려던 건 아니었는데 미안",
+                "fr": "Je ne voulais pas t'appeler sans arrêt, désolé.",
+                "distractors": ["appelle", "appelé", "appelais"]
+            },
+            {
+                "ko": "그렇게 무례하게 굴 생각은 아니었어",
+                "fr": "Je ne voulais pas être aussi impoli.",
+                "distractors": ["suis", "été", "étais"]
+            },
+            {
+                "ko": "그렇게 크게 일 키우려던 건 아니었어",
+                "fr": "Je ne voulais pas que ça prenne autant d'ampleur.",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "네 비밀을 누설하려던 건 진짜 아니었어",
+                "fr": "Je ne voulais vraiment pas révéler ton secret.",
+                "distractors": ["révèle", "révélé", "révélais"]
+            },
+            {
+                "ko": "겁주려던 건 아니었으니까 진정해",
+                "fr": "Je ne voulais pas te faire peur, alors calme-toi.",
+                "distractors": ["fais", "fait", "faisais"]
+            },
+            {
+                "ko": "널 곤란하게 만들려던 건 아니었어",
+                "fr": "Je ne voulais pas te mettre dans l'embarras.",
+                "distractors": ["mets", "mis", "mettais"]
+            },
+            {
+                "ko": "의심하려던 건 아닌데, 확인이 필요했어",
+                "fr": "Je ne voulais pas douter de toi, mais j'avais besoin de vérifier.",
+                "distractors": ["doute", "douté", "doutais"]
+            }
+        ]
+    },
+    {
+        "title": "🧳 가방 바뀜 (Valises échangées)",
+        "type": "대화",
+        "date": "2026-06-23",
+        "questions": [
+            {
+                "ko": "저기요, 죄송한데 가방이 서로 바뀐 것 같아요",
+                "fr": "Excusez-moi, je crois qu'on a échangé nos valises.",
+                "distractors": ["échange", "échanger", "échangeait"]
+            },
+            {
+                "ko": "아, 정말요? 제 캐리어랑 똑같이 생겨서 몰랐어요",
+                "fr": "Ah, vraiment ? Elle ressemble tellement à la mienne que je ne m'en suis pas rendu compte.",
+                "distractors": ["ressembler", "ressemblé", "ressemblait"]
+            },
+            {
+                "ko": "여기 이름표 보시면 제 이름이 적혀 있거든요",
+                "fr": "Regardez l'étiquette, mon nom est écrit dessus.",
+                "distractors": ["écrire", "écrivait", "écrira"]
+            },
+            {
+                "ko": "대박, 죄송해요! 급하게 나오느라 확인을 못 했네요",
+                "fr": "Oh là là, désolé ! J'étais pressé et je n'ai pas vérifié.",
+                "distractors": ["vérifier", "vérifie", "vérifiais"]
+            },
+            {
+                "ko": "아니에요, 그럴 수 있죠. 가방은 문제없는 것 같아요",
+                "fr": "Pas de souci, ça arrive. La valise a l'air intacte.",
+                "distractors": ["arriver", "arrivé", "arrivait"]
+            },
+            {
+                "ko": "제 가방도 흠집 하나 없이 그대로라 정말 다행이에요",
+                "fr": "Quel soulagement, la mienne aussi est intacte, sans une rayure.",
+                "distractors": ["est-elle", "être", "était"]
+            },
+            {
+                "ko": "안 그래도 가방 잃어버린 줄 알고 정말 깜짝 놀랐어요",
+                "fr": "Justement, j'ai cru que j'avais perdu ma valise, j'ai eu une de ces peurs.",
+                "distractors": ["croire", "croyais", "crois"]
+            },
+            {
+                "ko": "그러니까요, 이제라도 서로 찾아서 다행입니다",
+                "fr": "C'est vrai, heureusement qu'on s'est retrouvés.",
+                "distractors": ["retrouver", "retrouvé", "retrouvait"]
+            },
+            {
+                "ko": "그럼 조심히 가시고 즐거운 여행 되세요!",
+                "fr": "Bon, faites attention à vous et bon voyage !",
+                "distractors": ["faire", "fait", "faisait"]
+            },
+            {
+                "ko": "네, 죄송했고 다시 한번 감사드립니다!",
+                "fr": "Oui, encore désolé et merci encore !",
+                "distractors": ["désolée", "désoler", "désolait"]
+            }
+        ]
+    },
+    {
+        "title": "🛒 캠핑 장보기 (Courses pour le camping)",
+        "type": "대화",
+        "date": "2026-06-25",
+        "questions": [
+            {
+                "ko": "자기야, 카트 하나 챙겨서 신선코너부터 가자",
+                "fr": "Chéri, prends un caddie et commençons par le rayon frais.",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "바비큐 할 때 구워 먹게 삼겹살이랑 목살 둘 다 살까?",
+                "fr": "On prend de la poitrine de porc et de l'échine pour le barbecue ?",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "응, 소시지랑 버섯도 같이 구워 먹으면 맛있겠다",
+                "fr": "Oui, ce serait bon de griller aussi des saucisses et des champignons.",
+                "distractors": ["grille", "grillé", "grillait"]
+            },
+            {
+                "ko": "마시멜로도 꼭 사야 돼, 불멍할 때 구워 먹어야 하거든",
+                "fr": "Il faut absolument prendre des marshmallows, pour les griller devant le feu.",
+                "distractors": ["pris", "prend", "prenait"]
+            },
+            {
+                "ko": "라면은 몇 개 정도 살까? 밤에 추우면 생각날 텐데",
+                "fr": "On prend combien de ramen ? On en aura envie s'il fait froid la nuit.",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "한 번들 사두면 넉넉할 거야, 쌈장이랑 허브솔트도 챙겼어?",
+                "fr": "Un paquet suffira, tu as pris le ssamjang et le sel aux herbes ?",
+                "distractors": ["prendre", "prends", "prenait"]
+            },
+            {
+                "ko": "당연하지, 아 참, 마실 물이랑 음료수도 큰 걸로 사야 해",
+                "fr": "Bien sûr. Ah oui, il faut prendre de l'eau et des boissons en grand format.",
+                "distractors": ["pris", "prend", "prenait"]
+            },
+            {
+                "ko": "대박, 하마터면 부탄가스랑 종이컵 깜빡할 뻔했다",
+                "fr": "Oh là là, j'ai failli oublier le gaz butane et les gobelets en carton !",
+                "distractors": ["faillir", "faillais", "oublié"]
+            },
+            {
+                "ko": "이 정도면 빠진 거 없지? 얼른 계산하고 출발하자",
+                "fr": "On n'a rien oublié, là ? Passons vite en caisse et partons.",
+                "distractors": ["oublier", "oublie", "oubliait"]
+            },
+            {
+                "ko": "이번 캠핑 진짜 기대된다, 날씨도 완전 완벽해!",
+                "fr": "J'ai trop hâte pour ce camping, et la météo est parfaite !",
+                "distractors": ["avoir", "eu", "avais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~에 관해서라면 (Quand il s'agit de ~)",
+        "type": "문장반복",
+        "date": "2026-06-25",
+        "questions": [
+            {
+                "ko": "요리에 관해서라면 난 완전 초보야",
+                "fr": "Quand il s'agit de cuisine, je suis un vrai débutant.",
+                "distractors": ["agissait", "agir", "agi"]
+            },
+            {
+                "ko": "축구에 있어서만큼은 걔가 전문가야",
+                "fr": "Quand il s'agit de foot, c'est lui l'expert.",
+                "distractors": ["agissait", "agir", "agi"]
+            },
+            {
+                "ko": "돈 문제에 관해서라면 다들 예민해지지",
+                "fr": "Quand il s'agit d'argent, tout le monde devient susceptible.",
+                "distractors": ["devenir", "devenu", "devenait"]
+            },
+            {
+                "ko": "패션에 있어서만큼은 양보 못 해",
+                "fr": "Quand il s'agit de mode, je ne fais aucun compromis.",
+                "distractors": ["faire", "fait", "faisais"]
+            },
+            {
+                "ko": "게으름 피우는 거라면 걔가 1등이야",
+                "fr": "Pour ce qui est de la paresse, c'est lui le champion.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "거짓말하는 거라면 딱 보면 알지",
+                "fr": "Quand il s'agit de mensonges, je le vois tout de suite.",
+                "distractors": ["voir", "vu", "voyais"]
+            },
+            {
+                "ko": "매운 음식 먹는 거라면 나 자신 있어",
+                "fr": "Pour ce qui est de manger épicé, je suis sûr de moi.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "미루는 거라면 나도 할 말 없지",
+                "fr": "Pour ce qui est de tout remettre à plus tard, je ne peux rien dire.",
+                "distractors": ["pouvoir", "pu", "pouvais"]
+            },
+            {
+                "ko": "연애 상담에 관해서라면 나한테 물어봐",
+                "fr": "Pour les conseils en amour, demande-moi.",
+                "distractors": ["demander", "demandé", "demandait"]
+            },
+            {
+                "ko": "건강 챙기는 거라면 아무리 강조해도 지나치지 않아",
+                "fr": "Quand il s'agit de prendre soin de sa santé, on n'insistera jamais assez.",
+                "distractors": ["insiste", "insister", "insistait"]
+            }
+        ]
+    },
+    {
+        "title": "🍞 빵집 직원 (À la boulangerie)",
+        "type": "롤플레잉",
+        "date": "2026-06-26",
+        "questions": [
+            {
+                "ko": "어서 오세요, 갓 구운 빵들이 지금 막 나왔습니다",
+                "fr": "Bonjour, le pain vient tout juste de sortir du four.",
+                "distractors": ["venir", "venu", "venait"]
+            },
+            {
+                "ko": "이 식빵은 오늘 아침에 바로 구워서 정말 부드러워요",
+                "fr": "Ce pain de mie a été cuit ce matin, il est vraiment moelleux.",
+                "distractors": ["cuire", "cuisait", "cuira"]
+            },
+            {
+                "ko": "시식용으로 준비된 빵을 한번 드셔보시겠어요?",
+                "fr": "Vous voulez goûter le pain de dégustation ?",
+                "distractors": ["vouloir", "voulu", "vouliez"]
+            },
+            {
+                "ko": "원하시는 빵을 쟁반에 담아서 카운터로 가져와 주세요",
+                "fr": "Mettez le pain que vous voulez sur le plateau et apportez-le à la caisse.",
+                "distractors": ["mettre", "mis", "mettiez"]
+            },
+            {
+                "ko": "이 빵은 오늘 안으로 드시는 게 가장 맛있습니다",
+                "fr": "Ce pain est meilleur si vous le mangez aujourd'hui.",
+                "distractors": ["manger", "mangé", "mangiez"]
+            },
+            {
+                "ko": "봉투에 넣어드릴까요, 아니면 바로 드시겠어요?",
+                "fr": "Je vous le mets dans un sachet, ou vous le mangez tout de suite ?",
+                "distractors": ["mettre", "mis", "mettais"]
+            },
+            {
+                "ko": "빵은 낱개로 포장해서 드릴게요",
+                "fr": "Je vais emballer les pains un par un.",
+                "distractors": ["emballe", "emballé", "emballais"]
+            },
+            {
+                "ko": "결제 도와드릴게요, 포인트 적립하시겠어요?",
+                "fr": "Je vous encaisse, vous voulez cumuler des points ?",
+                "distractors": ["vouloir", "voulu", "vouliez"]
+            },
+            {
+                "ko": "당일 생산한 제품이라 내일까지 드시는 걸 권장합니다",
+                "fr": "Ils sont faits aujourd'hui, alors on conseille de les manger avant demain.",
+                "distractors": ["conseiller", "conseillé", "conseillait"]
+            },
+            {
+                "ko": "방문해 주셔서 감사합니다, 맛있게 드세요!",
+                "fr": "Merci de votre visite, bon appétit !",
+                "distractors": ["visiter", "visité", "visitait"]
+            }
+        ]
+    },
+    {
+        "title": "📜~하면 좋겠다 (J'aurais bien besoin de ~)",
+        "type": "문장반복",
+        "date": "2026-06-26",
+        "questions": [
+            {
+                "ko": "지금 시원한 커피 한잔 마시면 딱 좋겠다",
+                "fr": "Un café bien frais, ça me ferait vraiment du bien, là.",
+                "distractors": ["fait", "faire", "faisait"]
+            },
+            {
+                "ko": "나 진짜 휴식이 좀 필요해",
+                "fr": "J'ai vraiment besoin d'une pause.",
+                "distractors": ["avoir", "eu", "avais"]
+            },
+            {
+                "ko": "조언 한마디 해줄 수 있어? 도움이 좀 필요해서",
+                "fr": "Tu peux me donner un conseil ? J'aurais besoin d'aide.",
+                "distractors": ["donne", "donné", "donnais"]
+            },
+            {
+                "ko": "오늘 밤은 잠을 좀 푹 자야겠어",
+                "fr": "Ce soir, j'ai besoin de bien dormir.",
+                "distractors": ["dors", "dormi", "dormais"]
+            },
+            {
+                "ko": "너한테 칭찬 한마디 들으니까 힘이 나네",
+                "fr": "Ton compliment me redonne de l'énergie.",
+                "distractors": ["redonner", "redonné", "redonnait"]
+            },
+            {
+                "ko": "분위기 전환이 좀 필요한 타이밍이야",
+                "fr": "J'ai besoin de changer d'air en ce moment.",
+                "distractors": ["change", "changé", "changeais"]
+            },
+            {
+                "ko": "생각 정리할 시간이 좀 필요해",
+                "fr": "J'ai besoin d'un peu de temps pour mettre de l'ordre dans mes idées.",
+                "distractors": ["mets", "mis", "mettais"]
+            },
+            {
+                "ko": "손이 부족한데, 네 도움 좀 받을 수 있을까?",
+                "fr": "On manque de bras, je pourrais avoir ton aide ?",
+                "distractors": ["pouvoir", "pu", "pouvais"]
+            },
+            {
+                "ko": "지금 나한테 가장 필요한 건 따뜻한 샤워야",
+                "fr": "Ce dont j'ai le plus besoin, là, c'est une douche chaude.",
+                "distractors": ["est-ce", "être", "était"]
+            },
+            {
+                "ko": "너랑 이야기 좀 나눴으면 좋겠어",
+                "fr": "J'aimerais bien parler un peu avec toi.",
+                "distractors": ["parle", "parlé", "parlais"]
+            }
+        ]
+    },
+    {
+        "title": "☕ 친구와 카페 (Au café avec un ami)",
+        "type": "대화",
+        "date": "2026-06-30",
+        "questions": [
+            {
+                "ko": "날씨가 더우니까 시원한 아이스 아메리카노 한잔 마시자",
+                "fr": "Il fait chaud, allons boire un americano glacé.",
+                "distractors": ["bu", "buvons", "boit"]
+            },
+            {
+                "ko": "근처에 인스타에서 핫한 디저트 카페가 있더라고",
+                "fr": "Il y a un café à desserts près d'ici qui cartonne sur Insta.",
+                "distractors": ["cartonner", "cartonné", "cartonnait"]
+            },
+            {
+                "ko": "잘됐다, 안 그래도 달달한 크로플이 당겼거든",
+                "fr": "Super, justement j'avais envie d'une croffle bien sucrée.",
+                "distractors": ["avoir", "eu", "ai"]
+            },
+            {
+                "ko": "매장 안이 에어컨 때문에 엄청 시원해서 살 것 같다",
+                "fr": "Avec la clim, il fait super frais dans le café, ça fait du bien.",
+                "distractors": ["faire", "faisait", "fera"]
+            },
+            {
+                "ko": "넌 뭐 마실래? 내가 이번에 쏠게",
+                "fr": "Tu prends quoi ? C'est moi qui invite cette fois.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "그럼 난 시그니처 메뉴인 크림 라떼로 할래",
+                "fr": "Alors moi, je prends le latte à la crème, leur boisson signature.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "자리가 꽉 찼네, 테이크아웃해서 나갈까?",
+                "fr": "C'est complet, on prend à emporter ?",
+                "distractors": ["prendre", "pris", "prenait"]
+            },
+            {
+                "ko": "잠깐만, 저기 창가 쪽에 마침 자리가 났어!",
+                "fr": "Attends, une place vient de se libérer près de la fenêtre !",
+                "distractors": ["venir", "venu", "venait"]
+            },
+            {
+                "ko": "대박, 역시 우리 타이밍 하나는 끝내준다",
+                "fr": "Génial, on a toujours le timing parfait, nous.",
+                "distractors": ["avoir", "eu", "avait"]
+            },
+            {
+                "ko": "커피 나왔다, 마시면서 밀린 수다나 떨자",
+                "fr": "Les cafés sont prêts, on rattrape le temps perdu en papotant.",
+                "distractors": ["rattraper", "rattrapé", "rattrapait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~하는 김에 (Pendant que tu y es)",
+        "type": "문장반복",
+        "date": "2026-06-30",
+        "questions": [
+            {
+                "ko": "마트 가는 김에 내 것도 사다 줘",
+                "fr": "Pendant que tu vas au supermarché, achète-moi aussi le mien.",
+                "distractors": ["acheter", "acheté", "achetais"]
+            },
+            {
+                "ko": "커피 타는 김에 내 것도 부탁해",
+                "fr": "Pendant que tu fais du café, fais-en un pour moi aussi.",
+                "distractors": ["faire", "fait", "faisais"]
+            },
+            {
+                "ko": "청소하는 김에 이것도 좀 치워줘",
+                "fr": "Pendant que tu fais le ménage, range ça aussi.",
+                "distractors": ["ranger", "rangé", "rangeais"]
+            },
+            {
+                "ko": "나간 김에 쓰레기 좀 버려줘",
+                "fr": "Puisque tu es dehors, jette les poubelles.",
+                "distractors": ["jeter", "jeté", "jetais"]
+            },
+            {
+                "ko": "편의점 가는 김에 물 좀 사다 줄래?",
+                "fr": "Pendant que tu vas à la supérette, tu peux m'acheter de l'eau ?",
+                "distractors": ["pouvoir", "pu", "pouvais"]
+            },
+            {
+                "ko": "폰 보는 김에 날씨 좀 봐줘",
+                "fr": "Pendant que tu es sur ton téléphone, regarde la météo.",
+                "distractors": ["regarder", "regardé", "regardais"]
+            },
+            {
+                "ko": "나가는 김에 문 좀 닫아줘",
+                "fr": "En sortant, ferme la porte, s'il te plaît.",
+                "distractors": ["fermer", "fermé", "fermais"]
+            },
+            {
+                "ko": "일어난 김에 물 좀 떠다 줄래?",
+                "fr": "Puisque tu es debout, tu peux m'apporter de l'eau ?",
+                "distractors": ["apporter", "apporté", "apportais"]
+            },
+            {
+                "ko": "사진 찍는 김에 내 것도 찍어줘",
+                "fr": "Pendant que tu prends des photos, prends-moi aussi.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "불 끄는 김에 에어컨도 꺼줘",
+                "fr": "Pendant que tu éteins la lumière, éteins aussi la clim.",
+                "distractors": ["éteindre", "éteint", "éteignais"]
+            }
+        ]
+    },
+    {
+        "title": "🏊 물놀이 (À la piscine)",
+        "type": "대화",
+        "date": "2026-07-02",
+        "questions": [
+            {
+                "ko": "야, 물 진짜 시원하다! 얼른 들어와 봐!",
+                "fr": "Eh, l'eau est trop bonne ! Viens vite !",
+                "distractors": ["venir", "venu", "venais"]
+            },
+            {
+                "ko": "나 선크림 좀 제대로 바르고 갈게, 살 다 타겠다",
+                "fr": "Je mets bien ma crème solaire d'abord, sinon je vais brûler.",
+                "distractors": ["mettre", "mis", "mettais"]
+            },
+            {
+                "ko": "튜브랑 구명조끼는 저기서 빌리면 되는 거지?",
+                "fr": "Les bouées et les gilets de sauvetage, on peut les louer là-bas ?",
+                "distractors": ["loue", "loué", "louait"]
+            },
+            {
+                "ko": "응, 내가 가서 빌려올 테니까 넌 돗자리 좀 깔아줘",
+                "fr": "Oui, je vais les louer, toi, étends la natte.",
+                "distractors": ["étendre", "étendu", "étendais"]
+            },
+            {
+                "ko": "대박, 저기 워터슬라이드 줄 장난 아니다, 저것부터 탈래?",
+                "fr": "Oh là là, la queue pour le toboggan est énorme, on commence par ça ?",
+                "distractors": ["commencer", "commencé", "commençait"]
+            },
+            {
+                "ko": "좋아, 더 길어지기 전에 얼른 가서 줄 서자",
+                "fr": "D'accord, allons vite faire la queue avant qu'elle s'allonge.",
+                "distractors": ["allonger", "allongé", "allongeait"]
+            },
+            {
+                "ko": "물총 싸움 하느라 물 잔뜩 먹었어, 배고프다",
+                "fr": "J'ai bu plein d'eau pendant la bataille de pistolets à eau, j'ai faim.",
+                "distractors": ["boire", "bois", "buvais"]
+            },
+            {
+                "ko": "물놀이 후에 먹는 컵라면이 진짜 진리인 거 알지?",
+                "fr": "Tu sais que les ramen en cup après la baignade, c'est le top ?",
+                "distractors": ["savoir", "su", "savais"]
+            },
+            {
+                "ko": "마침 저기 매점 있네, 떡볶이랑 라면 고?",
+                "fr": "Tiens, il y a un snack là-bas, on y va pour des tteokbokki et des ramen ?",
+                "distractors": ["aller", "allé", "allait"]
+            },
+            {
+                "ko": "완전 콜! 다 먹고 파도 풀 운영 시간 맞춰서 또 가자",
+                "fr": "Carrément ! Après avoir mangé, on retourne à la piscine à vagues à l'heure d'ouverture.",
+                "distractors": ["retourner", "retourné", "retournait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 나 그때 ~했어 (Sur le coup, j'étais ~)",
+        "type": "문장반복",
+        "date": "2026-07-02",
+        "questions": [
+            {
+                "ko": "나 그때 진짜 완전 당황했잖아",
+                "fr": "Sur le coup, j'étais complètement déboussolé.",
+                "distractors": ["suis", "être", "serai"]
+            },
+            {
+                "ko": "나 속으로 '이게 뭐지?' 싶었어",
+                "fr": "Je me suis dit : « C'est quoi, ça ? »",
+                "distractors": ["dire", "dis", "disais"]
+            },
+            {
+                "ko": "나 그때 진짜 말문이 막히더라",
+                "fr": "Sur le coup, je suis resté sans voix.",
+                "distractors": ["rester", "reste", "restais"]
+            },
+            {
+                "ko": "걔가 그러니까 난 속으로 '진짜?' 했지",
+                "fr": "Quand il a dit ça, je me suis dit : « Sérieux ? »",
+                "distractors": ["dire", "dis", "disais"]
+            },
+            {
+                "ko": "난 그냥 '뭐 어때' 하고 넘겼어",
+                "fr": "Je me suis juste dit « Bof, c'est pas grave », et j'ai laissé passer.",
+                "distractors": ["laisser", "laisse", "laissais"]
+            },
+            {
+                "ko": "나 그때 완전 신났었잖아",
+                "fr": "Sur le coup, j'étais super excité.",
+                "distractors": ["suis", "être", "serai"]
+            },
+            {
+                "ko": "나 속으로 '헐, 망했다' 싶더라니까",
+                "fr": "Je me suis dit : « Oh non, c'est fichu. »",
+                "distractors": ["dire", "dis", "disais"]
+            },
+            {
+                "ko": "난 그냥 '안 해!' 하고 관뒀어",
+                "fr": "Je me suis juste dit « J'arrête ! », et j'ai laissé tomber.",
+                "distractors": ["laisser", "laisse", "laissais"]
+            },
+            {
+                "ko": "나 속으로 '말도 안 돼' 라고 생각했어",
+                "fr": "Je me suis dit : « C'est pas possible. »",
+                "distractors": ["dire", "dis", "disais"]
+            },
+            {
+                "ko": "걔가 물어보길래 난 '글쎄' 라고 했지",
+                "fr": "Quand il m'a demandé, j'ai répondu : « Bof, je sais pas. »",
+                "distractors": ["répondre", "réponds", "répondais"]
+            }
+        ]
+    },
+    {
+        "title": "🥩 고기 구매 (Acheter de la viande)",
+        "type": "롤플레잉",
+        "date": "2026-07-06",
+        "questions": [
+            {
+                "ko": "오늘 저녁에 가족들이랑 같이 먹을 삼겹살을 사려고 해요",
+                "fr": "Je voudrais acheter de la poitrine de porc pour le dîner en famille ce soir.",
+                "distractors": ["vouloir", "veux", "voulais"]
+            },
+            {
+                "ko": "여기 있는 고기가 아주 신선하고 맛있어 보이네요",
+                "fr": "La viande ici a l'air très fraîche et bonne.",
+                "distractors": ["avoir", "avait", "aura"]
+            },
+            {
+                "ko": "삼겹살 600그램만 주세요, 두껍게 썰어 주시면 좋겠어요",
+                "fr": "Donnez-moi juste 600 grammes de poitrine, coupée épais si possible.",
+                "distractors": ["donner", "donné", "donnait"]
+            },
+            {
+                "ko": "상추랑 깻잎 같은 쌈 채소도 같이 파시나요?",
+                "fr": "Vous vendez aussi des légumes à envelopper, comme de la laitue et des feuilles de périlla ?",
+                "distractors": ["vendre", "vendu", "vendait"]
+            },
+            {
+                "ko": "집에서 고기 구워 먹을 때 찍어 먹을 쌈장도 하나 필요해요",
+                "fr": "J'ai aussi besoin d'un ssamjang pour tremper la viande grillée à la maison.",
+                "distractors": ["avoir", "eu", "avais"]
+            },
+            {
+                "ko": "고기 비린내를 잡으려고 하는데 혹시 추천해주실 양념이 있나요?",
+                "fr": "Je voudrais enlever l'odeur de la viande, vous me conseillez un assaisonnement ?",
+                "distractors": ["conseiller", "conseillé", "conseillait"]
+            },
+            {
+                "ko": "오늘 여기서 산 고기로 맛있게 구워 먹어야겠어요",
+                "fr": "Je vais faire griller la viande achetée ici ce soir.",
+                "distractors": ["fait", "faisais", "ferai"]
+            },
+            {
+                "ko": "카드 결제 가능한가요, 아니면 현금으로 내야 하나요?",
+                "fr": "Je peux payer par carte, ou il faut payer en espèces ?",
+                "distractors": ["pouvoir", "pu", "pouvais"]
+            },
+            {
+                "ko": "여기 고기랑 채소까지 다 담아주셔서 정말 감사합니다",
+                "fr": "Merci beaucoup d'avoir tout emballé, la viande et les légumes.",
+                "distractors": ["emballer", "emballe", "emballait"]
+            },
+            {
+                "ko": "고기가 정말 좋아 보이는데 다음에도 또 들를게요",
+                "fr": "La viande a l'air vraiment bonne, je repasserai la prochaine fois.",
+                "distractors": ["repasser", "repassé", "repassais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 참고로 (Juste pour info)",
+        "type": "문장반복",
+        "date": "2026-07-06",
+        "questions": [
+            {
+                "ko": "참고로 나 내일 쉬어",
+                "fr": "Juste pour info, je suis en congé demain.",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "미리 말해두는데, 나 매운 거 못 먹어",
+                "fr": "Je te préviens, je ne supporte pas le piquant.",
+                "distractors": ["supporter", "supporté", "supportais"]
+            },
+            {
+                "ko": "참고로 그거 내 잘못 아니야",
+                "fr": "Juste pour info, ce n'est pas ma faute.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "미리 말해두는데, 나 돈 없어",
+                "fr": "Je te préviens, je n'ai pas d'argent.",
+                "distractors": ["avoir", "eu", "avais"]
+            },
+            {
+                "ko": "참고로 걔 벌써 출발했어",
+                "fr": "Juste pour info, il est déjà parti.",
+                "distractors": ["partir", "part", "partait"]
+            },
+            {
+                "ko": "미리 말해두는데, 그거 내 거야",
+                "fr": "Je te préviens, c'est à moi.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "참고로 나 비밀로 할 거야",
+                "fr": "Juste pour info, je vais garder le secret.",
+                "distractors": ["garde", "gardé", "gardais"]
+            },
+            {
+                "ko": "미리 말해두는데, 나 늦을 수도 있어",
+                "fr": "Je te préviens, je risque d'être en retard.",
+                "distractors": ["risquer", "risqué", "risquais"]
+            },
+            {
+                "ko": "참고로 이거 공짜 아니야",
+                "fr": "Juste pour info, ce n'est pas gratuit.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "미리 말해두는데, 나 아직 결정 안 했어",
+                "fr": "Je te préviens, je n'ai pas encore décidé.",
+                "distractors": ["décider", "décide", "décidais"]
+            }
+        ]
+    },
+    {
+        "title": "⚾ 야구장 직관 (Au stade de baseball)",
+        "type": "대화",
+        "date": "2026-07-07",
+        "questions": [
+            {
+                "ko": "처음 야구장 왔는데 분위기 진짜 대박이다!",
+                "fr": "C'est la première fois que je viens au stade, l'ambiance est dingue !",
+                "distractors": ["venir", "venu", "venais"]
+            },
+            {
+                "ko": "응, 이게 직관의 맛이지! 내가 규칙 다 알려줄게",
+                "fr": "Oui, c'est ça le plaisir de voir un match en vrai ! Je vais t'expliquer toutes les règles.",
+                "distractors": ["expliquer", "expliqué", "expliquais"]
+            },
+            {
+                "ko": "저 투수 공 엄청 빠르다, 다들 어떻게 저걸 쳐?",
+                "fr": "Ce lanceur lance super vite, comment ils arrivent à frapper ça ?",
+                "distractors": ["arriver", "arrivé", "arrivaient"]
+            },
+            {
+                "ko": "저게 바로 시속 150km 강속구야, 진짜 대단하지?",
+                "fr": "C'est une balle rapide à 150 km/h, impressionnant, non ?",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "방금 공 멀리 날아갔는데 저게 홈런이야?",
+                "fr": "La balle vient de partir loin, c'est un home run ?",
+                "distractors": ["venir", "venu", "venait"]
+            },
+            {
+                "ko": "아쉽게 잡혔어, 저건 그냥 아웃이야",
+                "fr": "Dommage, elle a été attrapée, c'est juste un retrait.",
+                "distractors": ["attraper", "attrapé", "attrapait"]
+            },
+            {
+                "ko": "아, 그럼 주자가 한 바퀴 다 돌면 점수 나는 거야?",
+                "fr": "Ah, donc si le coureur fait le tour complet, on marque un point ?",
+                "distractors": ["faire", "fasse", "faisait"]
+            },
+            {
+                "ko": "정답! 1점 냈을 때 다 같이 응원하는 게 제일 재밌어",
+                "fr": "Exactement ! Le plus amusant, c'est d'encourager tous ensemble quand on marque.",
+                "distractors": ["encourage", "encouragé", "encourageait"]
+            },
+            {
+                "ko": "오, 우리 팀 점수 났다! 다들 진짜 신나 보인다",
+                "fr": "Oh, notre équipe a marqué ! Tout le monde a l'air trop content.",
+                "distractors": ["marquer", "marque", "marquait"]
+            },
+            {
+                "ko": "이제 재미 붙었지? 우리 끝까지 신나게 응원하자!",
+                "fr": "Tu commences à aimer, hein ? Encourageons-les à fond jusqu'au bout !",
+                "distractors": ["encourager", "encouragé", "encourageait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 드디어 미루던 일을 했어 (J'ai enfin pris le temps de ~)",
+        "type": "문장반복",
+        "date": "2026-07-07",
+        "questions": [
+            {
+                "ko": "드디어 방 청소 좀 했어",
+                "fr": "J'ai enfin rangé ma chambre.",
+                "distractors": ["ranger", "range", "rangeais"]
+            },
+            {
+                "ko": "미루던 이메일 답장을 드디어 보냈어",
+                "fr": "J'ai enfin répondu à l'e-mail que je repoussais.",
+                "distractors": ["répondre", "réponds", "répondais"]
+            },
+            {
+                "ko": "드디어 그 영화를 봤잖아",
+                "fr": "J'ai enfin vu ce film, tu sais.",
+                "distractors": ["voir", "vois", "voyais"]
+            },
+            {
+                "ko": "미뤄둔 빨래를 드디어 다 했어",
+                "fr": "J'ai enfin fini toute la lessive que je repoussais.",
+                "distractors": ["finir", "finis", "finissais"]
+            },
+            {
+                "ko": "걔한테 드디어 전화했어",
+                "fr": "Je l'ai enfin appelé.",
+                "distractors": ["appeler", "appelle", "appelais"]
+            },
+            {
+                "ko": "미루던 책을 드디어 읽기 시작했어",
+                "fr": "J'ai enfin commencé le livre que je repoussais.",
+                "distractors": ["commencer", "commence", "commençais"]
+            },
+            {
+                "ko": "드디어 미용실에 다녀왔어",
+                "fr": "Je suis enfin allé chez le coiffeur.",
+                "distractors": ["aller", "vais", "allais"]
+            },
+            {
+                "ko": "밀린 영수증 정리를 드디어 끝냈어",
+                "fr": "J'ai enfin fini de trier mes reçus en retard.",
+                "distractors": ["finir", "finis", "finissais"]
+            },
+            {
+                "ko": "드디어 그 차를 고쳤어",
+                "fr": "J'ai enfin fait réparer la voiture.",
+                "distractors": ["faire", "fais", "faisais"]
+            },
+            {
+                "ko": "미루던 헬스장 등록을 드디어 했어",
+                "fr": "Je me suis enfin inscrit à la salle de sport.",
+                "distractors": ["inscrire", "inscris", "inscrivais"]
+            }
+        ]
+    },
+    {
+        "title": "🏫 유치원/어린이집 일상 (À la maternelle)",
+        "type": "롤플레잉",
+        "date": "2026-07-10",
+        "questions": [
+            {
+                "ko": "얘들아, 이제 다 같이 모여서 앉아볼까?",
+                "fr": "Les enfants, on se rassemble et on s'assoit tous ensemble ?",
+                "distractors": ["rassembler", "rassemblé", "rassemblait"]
+            },
+            {
+                "ko": "오늘 날씨가 정말 좋으니까 조금 있다가 나가서 놀자",
+                "fr": "Il fait vraiment beau aujourd'hui, alors on ira jouer dehors tout à l'heure.",
+                "distractors": ["irait", "aller", "va"]
+            },
+            {
+                "ko": "차례를 지키면서 줄을 서는 게 정말 멋지다!",
+                "fr": "C'est super de faire la queue chacun son tour !",
+                "distractors": ["fait", "faisait", "fera"]
+            },
+            {
+                "ko": "선생님이 재미있는 동화책 한 권 읽어줄게, 잘 들어봐",
+                "fr": "La maîtresse va vous lire une belle histoire, écoutez bien.",
+                "distractors": ["lu", "lisait", "lit"]
+            },
+            {
+                "ko": "장난감을 다 가지고 놀았으면 스스로 정리해 볼까?",
+                "fr": "Quand vous avez fini de jouer, on range les jouets tout seuls ?",
+                "distractors": ["ranger", "rangé", "rangeait"]
+            },
+            {
+                "ko": "밥 먹기 전에 우리 손을 깨끗하게 씻으러 가자",
+                "fr": "Avant de manger, on va bien se laver les mains.",
+                "distractors": ["lavé", "lavait", "lave"]
+            },
+            {
+                "ko": "우리 친구들이 사이좋게 지내는 모습이 정말 예쁘네",
+                "fr": "C'est trop beau de vous voir bien vous entendre.",
+                "distractors": ["entendu", "entendait", "entend"]
+            },
+            {
+                "ko": "속상한 일이 있으면 선생님한테 언제든 말해도 돼",
+                "fr": "Si quelque chose vous rend triste, vous pouvez toujours le dire à la maîtresse.",
+                "distractors": ["dit", "disait", "dis"]
+            },
+            {
+                "ko": "낮잠 잘 시간이야, 이제 눈을 감고 편하게 쉬자",
+                "fr": "C'est l'heure de la sieste, on ferme les yeux et on se repose.",
+                "distractors": ["fermer", "fermé", "fermait"]
+            },
+            {
+                "ko": "오늘 하루도 정말 고생 많았어, 내일 또 만나자!",
+                "fr": "Bravo pour cette journée, à demain !",
+                "distractors": ["journées", "jour", "demain matin"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~를 고려하면 (Vu ~)",
+        "type": "문장반복",
+        "date": "2026-07-10",
+        "questions": [
+            {
+                "ko": "가격을 고려하면 이게 제일 나아",
+                "fr": "Vu le prix, c'est le meilleur choix.",
+                "distractors": ["voir", "voyait", "verra"]
+            },
+            {
+                "ko": "상황을 생각하면 어쩔 수 없었어",
+                "fr": "Vu la situation, je n'avais pas le choix.",
+                "distractors": ["avoir", "eu", "ai"]
+            },
+            {
+                "ko": "나이를 생각하면 걔 진짜 잘하는 거야",
+                "fr": "Vu son âge, il se débrouille vraiment bien.",
+                "distractors": ["débrouiller", "débrouillé", "débrouillait"]
+            },
+            {
+                "ko": "날씨를 고려하면 나가지 않는 게 좋겠어",
+                "fr": "Vu la météo, il vaudrait mieux ne pas sortir.",
+                "distractors": ["sorti", "sortait", "sors"]
+            },
+            {
+                "ko": "남은 시간을 생각하면 서둘러야 해",
+                "fr": "Vu le temps qui reste, il faut se dépêcher.",
+                "distractors": ["dépêché", "dépêchait", "dépêchons"]
+            },
+            {
+                "ko": "조건을 고려하면 나쁜 제안은 아니야",
+                "fr": "Vu les conditions, ce n'est pas une mauvaise offre.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "경험이 없다는 점을 생각하면 잘한 거지",
+                "fr": "Vu qu'il n'a pas d'expérience, il s'en est bien sorti.",
+                "distractors": ["sortir", "sort", "sortait"]
+            },
+            {
+                "ko": "건강 상태를 고려하면 쉬는 게 맞아",
+                "fr": "Vu son état de santé, c'est normal qu'il se repose.",
+                "distractors": ["reposer", "reposé", "reposait"]
+            },
+            {
+                "ko": "배경을 생각하면 이해가 가네",
+                "fr": "Vu son parcours, je comprends.",
+                "distractors": ["comprendre", "compris", "comprenais"]
+            },
+            {
+                "ko": "사실을 고려하면 그게 맞지",
+                "fr": "Vu les faits, c'est ça qui est juste.",
+                "distractors": ["était", "être", "sera"]
+            }
+        ]
+    },
+    {
+        "title": "📅 약속 잡기 (Fixer un rendez-vous)",
+        "type": "대화",
+        "date": "2026-07-14",
+        "questions": [
+            {
+                "ko": "우리 다음 주에 시간 맞춰서 얼굴 한번 보자",
+                "fr": "Trouvons un moment pour se voir la semaine prochaine.",
+                "distractors": ["trouver", "trouvé", "trouvait"]
+            },
+            {
+                "ko": "좋아, 안 그래도 안 본 지 오래돼서 보고 싶었어",
+                "fr": "D'accord, ça fait longtemps qu'on ne s'est pas vus, tu me manquais.",
+                "distractors": ["manque", "manquer", "manqué"]
+            },
+            {
+                "ko": "주말이랑 평일 저녁 중에 언제쯤이 편해?",
+                "fr": "Le week-end ou en semaine le soir, qu'est-ce qui t'arrange ?",
+                "distractors": ["arranger", "arrangé", "arrangeait"]
+            },
+            {
+                "ko": "난 목요일 저녁이나 토요일 오후가 널널해",
+                "fr": "Moi, je suis libre jeudi soir ou samedi après-midi.",
+                "distractors": ["être", "étais", "serai"]
+            },
+            {
+                "ko": "그럼 토요일에 만날까? 점심 같이 먹자",
+                "fr": "Alors on se voit samedi ? Déjeunons ensemble.",
+                "distractors": ["déjeuner", "déjeuné", "déjeunait"]
+            },
+            {
+                "ko": "완전 콜! 맛있는 거 먹으러 가자, 장소는 어디가 좋아?",
+                "fr": "Carrément ! Allons manger un bon truc, où est-ce qu'on va ?",
+                "distractors": ["aller", "allé", "allait"]
+            },
+            {
+                "ko": "중간 지점인 홍대나 신촌 쪽에서 보면 어때?",
+                "fr": "Et si on se retrouvait à mi-chemin, vers Hongdae ou Sinchon ?",
+                "distractors": ["retrouve", "retrouver", "retrouvé"]
+            },
+            {
+                "ko": "좋네, 내가 인스타에서 봐둔 힙한 파스타집 있어",
+                "fr": "Bonne idée, j'ai repéré un resto de pâtes branché sur Insta.",
+                "distractors": ["repérer", "repère", "repérais"]
+            },
+            {
+                "ko": "대박, 벌써 군침 돈다. 거기 미리 예약해야 해?",
+                "fr": "Génial, j'en salive déjà. Il faut réserver à l'avance ?",
+                "distractors": ["réserve", "réservé", "réservait"]
+            },
+            {
+                "ko": "응, 주말엔 웨이팅 길어서 내가 오늘 퇴근하고 예약해 둘게",
+                "fr": "Oui, le week-end il y a beaucoup d'attente, je réserverai après le boulot ce soir.",
+                "distractors": ["réserve", "réserver", "réservé"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~를 깨닫게 되었어 (J'ai fini par comprendre que ~)",
+        "type": "문장반복",
+        "date": "2026-07-14",
+        "questions": [
+            {
+                "ko": "시간이 지나니 건강이 최고라는 걸 깨닫게 되었어",
+                "fr": "Avec le temps, j'ai compris que la santé passe avant tout.",
+                "distractors": ["comprendre", "comprends", "comprenais"]
+            },
+            {
+                "ko": "나 이제서야 내 잘못을 깨닫게 되었어",
+                "fr": "C'est seulement maintenant que je me rends compte de mon erreur.",
+                "distractors": ["rendre", "rendu", "rendais"]
+            },
+            {
+                "ko": "그 사람이 좋은 사람이라는 걸 드디어 알게 되었어",
+                "fr": "J'ai enfin compris que c'était quelqu'un de bien.",
+                "distractors": ["comprendre", "comprends", "comprenais"]
+            },
+            {
+                "ko": "돈이 전부가 아니라는 걸 깨닫게 되었지",
+                "fr": "J'ai fini par comprendre que l'argent n'est pas tout.",
+                "distractors": ["finir", "finis", "finissais"]
+            },
+            {
+                "ko": "가족의 소중함을 이제야 깨닫게 되었어",
+                "fr": "C'est seulement maintenant que je comprends la valeur de la famille.",
+                "distractors": ["comprendre", "compris", "comprenais"]
+            },
+            {
+                "ko": "내가 걔를 좋아하고 있었다는 걸 깨닫게 되었어",
+                "fr": "Je me suis rendu compte que j'étais amoureux de lui.",
+                "distractors": ["rendre", "rends", "rendais"]
+            },
+            {
+                "ko": "이게 생각보다 쉽지 않다는 걸 알게 되었어",
+                "fr": "J'ai découvert que c'était moins facile que prévu.",
+                "distractors": ["découvrir", "découvre", "découvrais"]
+            },
+            {
+                "ko": "나 혼자서는 할 수 없다는 걸 깨닫게 되었지",
+                "fr": "J'ai compris que je ne pouvais pas y arriver tout seul.",
+                "distractors": ["comprendre", "comprends", "comprenais"]
+            },
+            {
+                "ko": "매일 꾸준히 하는 게 중요하다는 걸 알게 되었어",
+                "fr": "J'ai appris que la régularité au quotidien, c'est important.",
+                "distractors": ["apprendre", "apprends", "apprenais"]
+            },
+            {
+                "ko": "세상에 공짜는 없다는 걸 깨닫게 되었어",
+                "fr": "J'ai compris que rien n'est gratuit dans ce monde.",
+                "distractors": ["comprendre", "comprends", "comprenais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 나 ~하는 중이야 (Je suis en train de ~)",
+        "type": "문장반복",
+        "date": "2026-07-16",
+        "questions": [
+            {
+                "ko": "나 가고 있어. (출발했어.)",
+                "fr": "Je suis en route.",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "나 전화 통화 중이야.",
+                "fr": "Je suis au téléphone.",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "나 다이어트 중이야.",
+                "fr": "Je suis au régime.",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "나 지금 휴가 중이야.",
+                "fr": "Je suis en vacances en ce moment.",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "나 요새 약 먹고 있어.",
+                "fr": "Je prends des médicaments en ce moment.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "나 인스타그램 하는 중이야.",
+                "fr": "Je suis sur Instagram.",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "나 지금 일하는 중(근무 중)이야.",
+                "fr": "Je suis au travail en ce moment.",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "나 예산이 빡빡해서 아껴 써야 해.",
+                "fr": "J'ai un budget serré, je dois faire attention.",
+                "distractors": ["devoir", "dû", "devais"]
+            },
+            {
+                "ko": "나 비행기 탈 준비(탑승 중)하고 있어.",
+                "fr": "Je suis en train d'embarquer.",
+                "distractors": ["embarque", "embarqué", "embarquais"]
+            },
+            {
+                "ko": "나 이제 상황을 완전히 파악했어. (흐름을 타기 시작했어.)",
+                "fr": "Là, j'ai enfin pris le rythme.",
+                "distractors": ["prendre", "prends", "prenais"]
+            }
+        ]
     }
 ]
