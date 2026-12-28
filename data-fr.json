@@ -4210,5 +4210,461 @@
                 "distractors": ["est", "être", "sera"]
             }
         ]
+    },
+    {
+        "title": "⚖️ 성선설 vs 성악설 (Philosophie : la nature humaine)",
+        "type": "기초회화",
+        "date": "2026-08-28",
+        "questions": [
+            {
+                "ko": "인간은 본래 선하게 태어날까, 아니면 악하게 태어날까?",
+                "fr": "L'être humain naît-il bon ou mauvais ?",
+                "distractors": ["naître", "né", "naissait"]
+            },
+            {
+                "ko": "난 사람은 태어날 때부터 선하다고 믿어. (성선설)",
+                "fr": "Je crois que les gens sont bons dès la naissance.",
+                "distractors": ["croire", "cru", "croyais"]
+            },
+            {
+                "ko": "아니야, 인간은 이기적인 본성을 가지고 태어나. (성악설)",
+                "fr": "Non, l'être humain naît avec une nature égoïste.",
+                "distractors": ["naître", "né", "naissait"]
+            },
+            {
+                "ko": "순수한 아이들을 보면 성선설이 맞는 것 같기도 해.",
+                "fr": "Quand je vois des enfants innocents, je me dis que la bonté naturelle existe peut-être.",
+                "distractors": ["dire", "dit", "disais"]
+            },
+            {
+                "ko": "사람은 원래 착한데 환경이 사람을 나쁘게 만드는 거야.",
+                "fr": "Les gens sont bons à l'origine, c'est l'environnement qui les rend mauvais.",
+                "distractors": ["rendre", "rendu", "rendait"]
+            },
+            {
+                "ko": "법이나 규칙이 없었다면 세상은 엉망진창이 됐을걸.",
+                "fr": "Sans lois ni règles, le monde serait un vrai chaos.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "사람은 교육과 훈련을 통해 올바르게 자랄 수 있어.",
+                "fr": "On peut grandir dans le droit chemin grâce à l'éducation et à la discipline.",
+                "distractors": ["grandi", "grandit", "grandissait"]
+            },
+            {
+                "ko": "가끔 끔찍한 뉴스를 보면 진짜 인간의 바닥을 보는 것 같아.",
+                "fr": "Parfois, quand je vois des infos horribles, j'ai l'impression de voir le pire de l'humanité.",
+                "distractors": ["voit", "vu", "voyais"]
+            },
+            {
+                "ko": "아무리 세상이 각박해도 난 아직 사람들의 선의를 믿고 싶어.",
+                "fr": "Même si le monde est dur, je veux encore croire en la bonté des gens.",
+                "distractors": ["croit", "cru", "croyais"]
+            },
+            {
+                "ko": "결국 선과 악은 태어나는 게 아니라 우리가 매일 선택하는 문제 아닐까?",
+                "fr": "Au fond, le bien et le mal ne sont pas innés, c'est un choix qu'on fait chaque jour, non ?",
+                "distractors": ["faire", "faisait", "fera"]
+            }
+        ]
+    },
+    {
+        "title": "🗳️ 투표 & 선거 (Vote et élections)",
+        "type": "기초회화",
+        "date": "2026-08-28",
+        "questions": [
+            {
+                "ko": "오늘 투표하러 갈 계획 있어?",
+                "fr": "Tu as prévu d'aller voter aujourd'hui ?",
+                "distractors": ["prévoir", "prévois", "prévoyais"]
+            },
+            {
+                "ko": "난 붐빌까 봐 미리 사전 투표하고 왔지.",
+                "fr": "J'avais peur qu'il y ait du monde, alors j'ai voté par anticipation.",
+                "distractors": ["voter", "vote", "votais"]
+            },
+            {
+                "ko": "아직 누구한테 표를 줄지 확실히 못 정했어.",
+                "fr": "Je n'ai pas encore vraiment décidé pour qui voter.",
+                "distractors": ["décider", "décide", "décidais"]
+            },
+            {
+                "ko": "우리 모두 소중한 한 표를 꼭 행사하자!",
+                "fr": "Allons tous exprimer notre précieux vote !",
+                "distractors": ["exprime", "exprimé", "exprimait"]
+            },
+            {
+                "ko": "아침부터 투표소에 대기 줄이 엄청 길더라.",
+                "fr": "Dès le matin, la file d'attente au bureau de vote était super longue.",
+                "distractors": ["est", "être", "sera"]
+            },
+            {
+                "ko": "이번 선거는 진짜 결과가 박빙일 것 같아.",
+                "fr": "Je pense que cette élection va être très serrée.",
+                "distractors": ["va-t-elle", "aller", "allait"]
+            },
+            {
+                "ko": "오늘 저녁에 치킨 먹으면서 개표 방송 보자!",
+                "fr": "Ce soir, regardons les résultats en mangeant du poulet frit !",
+                "distractors": ["regarder", "regardé", "regardait"]
+            },
+            {
+                "ko": "투표 안 했으면 나중에 불평할 자격도 없어.",
+                "fr": "Si tu n'as pas voté, tu n'as pas le droit de te plaindre après.",
+                "distractors": ["voter", "vote", "votais"]
+            },
+            {
+                "ko": "손등에 도장 찍고 투표 인증샷 남기는 거 잊지 마.",
+                "fr": "N'oublie pas de mettre le tampon sur ta main et de prendre un selfie de vote.",
+                "distractors": ["oublier", "oublié", "oubliais"]
+            },
+            {
+                "ko": "결과가 어떻게 나올지 너무 긴장돼서 조마조마해.",
+                "fr": "Je suis tellement stressé par les résultats que j'en ai l'estomac noué.",
+                "distractors": ["stresser", "stresse", "stressais"]
+            }
+        ]
+    },
+    {
+        "title": "🎭Test de personnalité",
+        "type": "기초회화",
+        "date": "2026-09-01",
+        "questions": [
+            {
+                "meaning": "성격",
+                "answers": ["personnalite", "personnalité"],
+                "sentence": "Tu as déjà fait un test de ___ ?"
+            },
+            {
+                "meaning": "낯을 가리는 / 부끄러워하는",
+                "answers": ["timide"],
+                "sentence": "Je suis un peu ___ avec les inconnus."
+            },
+            {
+                "meaning": "외향적인",
+                "answers": ["extraverti", "extravertie"],
+                "sentence": "Tu as l'air tellement énergique et ___."
+            },
+            {
+                "meaning": "즉흥적인",
+                "answers": ["spontane", "spontané", "spontanee", "spontanée"],
+                "sentence": "Je suis très ___, je préfère ne pas faire de plans détaillés."
+            },
+            {
+                "meaning": "계획한 / 계획된",
+                "answers": ["prevu", "prévu"],
+                "sentence": "Je stresse beaucoup quand les choses ne se passent pas comme ___."
+            },
+            {
+                "meaning": "(에너지를) 재충전하다",
+                "answers": ["recharger"],
+                "sentence": "Après avoir vu du monde, j'ai absolument besoin d'être seul pour ___ mes batteries."
+            },
+            {
+                "meaning": "팩트 폭력 / 뼈 때리는 말",
+                "answers": ["verite qui blesse", "vérité qui blesse", "verites qui blessent", "vérités qui blessent"],
+                "sentence": "Arrête de balancer des ___, ça fait mal."
+            },
+            {
+                "meaning": "반대 (성향의 사람)",
+                "answers": ["oppose", "opposé", "opposes", "opposés"],
+                "sentence": "On est complètement ___, mais en fait, on s'entend super bien."
+            },
+            {
+                "meaning": "공감하다",
+                "answers": ["compatir"],
+                "sentence": "J'ai un peu de mal à me mettre à la place des autres et à ___ avec leurs émotions."
+            },
+            {
+                "meaning": "완전 내 얘기다 / 나 그 자체다",
+                "answers": ["tout moi"],
+                "sentence": "Waouh, en lisant cette description, c'est ___ !"
+            }
+        ]
+    },
+    {
+        "title": "📜 꼭 ~하려고 하는 편이야 (Je tiens à ~ / Je mets un point d'honneur à ~)",
+        "type": "기초회화",
+        "date": "2026-09-01",
+        "questions": [
+            {
+                "meaning": "연습하다",
+                "answers": ["pratiquer"],
+                "sentence": "Je tiens à ___ les scripts de speaking tous les jours."
+            },
+            {
+                "meaning": "디버깅하다 / 오류를 수정하다",
+                "answers": ["debogue", "débogue"],
+                "sentence": "Quand je ___, je tiens à vérifier d'abord la structure de la mémoire."
+            },
+            {
+                "meaning": "지역의 / 동네의 (로컬)",
+                "answers": ["locaux"],
+                "sentence": "En voyage, je tiens à aller dans les restaurants ___ du quartier."
+            },
+            {
+                "meaning": "꼭 ~하려고 하다 (뒤에 동명사 ing가 오는 형태)",
+                "answers": ["tiens"],
+                "sentence": "Je ___ à boire du lait d'avoine ou de soja au lieu du lait normal."
+            },
+            {
+                "meaning": "흐름",
+                "answers": ["rythme"],
+                "sentence": "Je tiens à écrire au moins un peu avant de dormir pour ne pas casser le ___."
+            },
+            {
+                "meaning": "꼼꼼히 / 철저히",
+                "answers": ["soigneusement"],
+                "sentence": "Je tiens à bien m'étirer ___ avant l'entraînement de danse."
+            },
+            {
+                "meaning": "꼭 ~하려고 하다 (뒤에 to 부정사가 오는 형태)",
+                "answers": ["honneur"],
+                "sentence": "Je mets un point d'___ à répondre aux e-mails importants le jour même."
+            },
+            {
+                "meaning": "재차 확인하다 / 더블체크하다",
+                "answers": ["reverifier", "revérifier"],
+                "sentence": "Je tiens à tout ___ avant de rendre mon travail."
+            },
+            {
+                "meaning": "약속 (일정 등 정해진 만남)",
+                "answers": ["rendez-vous"],
+                "sentence": "Je tiens à ne jamais être en retard à mes ___."
+            },
+            {
+                "meaning": "재택근무를 하다",
+                "answers": ["teletravaille", "télétravaille"],
+                "sentence": "Même si je ___, je tiens à faire des activités dehors le week-end."
+            }
+        ]
+    },
+    {
+        "title": "🏢 회사 동료1 (Entre collègues 1)",
+        "type": "기초회화",
+        "date": "2026-09-03",
+        "questions": [
+            {
+                "ko": "오늘 회의가 길어져서 내 일을 하나도 못 했어.",
+                "fr": "La réunion s'est éternisée aujourd'hui, je n'ai rien pu faire de mon côté.",
+                "distractors": ["pouvoir", "peux", "pouvais"]
+            },
+            {
+                "ko": "내일 마감이라서 오늘 야근해야 할 것 같아.",
+                "fr": "La deadline est demain, je crois que je vais devoir faire des heures sup ce soir.",
+                "distractors": ["doit", "dû", "devais"]
+            },
+            {
+                "ko": "이번 주 금요일에 연차 내고 좀 쉬려고 해.",
+                "fr": "Je pense poser un jour de congé ce vendredi pour me reposer un peu.",
+                "distractors": ["pose", "posé", "posais"]
+            },
+            {
+                "ko": "요즘 업무량이 너무 많아서 감당이 안 돼.",
+                "fr": "En ce moment, j'ai trop de travail, je n'arrive pas à suivre.",
+                "distractors": ["arriver", "arrivé", "arrivais"]
+            },
+            {
+                "ko": "퇴근 시간만 되면 너무 신나!",
+                "fr": "Dès que c'est l'heure de partir, je suis trop content !",
+                "distractors": ["étais", "être", "serai"]
+            },
+            {
+                "ko": "그 이메일 보낼 때 저도 참조로 넣어주세요.",
+                "fr": "Quand vous enverrez cet e-mail, mettez-moi en copie, s'il vous plaît.",
+                "distractors": ["mettre", "mis", "mettiez"]
+            },
+            {
+                "ko": "오늘 점심은 밖으로 안 나가고 대충 먹자.",
+                "fr": "Ce midi, ne sortons pas, mangeons un truc vite fait.",
+                "distractors": ["sortir", "sorti", "sortait"]
+            },
+            {
+                "ko": "복사기에 종이가 걸렸는데 어떻게 빼는지 모르겠네.",
+                "fr": "Il y a du papier coincé dans la photocopieuse, je ne sais pas comment l'enlever.",
+                "distractors": ["enlève", "enlevé", "enlevait"]
+            },
+            {
+                "ko": "이 프로젝트 마감일이 정확히 언제인가요?",
+                "fr": "C'est quand exactement la date limite de ce projet ?",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "드디어 금요일이다! 이번 주 진짜 길었지.",
+                "fr": "Enfin vendredi ! Cette semaine a été vraiment longue.",
+                "distractors": ["être", "était", "est"]
+            }
+        ]
+    },
+    {
+        "title": "📜 점점 좋아지네 / 정이 가 (Ça me plaît de plus en plus)",
+        "type": "문장반복",
+        "date": "2026-09-03",
+        "questions": [
+            {
+                "ko": "처음엔 별로였는데 점점 좋아지더라고.",
+                "fr": "Au début, ça ne me plaisait pas trop, mais ça me plaît de plus en plus.",
+                "distractors": ["plaire", "plu", "plaira"]
+            },
+            {
+                "ko": "이 노래 처음엔 이상했는데 갈수록 끌리네.",
+                "fr": "Cette chanson me paraissait bizarre au début, mais elle me plaît de plus en plus.",
+                "distractors": ["plaire", "plu", "plaisait"]
+            },
+            {
+                "ko": "그 사람 첫인상은 깐깐해 보였는데, 볼수록 정이 가.",
+                "fr": "Il avait l'air pointilleux au premier abord, mais plus je le connais, plus je l'apprécie.",
+                "distractors": ["connaître", "connu", "connaissais"]
+            },
+            {
+                "ko": "이 동네가 갈수록 마음에 들기 시작했어.",
+                "fr": "Je commence à aimer de plus en plus ce quartier.",
+                "distractors": ["commencer", "commencé", "commençais"]
+            },
+            {
+                "ko": "처음엔 맛이 좀 이상했는데, 먹다 보니 점점 괜찮네.",
+                "fr": "Au début, le goût était un peu bizarre, mais à force d'en manger, c'est de mieux en mieux.",
+                "distractors": ["mange", "mangé", "mangeait"]
+            },
+            {
+                "ko": "새로 바뀐 UI 디자인이 처음엔 어색했는데 갈수록 눈에 익고 좋아.",
+                "fr": "La nouvelle interface me paraissait bizarre au début, mais je m'y habitue et je l'aime bien.",
+                "distractors": ["habituer", "habitué", "habituais"]
+            },
+            {
+                "ko": "그 캐릭터 처음엔 밉상이었는데 볼수록 매력 있어.",
+                "fr": "Au début, ce personnage m'agaçait, mais plus je le regarde, plus il a du charme.",
+                "distractors": ["regarder", "regardé", "regardais"]
+            },
+            {
+                "ko": "처음엔 이 춤이 너무 어려웠는데, 계속 연습하다 보니 점점 재밌어지네.",
+                "fr": "Cette danse était trop dure au début, mais à force de m'entraîner, je m'amuse de plus en plus.",
+                "distractors": ["amuser", "amusé", "amusais"]
+            },
+            {
+                "ko": "내 새 헤어스타일이 이제야 좀 적응되고 마음에 들어.",
+                "fr": "Je commence enfin à m'habituer à ma nouvelle coupe et à l'aimer.",
+                "distractors": ["commencer", "commencé", "commençais"]
+            },
+            {
+                "ko": "처음엔 좀 낯설겠지만, 결국엔 점점 좋아질 거야.",
+                "fr": "Ce sera un peu étrange au début, mais tu finiras par l'aimer.",
+                "distractors": ["finir", "fini", "finissais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 당연하게 여기다 (Considérer comme acquis)",
+        "type": "문장반복",
+        "date": "2026-09-03",
+        "questions": [
+            {
+                "ko": "우리는 보통 아프기 전까지는 건강을 너무 당연하게 여겨.",
+                "fr": "D'habitude, on considère la santé comme acquise jusqu'à ce qu'on tombe malade.",
+                "distractors": ["considérer", "considéré", "considérait"]
+            },
+            {
+                "ko": "내 생각에 걔는 요즘 네 도움을 좀 당연하게 여기는 것 같아.",
+                "fr": "Je trouve qu'il considère un peu ton aide comme acquise en ce moment.",
+                "distractors": ["considérer", "considéré", "considérait"]
+            },
+            {
+                "ko": "나는 당연히 네가 오늘 파티에 올 줄 알았지. (당연하게 확신했어)",
+                "fr": "J'étais sûr que tu viendrais à la fête aujourd'hui.",
+                "distractors": ["suis", "être", "serai"]
+            },
+            {
+                "ko": "우리가 지금 누리는 이 좋은 기회를 당연하게 여겨서는 안 돼.",
+                "fr": "Il ne faut pas considérer comme acquises les belles opportunités qu'on a.",
+                "distractors": ["considère", "considéré", "considérait"]
+            },
+            {
+                "ko": "그 사람은 정말 열심히 일하는데, 회사는 그걸 너무 당연하게 생각해.",
+                "fr": "Il travaille vraiment dur, mais l'entreprise trouve ça tout à fait normal.",
+                "distractors": ["trouver", "trouvé", "trouvait"]
+            },
+            {
+                "ko": "내가 평범한 일상의 소중함을 모르고 너무 당연하게 여겼다는 걸 깨달았어.",
+                "fr": "J'ai compris que je ne mesurais pas la valeur du quotidien et que je le considérais comme acquis.",
+                "distractors": ["comprendre", "comprends", "comprenais"]
+            },
+            {
+                "ko": "가족과 매일 함께 살다 보면 그 존재를 당연하게 여기기가 쉽지.",
+                "fr": "Quand on vit tous les jours en famille, c'est facile de considérer leur présence comme acquise.",
+                "distractors": ["considère", "considéré", "considérait"]
+            },
+            {
+                "ko": "다른 사람의 친절과 배려를 절대 당연한 것으로 받아들이면 안 돼.",
+                "fr": "Il ne faut jamais considérer la gentillesse et l'attention des autres comme acquises.",
+                "distractors": ["considère", "considéré", "considérait"]
+            },
+            {
+                "ko": "사람들은 엄청 바빠지기 전까지는 자신들의 여가 시간을 당연하게 여기는 경향이 있어.",
+                "fr": "Les gens ont tendance à considérer leur temps libre comme acquis jusqu'à ce qu'ils soient débordés.",
+                "distractors": ["considère", "considéré", "considérait"]
+            },
+            {
+                "ko": "나는 우리가 평생 좋은 친구로 남을 거라고 너무 당연하게 생각했어.",
+                "fr": "J'étais tellement sûr qu'on resterait amis toute la vie.",
+                "distractors": ["suis", "être", "serai"]
+            }
+        ]
+    },
+    {
+        "title": "📱 스마트폰 & 소셜 미디어 / 인터넷 (Smartphone et réseaux sociaux)",
+        "type": "기초회화",
+        "date": "2026-09-04",
+        "questions": [
+            {
+                "ko": "와이파이 비밀번호가 혹시 어떻게 되나요?",
+                "fr": "C'est quoi le mot de passe du Wi-Fi ?",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "그 사진 너무 잘 나왔다! 단톡방에 좀 보내줘.",
+                "fr": "Elle est trop réussie cette photo ! Envoie-la sur le groupe.",
+                "distractors": ["envoyer", "envoyé", "envoyais"]
+            },
+            {
+                "ko": "하루 종일 숏폼 영상만 보다가 시간이 다 갔어.",
+                "fr": "J'ai passé toute la journée à regarder des vidéos courtes.",
+                "distractors": ["passer", "passe", "passais"]
+            },
+            {
+                "ko": "나 알림을 아예 꺼놔서 메시지 온 줄 몰랐어.",
+                "fr": "J'avais complètement coupé les notifications, je n'ai pas vu ton message.",
+                "distractors": ["voir", "vois", "voyais"]
+            },
+            {
+                "ko": "링크 복사해서 내가 지금 바로 보내줄게.",
+                "fr": "Je copie le lien et je te l'envoie tout de suite.",
+                "distractors": ["envoyer", "envoyé", "envoyais"]
+            },
+            {
+                "ko": "나 그 사람 너무 피곤해서 방금 언팔로우했어.",
+                "fr": "Il me fatiguait trop, je viens de me désabonner.",
+                "distractors": ["venir", "venu", "venais"]
+            },
+            {
+                "ko": "프로필 사진 바꿨네? 분위기 있고 잘 어울려!",
+                "fr": "Tu as changé ta photo de profil ? Elle a du style, elle te va bien !",
+                "distractors": ["aller", "allé", "allait"]
+            },
+            {
+                "ko": "나 그거 어제 인스타 피드 넘기다가 우연히 봤어.",
+                "fr": "Je suis tombé dessus par hasard hier en faisant défiler mon fil Insta.",
+                "distractors": ["tomber", "tombe", "tombais"]
+            },
+            {
+                "ko": "배터리 1% 남았어! 당장 충전기 좀 빌려줘.",
+                "fr": "Il me reste 1 % de batterie ! Prête-moi vite un chargeur.",
+                "distractors": ["prêter", "prêté", "prêtais"]
+            },
+            {
+                "ko": "이 앱은 자꾸 광고가 떠서 너무 귀찮네.",
+                "fr": "Cette appli affiche tout le temps des pubs, c'est trop pénible.",
+                "distractors": ["afficher", "affiché", "affichait"]
+            }
+        ]
     }
 ]
