@@ -6490,5 +6490,461 @@
                 "distractors": ["était", "être", "sera"]
             }
         ]
+    },
+    {
+        "title": "📜 ~라고 해도 과언이 아니야 (On peut dire que ~)",
+        "type": "문장반복",
+        "date": "2026-10-13",
+        "questions": [
+            {
+                "ko": "이 프로젝트는 큰 성공이었다고 확실히 말할 수 있어.",
+                "fr": "On peut dire sans hésiter que ce projet a été un grand succès.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "우리가 지금 길을 잃었다고 해도 과언이 아니야.",
+                "fr": "Ce n'est pas exagéré de dire qu'on est complètement perdus.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "그가 우리 팀에서 최고의 선수라고 해도 무방해.",
+                "fr": "On peut dire qu'il est le meilleur joueur de notre équipe.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "모두가 그 소식에 충격을 받았다고 확실히 말할 수 있어.",
+                "fr": "On peut dire avec certitude que tout le monde a été choqué par la nouvelle.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "이 식당이 우리 동네에서 최고라고 해도 과언이 아니야.",
+                "fr": "Ce n'est pas exagéré de dire que ce restaurant est le meilleur du quartier.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "우리는 어제 정말 즐거운 시간을 보냈다고 확실히 말할 수 있어.",
+                "fr": "On peut dire avec certitude qu'on a passé un super moment hier.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "그 영화는 꽤 실망스러웠다고 해도 무방해.",
+                "fr": "On peut dire que ce film était plutôt décevant.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "이번 시험이 올해 가장 어려웠다고 해도 과언이 아니야.",
+                "fr": "Ce n'est pas exagéré de dire que cet examen était le plus difficile de l'année.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "우리가 드디어 해결책을 찾았다고 확실히 말할 수 있어.",
+                "fr": "On peut dire avec certitude qu'on a enfin trouvé une solution.",
+                "distractors": ["dit", "disait", "dira"]
+            },
+            {
+                "ko": "올해는 우리에게 꽤 힘든 한 해였다고 해도 무방해.",
+                "fr": "On peut dire que cette année a été plutôt difficile pour nous.",
+                "distractors": ["dit", "disait", "dira"]
+            }
+        ]
+    },
+    {
+        "title": "🛵 배달 음식 & 야식 / 배달 앱 이용 (Livraison et repas tardifs)",
+        "type": "기초회화",
+        "date": "2026-10-13",
+        "questions": [
+            {
+                "ko": "배달 예상 시간이 50분이나 걸린다고 뜨네.",
+                "fr": "L'appli indique que la livraison va prendre 50 minutes.",
+                "distractors": ["prend", "pris", "prenait"]
+            },
+            {
+                "ko": "배달비가 너무 비싸서 그냥 직접 가서 포장해 올래.",
+                "fr": "Les frais de livraison sont trop chers, je vais aller le chercher moi-même.",
+                "distractors": ["cherché", "cherche", "cherchais"]
+            },
+            {
+                "ko": "최소 주문 금액을 맞추려고 사이드 메뉴를 하나 더 담았어.",
+                "fr": "J'ai ajouté un accompagnement pour atteindre le montant minimum de commande.",
+                "distractors": ["ajouter", "ajoute", "ajoutais"]
+            },
+            {
+                "ko": "리뷰 이벤트 참여한다고 요청사항에 적는 걸 깜빡했다.",
+                "fr": "J'ai oublié d'indiquer dans les instructions que je participais à l'offre avis client.",
+                "distractors": ["indiqué", "indique", "indiquais"]
+            },
+            {
+                "ko": "음식은 문 앞에 두고 벨만 눌러달라고 적어뒀어.",
+                "fr": "J'ai demandé qu'on laisse la commande devant la porte et qu'on sonne juste.",
+                "distractors": ["laisser", "laissé", "laissait"]
+            },
+            {
+                "ko": "예상 시간보다 음식이 훨씬 일찍 도착해서 다행이야.",
+                "fr": "Heureusement, la commande est arrivée bien plus tôt que prévu.",
+                "distractors": ["arriver", "arrive", "arrivait"]
+            },
+            {
+                "ko": "국물이 하나도 안 새고 포장이 엄청 깔끔하게 왔네.",
+                "fr": "Pas une goutte de soupe n'a coulé, l'emballage était super propre.",
+                "distractors": ["couler", "coule", "coulait"]
+            },
+            {
+                "ko": "일회용 수저랑 포크는 빼달라고 체크하는 걸 잊어버렸네.",
+                "fr": "J'ai oublié de cocher qu'on ne voulait pas de couverts jetables.",
+                "distractors": ["voulu", "veut", "voudra"]
+            },
+            {
+                "ko": "남은 음식은 내일 아침에 전자레인지에 데워 먹어야겠다.",
+                "fr": "Je vais réchauffer les restes au micro-ondes demain matin.",
+                "distractors": ["réchauffé", "réchauffe", "réchauffais"]
+            },
+            {
+                "ko": "다 먹고 나면 냄새 안 나게 배달 용기 한 번 헹궈서 버리자.",
+                "fr": "Après avoir mangé, rinçons les boîtes avant de les jeter pour éviter les odeurs.",
+                "distractors": ["rincer", "rincé", "rinçait"]
+            }
+        ]
+    },
+    {
+        "title": "💬 구동사 Take 4 (Verbes avec « take » 4)",
+        "type": "구동사",
+        "date": "2026-10-15",
+        "questions": [
+            {
+                "ko": "비가 올지도 모르니까 우산을 챙겨가.",
+                "fr": "Il risque de pleuvoir, alors prends un parapluie.",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "파티에 내 친구를 데리고 가도 돼?",
+                "fr": "Je peux amener mon ami à la fête ?",
+                "distractors": ["amené", "amène", "amenais"]
+            },
+            {
+                "ko": "그의 갑작스럽고 무례한 질문에 깜짝 놀랐어.",
+                "fr": "Sa question soudaine et impolie m'a pris de court.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "그녀가 회사를 그만둔다는 소식에 정말 당황했어.",
+                "fr": "La nouvelle de sa démission m'a vraiment déstabilisé.",
+                "distractors": ["déstabiliser", "déstabilise", "déstabilisait"]
+            },
+            {
+                "ko": "저녁 사주신다는 그 제안, 기꺼이 받아들일게요!",
+                "fr": "Votre proposition de m'inviter à dîner, je l'accepte volontiers !",
+                "distractors": ["accepter", "accepté", "acceptais"]
+            },
+            {
+                "ko": "네가 원한다면 네 도움을 기꺼이 받을게.",
+                "fr": "Si tu veux bien, j'accepte ton aide avec plaisir.",
+                "distractors": ["accepter", "accepté", "acceptais"]
+            },
+            {
+                "ko": "넌 날 바보로 아는 거야?",
+                "fr": "Tu me prends pour un idiot ?",
+                "distractors": ["prendre", "pris", "prenais"]
+            },
+            {
+                "ko": "멀리서 널 내 친구로 착각했어.",
+                "fr": "De loin, je t'ai pris pour mon ami.",
+                "distractors": ["prendre", "prends", "prenais"]
+            },
+            {
+                "ko": "내일 내가 시내를 구경시켜 줄게.",
+                "fr": "Demain, je te ferai visiter le centre-ville.",
+                "distractors": ["faire", "fait", "faisais"]
+            },
+            {
+                "ko": "새 사무실을 구경시켜 주실 수 있나요?",
+                "fr": "Vous pourriez me faire visiter les nouveaux bureaux ?",
+                "distractors": ["fais", "fait", "faisiez"]
+            }
+        ]
+    },
+    {
+        "title": "📜 내 취향이 아니야 (Ce n'est pas mon truc)",
+        "type": "문장반복",
+        "date": "2026-10-15",
+        "questions": [
+            {
+                "ko": "이 노래는 내 취향이 아니야.",
+                "fr": "Cette chanson, ce n'est pas mon truc.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "공포 영화는 내 취향이 아니야.",
+                "fr": "Les films d'horreur, ce n'est pas mon truc.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "솔직히 말해서 그건 내 취향이 아니야.",
+                "fr": "Pour être honnête, ce n'est pas mon truc.",
+                "distractors": ["était", "est", "sera"]
+            },
+            {
+                "ko": "매운 음식은 내 취향이 아니야.",
+                "fr": "La nourriture épicée, ce n'est pas mon truc.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "골프를 치는 건 내 취향이 아니야.",
+                "fr": "Jouer au golf, ce n'est pas mon truc.",
+                "distractors": ["joue", "joué", "jouait"]
+            },
+            {
+                "ko": "미안하지만 이 식당은 내 취향이 아니야.",
+                "fr": "Désolé, mais ce restaurant, ce n'est pas mon truc.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "하루 종일 쇼핑을 하는 건 내 취향이 아니야.",
+                "fr": "Faire du shopping toute la journée, ce n'est pas mon truc.",
+                "distractors": ["fait", "fais", "faisait"]
+            },
+            {
+                "ko": "전투 게임은 내 취향이 아니야.",
+                "fr": "Les jeux de combat, ce n'est pas mon truc.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "아침 일찍 일어나는 건 내 취향이 아니야.",
+                "fr": "Me lever tôt le matin, ce n'est pas mon truc.",
+                "distractors": ["lève", "levé", "levait"]
+            },
+            {
+                "ko": "그의 농담들은 내 취향이 아니야.",
+                "fr": "Ses blagues, ce n'est pas mon truc.",
+                "distractors": ["était", "être", "sera"]
+            }
+        ]
+    },
+    {
+        "title": "📜 뛰어들다 (Foncer tête baissée)",
+        "type": "문장반복",
+        "date": "2026-10-16",
+        "questions": [
+            {
+                "ko": "너는 상황도 모르면서 다짜고짜 뛰어들면 안 돼.",
+                "fr": "Tu ne peux pas foncer tête baissée sans connaître la situation.",
+                "distractors": ["foncé", "fonce", "fonçais"]
+            },
+            {
+                "ko": "그가 문을 부수고 돌진했어.",
+                "fr": "Il a défoncé la porte et s'est précipité à l'intérieur.",
+                "distractors": ["précipiter", "précipite", "précipitait"]
+            },
+            {
+                "ko": "앞뒤 안 가리고 덤비기 전에 잠깐만 생각해 보자.",
+                "fr": "Réfléchissons une minute avant de foncer tête baissée.",
+                "distractors": ["foncé", "fonce", "fonçait"]
+            },
+            {
+                "ko": "경찰이 마침내 돌진했어.",
+                "fr": "La police a fini par donner l'assaut.",
+                "distractors": ["donné", "donne", "donnait"]
+            },
+            {
+                "ko": "나는 아무런 계획 없이 다짜고짜 뛰어들고 싶지 않아.",
+                "fr": "Je ne veux pas foncer tête baissée sans aucun plan.",
+                "distractors": ["foncé", "fonce", "fonçais"]
+            },
+            {
+                "ko": "그녀는 내 말을 듣지도 않고 다짜고짜 뛰어들었어.",
+                "fr": "Elle a foncé tête baissée sans même m'écouter.",
+                "distractors": ["foncer", "fonce", "fonçait"]
+            },
+            {
+                "ko": "무작정 돌진하는 대신에 상황을 먼저 지켜보자.",
+                "fr": "Au lieu de foncer sans réfléchir, observons d'abord la situation.",
+                "distractors": ["foncé", "fonce", "fonçait"]
+            },
+            {
+                "ko": "그 팀은 준비도 안 된 상태로 다짜고짜 뛰어들었어.",
+                "fr": "L'équipe a foncé tête baissée sans être prête.",
+                "distractors": ["foncer", "fonce", "fonçait"]
+            },
+            {
+                "ko": "영웅은 망설임 없이 돌진했어.",
+                "fr": "Le héros a foncé sans hésiter.",
+                "distractors": ["foncer", "fonce", "fonçait"]
+            },
+            {
+                "ko": "제발 혼자서 다짜고짜 뛰어들지 마.",
+                "fr": "S'il te plaît, ne fonce pas tête baissée tout seul.",
+                "distractors": ["foncer", "foncé", "fonçais"]
+            }
+        ]
+    },
+    {
+        "title": "🥕 중고 거래 (Vente d'occasion)",
+        "type": "기초회화",
+        "date": "2026-10-16",
+        "questions": [
+            {
+                "ko": "혹시 이 물건 아직 안 팔렸나요?",
+                "fr": "Excusez-moi, cet article est-il encore disponible ?",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "제가 직접 그쪽 동네로 갈 테니까 가격 좀 깎아주실 수 있나요?",
+                "fr": "Je viens jusque dans votre quartier, vous pouvez me faire un petit prix ?",
+                "distractors": ["fais", "fait", "faisiez"]
+            },
+            {
+                "ko": "사진으로는 잘 안 보이는데, 혹시 눈에 띄는 흠집이나 하자가 있나요?",
+                "fr": "On ne voit pas bien sur les photos, il y a des rayures ou des défauts visibles ?",
+                "distractors": ["voir", "vu", "voyait"]
+            },
+            {
+                "ko": "박스랑 영수증까지 다 있는 거의 새것 같은 제품이에요.",
+                "fr": "C'est un produit quasi neuf, avec la boîte et le ticket de caisse.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "내일 저녁 7시쯤에 지하철역 3번 출구 앞에서 뵙는 거 어떠세요?",
+                "fr": "Ça vous va demain vers 19 h devant la sortie 3 du métro ?",
+                "distractors": ["aller", "allé", "allait"]
+            },
+            {
+                "ko": "현금이 없어서 그런데, 물건 확인하고 바로 계좌 이체해 드려도 될까요?",
+                "fr": "Je n'ai pas de liquide, je peux vous faire un virement après avoir vérifié l'article ?",
+                "distractors": ["fais", "fait", "faisais"]
+            },
+            {
+                "ko": "생각보다 사용감이 좀 있어서 구매를 다시 생각해 봐야 할 것 같아요.",
+                "fr": "Il est plus usé que je ne le pensais, je crois que je vais devoir y réfléchir.",
+                "distractors": ["réfléchi", "réfléchis", "réfléchissais"]
+            },
+            {
+                "ko": "중고 거래 특성상 구매 후 환불이나 교환은 불가능합니다.",
+                "fr": "S'agissant d'une vente d'occasion, aucun remboursement ni échange n'est possible après l'achat.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "사이즈가 저한테 안 맞아서 산 가격 그대로 다시 내놓습니다.",
+                "fr": "La taille ne me va pas, alors je le remets en vente au prix d'achat.",
+                "distractors": ["remettre", "remis", "remettais"]
+            },
+            {
+                "ko": "제가 지금 출발했는데 차가 좀 막혀서 5분 정도 늦을 것 같습니다.",
+                "fr": "Je viens de partir, mais il y a des bouchons, je vais avoir environ cinq minutes de retard.",
+                "distractors": ["pars", "parti", "partais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~을 희생하면서 (Au détriment de ~)",
+        "type": "문장반복",
+        "date": "2026-10-22",
+        "questions": [
+            {
+                "ko": "그는 그의 건강을 희생하면서 성공했다.",
+                "fr": "Il a réussi au détriment de sa santé.",
+                "distractors": ["réussir", "réussit", "réussissait"]
+            },
+            {
+                "ko": "우리는 품질을 희생하면서 속도를 높이고 싶지 않아.",
+                "fr": "On ne veut pas aller plus vite au détriment de la qualité.",
+                "distractors": ["va", "allé", "allait"]
+            },
+            {
+                "ko": "그녀는 수면을 희생하면서 공부했어.",
+                "fr": "Elle a étudié au détriment de son sommeil.",
+                "distractors": ["étudier", "étudie", "étudiait"]
+            },
+            {
+                "ko": "안전을 희생하면서 돈을 절약하지 마.",
+                "fr": "N'économise pas de l'argent au détriment de la sécurité.",
+                "distractors": ["économiser", "économisé", "économisais"]
+            },
+            {
+                "ko": "그 회사는 그 직원들을 희생하면서 성장했어.",
+                "fr": "Cette entreprise a grandi au détriment de ses employés.",
+                "distractors": ["grandir", "grandit", "grandissait"]
+            },
+            {
+                "ko": "디자인을 희생하면서 편안함을 선택하자.",
+                "fr": "Choisissons le confort au détriment du design.",
+                "distractors": ["choisir", "choisi", "choisissait"]
+            },
+            {
+                "ko": "가족과의 시간을 희생하면서 일하지 마.",
+                "fr": "Ne travaille pas au détriment du temps passé en famille.",
+                "distractors": ["travailler", "travaillé", "travaillais"]
+            },
+            {
+                "ko": "나는 내 행복을 희생하면서 그를 돕고 싶지 않아.",
+                "fr": "Je ne veux pas l'aider au détriment de mon propre bonheur.",
+                "distractors": ["aider", "aidé", "aidais"]
+            },
+            {
+                "ko": "환경을 희생하면서 경제를 발전시키지 말자.",
+                "fr": "Ne développons pas l'économie au détriment de l'environnement.",
+                "distractors": ["développer", "développé", "développait"]
+            },
+            {
+                "ko": "그는 우정을 희생하면서 돈을 벌었어.",
+                "fr": "Il a gagné de l'argent au détriment de ses amitiés.",
+                "distractors": ["gagner", "gagne", "gagnait"]
+            }
+        ]
+    },
+    {
+        "title": "🧹 집안일 & 청소 (Tâches ménagères et ménage)",
+        "type": "기초회화",
+        "date": "2026-10-22",
+        "questions": [
+            {
+                "ko": "밀린 빨래를 주말에 한꺼번에 다 돌려야 해.",
+                "fr": "Ce week-end, je dois faire toutes les lessives en retard d'un coup.",
+                "distractors": ["fais", "fait", "faisais"]
+            },
+            {
+                "ko": "청소기 다 돌리고 나서 바닥 물걸레질도 부탁해.",
+                "fr": "Après avoir passé l'aspirateur, passe aussi la serpillière, s'il te plaît.",
+                "distractors": ["passer", "passais", "passera"]
+            },
+            {
+                "ko": "세탁기 다 돌아갔으니까 빨래 좀 건조대에 널어줘.",
+                "fr": "La machine a fini de tourner, tu peux étendre le linge sur le séchoir ?",
+                "distractors": ["étends", "étendu", "étendais"]
+            },
+            {
+                "ko": "환기 좀 시키게 집 안 창문들을 다 활짝 열어놔.",
+                "fr": "Ouvre grand toutes les fenêtres pour aérer la maison.",
+                "distractors": ["ouvrir", "ouvert", "ouvrais"]
+            },
+            {
+                "ko": "화장실 세면대 물이 잘 안 내려가서 뚫어야겠어.",
+                "fr": "L'évier de la salle de bain se vide mal, il va falloir le déboucher.",
+                "distractors": ["débouche", "débouché", "débouchait"]
+            },
+            {
+                "ko": "설거지하기 귀찮으니까 그냥 다 식기세척기에 넣자.",
+                "fr": "J'ai la flemme de faire la vaisselle, mettons tout dans le lave-vaisselle.",
+                "distractors": ["mettre", "mis", "mettait"]
+            },
+            {
+                "ko": "분리수거하는 김에 음식물 쓰레기도 같이 버리고 올게.",
+                "fr": "Tant que je descends le tri, je jette aussi les déchets alimentaires.",
+                "distractors": ["jeter", "jeté", "jetais"]
+            },
+            {
+                "ko": "냉장고에 유통기한 지난 음식들 싹 다 버리고 정리했어.",
+                "fr": "J'ai jeté tous les aliments périmés du frigo et j'ai tout rangé.",
+                "distractors": ["jeter", "jette", "jetais"]
+            },
+            {
+                "ko": "옷장 정리하면서 안 입는 옷들은 수거함에 다 넣었어.",
+                "fr": "En rangeant mon placard, j'ai mis tous les vêtements que je ne porte plus dans le conteneur de collecte.",
+                "distractors": ["mettre", "mets", "mettais"]
+            },
+            {
+                "ko": "집안일은 해도 해도 끝이 없고 티도 안 나서 지쳐.",
+                "fr": "Les tâches ménagères, ça ne finit jamais et ça ne se voit même pas, ça m'épuise.",
+                "distractors": ["finir", "fini", "finissait"]
+            }
+        ]
     }
 ]
