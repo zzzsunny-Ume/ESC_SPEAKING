@@ -9682,5 +9682,461 @@
                 "distractors": ["voir", "vu", "voyait"]
             }
         ]
+    },
+    {
+        "title": "🪛 가구 조립하기 (Monter un meuble)",
+        "type": "롤플레잉",
+        "date": "2026-12-03",
+        "questions": [
+            {
+                "ko": "설명서 그림이 너무 불친절해서 도대체 뭘 하라는 건지 모르겠어",
+                "fr": "Les dessins de la notice sont tellement mal faits que je ne comprends pas ce qu'il faut faire.",
+                "distractors": ["comprendre", "compris", "comprenais"]
+            },
+            {
+                "ko": "어 잠깐만 여기 들어갈 나사가 하나 모자란 것 같은데",
+                "fr": "Oh, attends, il manque une vis qui doit aller ici, je crois.",
+                "distractors": ["manquer", "manqué", "manquait"]
+            },
+            {
+                "ko": "나사 크기 다 비슷해 보이는데 이거 맞는 거 맞지",
+                "fr": "Toutes les vis ont l'air de la même taille, tu es sûr que c'est la bonne ?",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "야 거기 판자 흔들리지 않게 양손으로 꽉 좀 잡아줘",
+                "fr": "Hé, tiens bien la planche à deux mains pour qu'elle ne bouge pas.",
+                "distractors": ["tenir", "tenu", "tenais"]
+            },
+            {
+                "ko": "이거 드라이버로 돌리는데 구멍이 안 맞아서 안 들어가",
+                "fr": "Je visse avec le tournevis, mais les trous ne sont pas alignés, ça ne rentre pas.",
+                "distractors": ["rentrer", "rentré", "rentrait"]
+            },
+            {
+                "ko": "망했다 방금 다 조립했는데 앞뒤를 거꾸로 끼웠어",
+                "fr": "C'est fichu, je viens de tout monter, et j'ai mis l'avant à l'envers.",
+                "distractors": ["mettre", "mets", "mettais"]
+            },
+            {
+                "ko": "이걸 언제 다 다시 풀고 처음부터 조립하냐",
+                "fr": "Quand est-ce que je vais avoir le temps de tout démonter et de tout refaire ?",
+                "distractors": ["eu", "avais", "aurai"]
+            },
+            {
+                "ko": "내 손목 지금 너무 아파서 전동 드릴 하나 사고 싶어",
+                "fr": "J'ai tellement mal au poignet que j'ai envie d'acheter une perceuse électrique.",
+                "distractors": ["acheté", "achète", "achetais"]
+            },
+            {
+                "ko": "드디어 다 세웠는데 살짝 삐뚤어진 것 같지 않아",
+                "fr": "Je l'ai enfin monté, mais tu ne trouves pas qu'il est un peu de travers ?",
+                "distractors": ["trouver", "trouvé", "trouvais"]
+            },
+            {
+                "ko": "다음부터는 그냥 돈 좀 더 주고 완성품 살래",
+                "fr": "La prochaine fois, je paierai un peu plus pour acheter un meuble déjà monté.",
+                "distractors": ["payer", "payé", "payais"]
+            }
+        ]
+    },
+    {
+        "title": "🙏 진심으로 사과하기 & 화해하기 (S'excuser sincèrement et se réconcilier)",
+        "type": "기초회화",
+        "date": "2026-12-04",
+        "questions": [
+            {
+                "ko": "아까 내가 너무 예민하게 굴어서 진짜 미안해.",
+                "fr": "Je suis vraiment désolé d'avoir été aussi susceptible tout à l'heure.",
+                "distractors": ["était", "être", "serai"]
+            },
+            {
+                "ko": "너한테 상처 주려고 한 말은 절대 아니었어.",
+                "fr": "Je n'ai jamais voulu te blesser avec ce que j'ai dit.",
+                "distractors": ["vouloir", "veux", "voulais"]
+            },
+            {
+                "ko": "내 입장에서만 생각하고 네 기분을 미처 못 살폈어.",
+                "fr": "Je n'ai pensé qu'à mon point de vue, sans faire attention à ce que tu ressentais.",
+                "distractors": ["penser", "pense", "pensais"]
+            },
+            {
+                "ko": "네가 왜 그렇게 화났는지 충분히 이해해.",
+                "fr": "Je comprends tout à fait pourquoi tu étais aussi en colère.",
+                "distractors": ["comprendre", "compris", "comprenais"]
+            },
+            {
+                "ko": "변명할 여지가 없어, 이번 건 백 퍼센트 내 잘못이야.",
+                "fr": "Je n'ai aucune excuse, cette fois, c'est à cent pour cent ma faute.",
+                "distractors": ["avoir", "eu", "avais"]
+            },
+            {
+                "ko": "서로 오해가 좀 있었던 것 같은데 대화로 잘 풀어보자.",
+                "fr": "Je crois qu'il y a eu un malentendu, parlons-en pour arranger les choses.",
+                "distractors": ["parler", "parlé", "parlait"]
+            },
+            {
+                "ko": "이번 한 번만 눈감아 주면 다음부턴 절대 안 그럴게.",
+                "fr": "Si tu fermes les yeux juste cette fois, je ne le referai plus jamais.",
+                "distractors": ["fermer", "fermé", "fermais"]
+            },
+            {
+                "ko": "사과해 줘서 고마워, 나도 이제 마음 다 풀렸어.",
+                "fr": "Merci de t'être excusé, je ne t'en veux plus du tout.",
+                "distractors": ["vouloir", "voulu", "voulais"]
+            },
+            {
+                "ko": "과거 일은 다 잊고 우리 예전처럼 편하게 지내자.",
+                "fr": "Oublions le passé et redevenons proches comme avant.",
+                "distractors": ["oublier", "oublié", "oubliait"]
+            },
+            {
+                "ko": "앞으로는 말하기 전에 한 번 더 생각하고 조심할게.",
+                "fr": "À l'avenir, je réfléchirai à deux fois avant de parler.",
+                "distractors": ["réfléchir", "réfléchi", "réfléchissais"]
+            }
+        ]
+    },
+    {
+        "title": "🎤 코인노래방 (Karaoké à pièces)",
+        "type": "롤플레잉",
+        "date": "2026-12-04",
+        "questions": [
+            {
+                "ko": "천 원만 더 넣으면 서비스로 두 곡이나 더 준대",
+                "fr": "Si on met mille wons de plus, ils nous offrent deux chansons en bonus.",
+                "distractors": ["offrir", "offert", "offraient"]
+            },
+            {
+                "ko": "방금 예약한 노래 취소하고 신나는 댄스곡으로 바꿀래",
+                "fr": "J'annule la chanson que je viens de réserver et je mets un morceau de danse entraînant.",
+                "distractors": ["mettre", "mis", "mettais"]
+            },
+            {
+                "ko": "간주 점프 버튼 좀 빨리 눌러줘 목 아파서 못 기다리겠어",
+                "fr": "Appuie vite sur le bouton pour sauter l'intro, j'ai mal à la gorge, je ne peux pas attendre.",
+                "distractors": ["appuyer", "appuyé", "appuyais"]
+            },
+            {
+                "ko": "야 지금 내 파트니까 화음 넣지 말고 조용히 좀 해봐",
+                "fr": "Hé, c'est ma partie, alors ne fais pas les harmonies et tais-toi un peu.",
+                "distractors": ["faire", "fait", "faisais"]
+            },
+            {
+                "ko": "이 노래 원키로 부르려니까 고음이 안 올라가서 목 찢어질 것 같아",
+                "fr": "Si je la chante dans la tonalité originale, je n'atteins pas les aigus, je vais me déchirer la gorge.",
+                "distractors": ["atteindre", "atteint", "atteignais"]
+            },
+            {
+                "ko": "키 두 개만 낮춰줘 이대로 부르면 내일 아침에 목소리 아예 안 나와",
+                "fr": "Baisse la tonalité de deux crans, sinon demain matin je n'aurai plus de voix du tout.",
+                "distractors": ["baisser", "baissé", "baissais"]
+            },
+            {
+                "ko": "에코 빵빵하게 좀 키워줘 그래야 내가 가수처럼 잘 부르는 것 같지",
+                "fr": "Mets l'écho à fond, comme ça j'ai l'impression de chanter comme un vrai chanteur.",
+                "distractors": ["mettre", "mis", "mettais"]
+            },
+            {
+                "ko": "마지막 곡 남았으니까 다 같이 일어나서 탬버린 흔들자",
+                "fr": "C'est la dernière chanson, levons-nous tous et secouons le tambourin !",
+                "distractors": ["secouer", "secoué", "secouait"]
+            },
+            {
+                "ko": "아 1절만 부르고 끝났는데 벌써 시간이 다 돼서 반주 끊겼어",
+                "fr": "Ah, on n'a chanté que le premier couplet et le temps est déjà écoulé, la musique s'est coupée.",
+                "distractors": ["couper", "coupé", "coupait"]
+            },
+            {
+                "ko": "목은 다 쉬었는데 스트레스 확 풀려서 기분은 진짜 최고야",
+                "fr": "J'ai la voix complètement cassée, mais je suis tellement déstressé que je me sens super bien.",
+                "distractors": ["sentir", "senti", "sentais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 차라리 ~하는 편이 낫겠다 (Il vaudrait mieux ~)",
+        "type": "문장반복",
+        "date": "2026-12-04",
+        "questions": [
+            {
+                "ko": "차라리 지하철을 타는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux prendre le métro.",
+                "distractors": ["pris", "prends", "prenait"]
+            },
+            {
+                "ko": "차라리 오늘 밤에 집에 머무는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux rester à la maison ce soir.",
+                "distractors": ["resté", "reste", "restait"]
+            },
+            {
+                "ko": "차라리 그에게 진실을 말하는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux lui dire la vérité.",
+                "distractors": ["dit", "dis", "disait"]
+            },
+            {
+                "ko": "차라리 새 노트북을 사는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux acheter un nouvel ordinateur portable.",
+                "distractors": ["acheté", "achète", "achetait"]
+            },
+            {
+                "ko": "차라리 조금 더 기다리는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux attendre encore un peu.",
+                "distractors": ["attendu", "attends", "attendait"]
+            },
+            {
+                "ko": "차라리 그 제안을 거절하는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux refuser cette proposition.",
+                "distractors": ["refusé", "refuse", "refusait"]
+            },
+            {
+                "ko": "차라리 지금 일찍 자는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux se coucher tôt maintenant.",
+                "distractors": ["couché", "couche", "couchait"]
+            },
+            {
+                "ko": "차라리 전문가에게 물어보는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux demander à un expert.",
+                "distractors": ["demandé", "demande", "demandait"]
+            },
+            {
+                "ko": "차라리 내일 다시 시도하는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux réessayer demain.",
+                "distractors": ["réessayé", "réessaie", "réessayait"]
+            },
+            {
+                "ko": "차라리 이 일에 대해 잊어버리는 편이 낫겠다.",
+                "fr": "Il vaudrait mieux oublier cette histoire.",
+                "distractors": ["oublié", "oublie", "oubliait"]
+            }
+        ]
+    },
+    {
+        "title": "🤫 비밀 공유 & 소문 (Secrets et rumeurs)",
+        "type": "기초회화",
+        "date": "2026-12-08",
+        "questions": [
+            {
+                "ko": "이거 진짜 너한테만 말하는 건데, 아무한테도 말하면 안 돼.",
+                "fr": "Je ne le dis qu'à toi, tu ne dois le répéter à personne.",
+                "distractors": ["répété", "répète", "répétais"]
+            },
+            {
+                "ko": "내 입은 완전 무거우니까 걱정하지 말고 다 말해봐.",
+                "fr": "Je suis une tombe, alors ne t'inquiète pas et raconte-moi tout.",
+                "distractors": ["raconter", "raconté", "racontais"]
+            },
+            {
+                "ko": "너 혹시 그 둘이 사귄다는 소문 들었어?",
+                "fr": "Tu as entendu la rumeur qui dit que ces deux-là sortent ensemble ?",
+                "distractors": ["entendre", "entends", "entendais"]
+            },
+            {
+                "ko": "소문이 벌써 온 동네에 다 퍼졌더라.",
+                "fr": "La rumeur a déjà fait le tour du quartier.",
+                "distractors": ["faire", "faisait", "fera"]
+            },
+            {
+                "ko": "깜짝 파티 준비 중이니까 절대 눈치채게 하지 마.",
+                "fr": "On prépare une fête surprise, alors ne lui laisse surtout rien deviner.",
+                "distractors": ["deviné", "devine", "devinait"]
+            },
+            {
+                "ko": "나 사실 어제 진짜 충격적인 사실을 하나 알게 됐어.",
+                "fr": "En fait, hier, j'ai appris un truc vraiment choquant.",
+                "distractors": ["apprendre", "apprends", "apprenais"]
+            },
+            {
+                "ko": "그건 그냥 헛소문일 뿐이야, 절대 믿지 마.",
+                "fr": "Ce n'est qu'une fausse rumeur, n'y crois surtout pas.",
+                "distractors": ["croire", "cru", "croyais"]
+            },
+            {
+                "ko": "내가 그 사람 비밀을 우연히 알게 돼서 좀 난처해.",
+                "fr": "J'ai découvert le secret de cette personne par hasard, et ça me met mal à l'aise.",
+                "distractors": ["découvrir", "découvre", "découvrais"]
+            },
+            {
+                "ko": "다른 사람들 귀에 들어가면 골치 아파지니까 조용히 하자.",
+                "fr": "Si ça arrive aux oreilles des autres, ça va être la galère, alors restons discrets.",
+                "distractors": ["rester", "resté", "restait"]
+            },
+            {
+                "ko": "약속할게, 이 이야기는 무덤까지 가지고 갈게.",
+                "fr": "Je te le promets, j'emporterai ce secret dans la tombe.",
+                "distractors": ["emporter", "emporté", "emportais"]
+            }
+        ]
+    },
+    {
+        "title": "🚄 기차 막차 타기 & 질주 (Attraper un train de justesse)",
+        "type": "롤플레잉",
+        "date": "2026-12-08",
+        "questions": [
+            {
+                "ko": "기차 출발하기 딱 3분 전인데 이제 막 역에 도착했어",
+                "fr": "Le train part dans trois minutes pile, et je viens tout juste d'arriver à la gare.",
+                "distractors": ["arriver", "arrive", "arrivais"]
+            },
+            {
+                "ko": "에스컬레이터에서 걸어 내려가지 말고 무조건 뛰어야 해",
+                "fr": "Ne descends pas l'escalator en marchant, il faut absolument courir.",
+                "distractors": ["couru", "cours", "courait"]
+            },
+            {
+                "ko": "저기 전광판에 몇 번 승강장인지 빨리 좀 봐줘",
+                "fr": "Regarde vite sur le panneau d'affichage quel est le quai.",
+                "distractors": ["regarder", "regardé", "regardais"]
+            },
+            {
+                "ko": "다행히 기차가 아직 안 떠났는데 문 닫히기 직전이야",
+                "fr": "Heureusement, le train n'est pas encore parti, mais les portes vont se fermer.",
+                "distractors": ["fermé", "ferme", "fermaient"]
+            },
+            {
+                "ko": "승무원님 잠깐만요 저희 지금 바로 탈게요",
+                "fr": "Attendez, s'il vous plaît, on monte tout de suite !",
+                "distractors": ["monter", "monté", "montait"]
+            },
+            {
+                "ko": "하필 우리 자리가 맨 끝인 12호차라서 한참 걸어가야 해",
+                "fr": "Évidemment, nos places sont dans la voiture 12, tout au bout, il faut marcher longtemps.",
+                "distractors": ["marché", "marchait", "marchera"]
+            },
+            {
+                "ko": "선반에 캐리어 올리려는데 너무 무거워서 팔 빠질 것 같아",
+                "fr": "J'essaie de mettre ma valise dans le porte-bagages, mais elle est tellement lourde que je vais me déboîter le bras.",
+                "distractors": ["mis", "mettais", "mettra"]
+            },
+            {
+                "ko": "자리에 앉자마자 기차가 스르륵 출발해서 진짜 안도의 한숨 쉬었어",
+                "fr": "Dès qu'on s'est assis, le train a démarré doucement, j'ai vraiment poussé un soupir de soulagement.",
+                "distractors": ["démarrer", "démarre", "démarrait"]
+            },
+            {
+                "ko": "뛰느라 땀이 너무 나서 아메리카노 한 잔 사 올 걸 후회돼",
+                "fr": "J'ai tellement transpiré en courant que je regrette de ne pas avoir acheté un americano.",
+                "distractors": ["regretter", "regretté", "regrettais"]
+            },
+            {
+                "ko": "다음부터는 아무리 귀찮아도 무조건 출발 20분 전에는 역에 올 거야",
+                "fr": "La prochaine fois, même si c'est pénible, j'arriverai à la gare au moins 20 minutes avant le départ.",
+                "distractors": ["arriver", "arrivé", "arrivais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~하는 데 애를 먹다 (Avoir du mal à ~)",
+        "type": "문장반복",
+        "date": "2026-12-08",
+        "questions": [
+            {
+                "ko": "그의 억양을 이해하는 데 애를 먹었어.",
+                "fr": "J'ai eu du mal à comprendre son accent.",
+                "distractors": ["comprends", "compris", "comprenais"]
+            },
+            {
+                "ko": "주말에 주차 공간을 찾는 데 애를 먹었어.",
+                "fr": "Le week-end, j'ai eu du mal à trouver une place de parking.",
+                "distractors": ["trouve", "trouvé", "trouvais"]
+            },
+            {
+                "ko": "요즘 밤에 잠드는 데 애를 먹고 있어.",
+                "fr": "En ce moment, j'ai du mal à m'endormir le soir.",
+                "distractors": ["endors", "endormi", "endormais"]
+            },
+            {
+                "ko": "그 복잡한 규칙들을 기억하는 데 애를 먹었어.",
+                "fr": "J'ai eu du mal à retenir ces règles compliquées.",
+                "distractors": ["retiens", "retenu", "retenais"]
+            },
+            {
+                "ko": "아침에 일찍 일어나는 데 애를 먹고 있어.",
+                "fr": "J'ai du mal à me lever tôt le matin ces temps-ci.",
+                "distractors": ["lève", "levé", "levais"]
+            },
+            {
+                "ko": "그녀의 마음을 바꾸는 데 애를 먹었어.",
+                "fr": "J'ai eu du mal à la faire changer d'avis.",
+                "distractors": ["change", "changé", "changeait"]
+            },
+            {
+                "ko": "시끄러운 카페에서 집중하는 데 애를 먹었어.",
+                "fr": "J'ai eu du mal à me concentrer dans ce café bruyant.",
+                "distractors": ["concentre", "concentré", "concentrais"]
+            },
+            {
+                "ko": "그에게 거절하는 데 애를 먹었어.",
+                "fr": "J'ai eu du mal à lui dire non.",
+                "distractors": ["dis", "dit", "disais"]
+            },
+            {
+                "ko": "새 소프트웨어에 익숙해지는 데 애를 먹고 있어.",
+                "fr": "J'ai du mal à m'habituer au nouveau logiciel.",
+                "distractors": ["habitue", "habitué", "habituais"]
+            },
+            {
+                "ko": "그 무거운 상자들을 옮기는 데 애를 먹었어.",
+                "fr": "J'ai eu du mal à déplacer ces cartons lourds.",
+                "distractors": ["déplace", "déplacé", "déplaçais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 그럼 ~하겠네 / 안 하겠네 (Alors tu vas ~ / tu ne vas pas ~)",
+        "type": "문장반복",
+        "date": "2026-12-11",
+        "questions": [
+            {
+                "ko": "그럼 오늘 밤 파티에는 안 가겠네.",
+                "fr": "Alors tu ne vas pas aller à la fête ce soir.",
+                "distractors": ["allé", "allais", "iras"]
+            },
+            {
+                "ko": "그럼 그 제안을 수락하지 않겠네.",
+                "fr": "Alors tu ne vas pas accepter cette proposition.",
+                "distractors": ["accepté", "acceptes", "acceptais"]
+            },
+            {
+                "ko": "그럼 내일 아침 일찍 일어나지 않겠네.",
+                "fr": "Alors tu ne vas pas te lever tôt demain matin.",
+                "distractors": ["levé", "lèves", "levais"]
+            },
+            {
+                "ko": "그럼 그 새 노트북을 사지 않겠네.",
+                "fr": "Alors tu ne vas pas acheter ce nouvel ordinateur portable.",
+                "distractors": ["acheté", "achètes", "achetais"]
+            },
+            {
+                "ko": "그럼 회의에 참석하지 않겠네.",
+                "fr": "Alors tu ne vas pas assister à la réunion.",
+                "distractors": ["assisté", "assistes", "assistais"]
+            },
+            {
+                "ko": "그럼 점심을 따로 주문하겠네.",
+                "fr": "Alors tu vas commander ton déjeuner à part.",
+                "distractors": ["commandé", "commandes", "commandais"]
+            },
+            {
+                "ko": "그럼 그에게 진실을 말하겠네.",
+                "fr": "Alors tu vas lui dire la vérité.",
+                "distractors": ["dit", "dis", "disais"]
+            },
+            {
+                "ko": "그럼 이번 주말에 여행을 가겠네.",
+                "fr": "Alors tu vas partir en voyage ce week-end.",
+                "distractors": ["parti", "pars", "partais"]
+            },
+            {
+                "ko": "그럼 오늘 저녁에 운동을 하겠네.",
+                "fr": "Alors tu vas faire du sport ce soir.",
+                "distractors": ["fait", "fais", "faisais"]
+            },
+            {
+                "ko": "그럼 그냥 집에 머무르겠네.",
+                "fr": "Alors tu vas juste rester à la maison.",
+                "distractors": ["resté", "restes", "restais"]
+            }
+        ]
     }
 ]
