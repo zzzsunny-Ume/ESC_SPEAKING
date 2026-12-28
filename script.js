@@ -1,9 +1,25 @@
 // 언어마다 데이터 파일이 따로 있다. 영어(data.json)는 그대로 두고, 나머지는 data-xx.json.
 // 형식은 같고, 문장 칸 이름만 언어 코드다 (영어 "en", 스페인어 "es").
+// 일본어·중국어는 띄어쓰기가 없어서 문장을 카드 단위로 띄어 쓰고(joiner ''로 붙여 보여 줌),
+// 카드마다 "표기|읽기"로 읽기(히라가나 / 병음)를 붙일 수 있다. 읽기는 카드 아래 작게 나온다.
 const LANGS = {
-    en: { label: '🇺🇸 English', name: '영어', file: 'data.json', tts: 'en-US' },
-    es: { label: '🇪🇸 Español', name: '스페인어', file: 'data-es.json', tts: 'es-ES' },
+    en: { label: '🇺🇸 English', name: '영어', file: 'data.json', tts: 'en-US', joiner: ' ' },
+    ja: { label: '🇯🇵 日本語', name: '일본어', file: 'data-ja.json', tts: 'ja-JP', joiner: '' },
+    zh: { label: '🇨🇳 中文', name: '중국어', file: 'data-zh.json', tts: 'zh-CN', joiner: '' },
+    es: { label: '🇪🇸 Español', name: '스페인어', file: 'data-es.json', tts: 'es-ES', joiner: ' ' },
+    fr: { label: '🇫🇷 Français', name: '프랑스어', file: 'data-fr.json', tts: 'fr-FR', joiner: ' ' },
 };
+const tileSurface = word => word.split('|')[0];
+const tileReading = word => word.split('|')[1] || '';
+function tileButton(className, word) {
+    const btn = createElement('button', className, tileSurface(word));
+    const reading = tileReading(word);
+    if (reading) {
+        btn.classList.add('has-reading');
+        btn.append(createElement('small', 'tile-reading', reading));
+    }
+    return btn;
+}
 const LANG_KEY = 'escSpeakingLang';
 let lang = (() => {
     const want = new URLSearchParams(location.search).get('lang');
@@ -93,7 +109,7 @@ function normalizeSearchText(value) {
 function createSearchText(pkg) {
     const questionText = (pkg.questions || [])
         .flatMap(question => [
-            question.ko, targetText(question), ...(question.distractors || []),
+            question.ko, (targetText(question) || '').replace(/\|[^ ]*/g, ''), ...(question.distractors || []),
             question.meaning, question.sentence, ...(question.answers || [])
         ])
         .join(" ");
@@ -438,7 +454,7 @@ function renderWords(resetAvailableScroll = false, addedTile = -1) {
     const selectedScrollTop = resetAvailableScroll ? 0 : selectedArea.scrollTop;
 
     selectedArea.replaceChildren(...selectedTiles.map(tile => {
-        const btn = createElement('button', tile === addedTile ? 'word-btn enter' : 'word-btn', wordTiles[tile]);
+        const btn = tileButton(tile === addedTile ? 'word-btn enter' : 'word-btn', wordTiles[tile]);
         btn.onclick = () => moveToAvailable(tile);
         return btn;
     }));
@@ -446,7 +462,7 @@ function renderWords(resetAvailableScroll = false, addedTile = -1) {
     // 사용한 단어는 빈자리로 남겨 나머지 단어가 움직이지 않게 합니다.
     availableArea.replaceChildren(...wordTiles.map((word, tile) => {
         const used = selectedTiles.includes(tile);
-        const btn = createElement('button', used ? 'word-btn used' : 'word-btn', word);
+        const btn = tileButton(used ? 'word-btn used' : 'word-btn', word);
         btn.disabled = used;
         if (used) btn.setAttribute('aria-hidden', 'true');
         btn.onclick = () => moveToSelected(tile);
@@ -526,8 +542,10 @@ function checkAnswer() {
         // answers 는 기본형 → 문장에 맞는 형태 순서라 마지막 답을 문장에 넣어 보여줍니다.
         actualAnswer = sentence.replace("___", answers[answers.length - 1]);
     } else {
-        actualAnswer = correctAnswerWords.join(" ");
-        isCorrect = selectedTiles.map(tile => wordTiles[tile]).join(" ") === actualAnswer;
+        isCorrect = selectedTiles.map(tile => wordTiles[tile]).join(" ") === correctAnswerWords.join(" ");
+        actualAnswer = correctAnswerWords.map(tileSurface).join(LANGS[lang].joiner);
+        const readings = correctAnswerWords.map(tileReading);
+        if (readings.some(Boolean)) actualAnswer += "\n" + correctAnswerWords.map((w, i) => readings[i] || tileSurface(w)).join(" ");
     }
 
     if (isCorrect) {
