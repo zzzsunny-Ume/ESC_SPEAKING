@@ -7858,5 +7858,461 @@
                 "distractors": ["contacter", "contacté", "contactais"]
             }
         ]
+    },
+    {
+        "title": "✨ 칭찬 & 리액션 (Compliments et réactions)",
+        "type": "기초회화",
+        "date": "2026-11-10",
+        "questions": [
+            {
+                "ko": "새 옷 산 거 완전 찰떡이다! 진짜 잘 어울려.",
+                "fr": "Tes nouveaux vêtements te vont à merveille ! Ça te va vraiment bien.",
+                "distractors": ["allait", "aller", "ira"]
+            },
+            {
+                "ko": "와, 이거 네가 혼자 다 한 거야? 진짜 대단하다.",
+                "fr": "Waouh, tu as fait tout ça toute seule ? C'est vraiment impressionnant.",
+                "distractors": ["faire", "fais", "faisais"]
+            },
+            {
+                "ko": "역시 네 센스는 알아줘야 해. 안목 진짜 최고야.",
+                "fr": "Ton bon goût n'est plus à prouver. Tu as vraiment l'œil.",
+                "distractors": ["avais", "avoir", "auras"]
+            },
+            {
+                "ko": "네 말에 완전 백 퍼센트 공감해. 내 말이 그 말이야!",
+                "fr": "Je suis d'accord à cent pour cent. C'est exactement ce que je voulais dire !",
+                "distractors": ["veux", "voulu", "voudrai"]
+            },
+            {
+                "ko": "어떻게 그런 기발한 생각을 했어? 너 진짜 천재 아니야?",
+                "fr": "Comment tu as eu une idée aussi géniale ? Tu ne serais pas un génie ?",
+                "distractors": ["avoir", "avais", "aura"]
+            },
+            {
+                "ko": "헐, 대박! 진짜로? 거짓말하는 거 아니지?",
+                "fr": "Quoi, sérieux ? Pour de vrai ? Tu ne me mens pas ?",
+                "distractors": ["mentir", "menti", "mentais"]
+            },
+            {
+                "ko": "네가 마침내 해낼 줄 알았어. 진짜 자랑스럽다.",
+                "fr": "Je savais que tu finirais par y arriver. Je suis vraiment fier de toi.",
+                "distractors": ["sais", "su", "saurai"]
+            },
+            {
+                "ko": "완전 잘했어! 네가 오늘 무대(발표) 완전히 찢어놨더라.",
+                "fr": "Bravo ! Tu as complètement assuré pendant ta présentation aujourd'hui.",
+                "distractors": ["assurer", "assure", "assurais"]
+            },
+            {
+                "ko": "노력한 보람이 있네. 그동안 준비하느라 진짜 고생 많았어.",
+                "fr": "Tes efforts ont payé. Tu t'es vraiment donné du mal pour te préparer.",
+                "distractors": ["payer", "paie", "payaient"]
+            },
+            {
+                "ko": "좋은 소식 들으니까 내 기분이 다 날아갈 것 같네!",
+                "fr": "Cette bonne nouvelle me met de super bonne humeur !",
+                "distractors": ["mettre", "mis", "mettait"]
+            }
+        ]
+    },
+    {
+        "title": "🚇 만원 지하철 (Métro bondé)",
+        "type": "기초회화",
+        "date": "2026-11-10",
+        "questions": [
+            {
+                "ko": "사람 너무 많아서 그냥 다음 열차 기다릴래.",
+                "fr": "Il y a trop de monde, je préfère attendre le prochain train.",
+                "distractors": ["attendu", "attends", "attendais"]
+            },
+            {
+                "ko": "저 이번 역에서 내려야 해요.",
+                "fr": "Je dois descendre à cette station.",
+                "distractors": ["descends", "descendu", "descendais"]
+            },
+            {
+                "ko": "잠시만 앞으로 지나가겠습니다.",
+                "fr": "Pardon, je passe juste devant.",
+                "distractors": ["passer", "passé", "passais"]
+            },
+            {
+                "ko": "방금 누가 내 발을 엄청 세게 밟았어.",
+                "fr": "Quelqu'un vient de me marcher sur le pied super fort.",
+                "distractors": ["venir", "venu", "venait"]
+            },
+            {
+                "ko": "문이 닫히면서 내 가방이 문에 끼어버렸어.",
+                "fr": "Les portes se sont fermées et mon sac est resté coincé.",
+                "distractors": ["fermer", "ferme", "fermaient"]
+            },
+            {
+                "ko": "손잡이 잡을 공간조차 아예 없어.",
+                "fr": "Il n'y a même pas de place pour attraper une poignée.",
+                "distractors": ["attrapé", "attrape", "attrapais"]
+            },
+            {
+                "ko": "에어컨이 너무 세게 나와서 진짜 추워.",
+                "fr": "La clim est trop forte, j'ai vraiment froid.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "환승역이라서 사람들이 여기서 다 내리네.",
+                "fr": "C'est une station de correspondance, tout le monde descend ici.",
+                "distractors": ["descendre", "descendu", "descendait"]
+            },
+            {
+                "ko": "드디어 빈자리가 생겨서 방금 앉았어.",
+                "fr": "Une place s'est enfin libérée, je viens de m'asseoir.",
+                "distractors": ["asseoir", "assis", "asseyais"]
+            },
+            {
+                "ko": "이어폰 배터리가 다 돼서 가는 길이 너무 지루해.",
+                "fr": "Mes écouteurs n'ont plus de batterie, le trajet est trop ennuyeux.",
+                "distractors": ["était", "être", "sera"]
+            }
+        ]
+    },
+    {
+        "title": "🚫 굳이 ~할 필요 없어 (Pas la peine de ~)",
+        "type": "문장반복",
+        "date": "2026-11-10",
+        "questions": [
+            {
+                "ko": "그가 어차피 오지 않을 것이기 때문에, 그를 위해 자리를 예약할 필요 없어.",
+                "fr": "Pas la peine de lui réserver une place, il ne viendra pas de toute façon.",
+                "distractors": ["réservé", "réserve", "réservais"]
+            },
+            {
+                "ko": "내가 이미 모든 것을 끝냈기 때문에, 일찍 와서 도울 필요 없어.",
+                "fr": "J'ai déjà tout fini, pas la peine de venir tôt pour aider.",
+                "distractors": ["venu", "viens", "venais"]
+            },
+            {
+                "ko": "방이 충분히 깨끗하기 때문에, 바닥을 다시 청소할 필요 없어.",
+                "fr": "La chambre est assez propre, pas la peine de repasser le sol.",
+                "distractors": ["repassé", "repasse", "repassais"]
+            },
+            {
+                "ko": "우리가 곧 새 것을 살 것이기 때문에, 그 고장 난 의자를 고칠 필요 없어.",
+                "fr": "On va bientôt en acheter une nouvelle, pas la peine de réparer cette chaise cassée.",
+                "distractors": ["réparé", "répare", "réparais"]
+            },
+            {
+                "ko": "회의가 취소되었기 때문에, 그 보고서들을 인쇄할 필요 없어.",
+                "fr": "La réunion est annulée, pas la peine d'imprimer ces rapports.",
+                "distractors": ["imprimé", "imprime", "imprimais"]
+            },
+            {
+                "ko": "내가 직접 인터넷에서 그것을 찾을 것이기 때문에, 긴 링크를 보낼 필요 없어.",
+                "fr": "Je vais le chercher moi-même sur Internet, pas la peine de m'envoyer le long lien.",
+                "distractors": ["envoyé", "envoie", "envoyais"]
+            },
+            {
+                "ko": "날씨가 꽤 나아지고 있기 때문에, 여분의 우산을 가져올 필요 없어.",
+                "fr": "Le temps s'améliore pas mal, pas la peine de prendre un parapluie en plus.",
+                "distractors": ["pris", "prends", "prenais"]
+            },
+            {
+                "ko": "그 식당은 예약들을 받지 않기 때문에, 미리 전화할 필요 없어.",
+                "fr": "Ce restaurant ne prend pas de réservations, pas la peine d'appeler à l'avance.",
+                "distractors": ["appelé", "appelle", "appelais"]
+            },
+            {
+                "ko": "아무도 그 오래된 규칙에 신경 쓰지 않기 때문에, 그것을 다시 설명할 필요 없어.",
+                "fr": "Personne ne fait attention à cette vieille règle, pas la peine de la réexpliquer.",
+                "distractors": ["réexpliqué", "réexplique", "réexpliquais"]
+            },
+            {
+                "ko": "어차피 코드를 전부 다시 작성해야 하기 때문에, 그 버그를 수정할 필요 없어.",
+                "fr": "De toute façon, il faudra réécrire tout le code, pas la peine de corriger ce bug.",
+                "distractors": ["corrigé", "corrige", "corrigeais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~할 여유가 없어 (Je ne peux pas me permettre de ~)",
+        "type": "문장반복",
+        "date": "2026-11-12",
+        "questions": [
+            {
+                "ko": "프로젝트 마감일이 다가오고 있기 때문에, 더 이상 시간을 낭비할 여유가 없어.",
+                "fr": "La deadline du projet approche, je ne peux plus me permettre de perdre du temps.",
+                "distractors": ["perdu", "perds", "perdais"]
+            },
+            {
+                "ko": "내일 일찍 중요한 회의가 있어서, 오늘 밤에 늦게까지 깨어있을 여유가 없어.",
+                "fr": "J'ai une réunion importante tôt demain, je ne peux pas me permettre de veiller tard ce soir.",
+                "distractors": ["veillé", "veille", "veillais"]
+            },
+            {
+                "ko": "당장 이 버그를 고쳐야 하기 때문에, 지금 새 기능들을 추가할 여유가 없어.",
+                "fr": "Il faut corriger ce bug tout de suite, on ne peut pas se permettre d'ajouter de nouvelles fonctions maintenant.",
+                "distractors": ["ajouté", "ajoute", "ajoutait"]
+            },
+            {
+                "ko": "이번 주말에 공연이 있어서, 오늘 연습을 건너뛸 여유가 없어.",
+                "fr": "J'ai un spectacle ce week-end, je ne peux pas me permettre de sauter l'entraînement aujourd'hui.",
+                "distractors": ["sauté", "saute", "sautais"]
+            },
+            {
+                "ko": "이미 신뢰를 한 번 잃었기 때문에, 그들을 다시 실망시킬 여유가 없어.",
+                "fr": "On a déjà perdu leur confiance une fois, on ne peut pas se permettre de les décevoir encore.",
+                "distractors": ["déçu", "déçoit", "décevait"]
+            },
+            {
+                "ko": "상황이 꽤 심각하기 때문에, 여기서 어떤 실수도 할 여유가 없어.",
+                "fr": "La situation est assez grave, on ne peut pas se permettre la moindre erreur ici.",
+                "distractors": ["permet", "permis", "permettait"]
+            },
+            {
+                "ko": "그가 우리 팀의 핵심 멤버이기 때문에, 그를 잃을 여유가 없어.",
+                "fr": "C'est un membre clé de notre équipe, on ne peut pas se permettre de le perdre.",
+                "distractors": ["perdu", "perd", "perdait"]
+            },
+            {
+                "ko": "스피킹 모임이 한 시간 뒤에 시작하기 때문에, 여기서 더 기다릴 여유가 없어.",
+                "fr": "La réunion de speaking commence dans une heure, je ne peux pas me permettre d'attendre plus longtemps ici.",
+                "distractors": ["attendu", "attends", "attendais"]
+            },
+            {
+                "ko": "예산이 이미 너무 빡빡하기 때문에, 이 비싼 장비를 살 여유가 없어.",
+                "fr": "Le budget est déjà trop serré, on ne peut pas se permettre d'acheter cet équipement cher.",
+                "distractors": ["acheté", "achète", "achetait"]
+            },
+            {
+                "ko": "이번 달에 휴가를 너무 많이 썼기 때문에, 하루 더 쉴 여유가 없어.",
+                "fr": "J'ai pris trop de congés ce mois-ci, je ne peux pas me permettre de prendre un jour de plus.",
+                "distractors": ["prends", "prenais", "prendra"]
+            }
+        ]
+    },
+    {
+        "title": "🎬 영화관 비매너 (Incivilités au cinéma)",
+        "type": "기초회화",
+        "date": "2026-11-12",
+        "questions": [
+            {
+                "ko": "앞사람이 영화 상영 중에 핸드폰을 계속 봐.",
+                "fr": "La personne devant n'arrête pas de regarder son téléphone pendant le film.",
+                "distractors": ["arrêter", "arrêté", "arrêtait"]
+            },
+            {
+                "ko": "저 핸드폰 불빛 때문에 내 눈이 다 아파.",
+                "fr": "La lumière de ce téléphone me fait mal aux yeux.",
+                "distractors": ["faire", "faisait", "fera"]
+            },
+            {
+                "ko": "심지어 옆 사람과 계속 떠들면서 웃고 있어.",
+                "fr": "En plus, elle n'arrête pas de bavarder et de rire avec son voisin.",
+                "distractors": ["arrêter", "arrêté", "arrêtait"]
+            },
+            {
+                "ko": "뒷사람은 내 의자를 발로 계속 차고 있어.",
+                "fr": "La personne derrière n'arrête pas de donner des coups de pied dans mon siège.",
+                "distractors": ["arrêter", "arrêté", "arrêtait"]
+            },
+            {
+                "ko": "영화 소리보다 팝콘 씹는 소리가 더 커.",
+                "fr": "Le bruit du pop-corn est plus fort que le son du film.",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "주변이 너무 시끄러워서 영화 내용이 기억 안 나.",
+                "fr": "C'était tellement bruyant autour que je ne me souviens pas de l'histoire.",
+                "distractors": ["souvenir", "souvenu", "souvenais"]
+            },
+            {
+                "ko": "조용히 해달라고 앞사람 어깨를 톡톡 쳤어.",
+                "fr": "J'ai tapoté l'épaule de la personne devant pour lui demander de se taire.",
+                "distractors": ["tapoter", "tapote", "tapotais"]
+            },
+            {
+                "ko": "그제야 눈치채고 핸드폰을 주머니에 넣었어.",
+                "fr": "C'est seulement là qu'elle a compris et a rangé son téléphone dans sa poche.",
+                "distractors": ["ranger", "range", "rangeait"]
+            },
+            {
+                "ko": "다음부터는 무조건 조용한 심야 영화만 볼래.",
+                "fr": "La prochaine fois, je n'irai voir que des séances tardives et calmes.",
+                "distractors": ["aller", "allé", "allais"]
+            },
+            {
+                "ko": "비싼 영화 티켓값이 진짜 너무 아까워.",
+                "fr": "Je regrette vraiment le prix du billet de cinéma, qui est si cher.",
+                "distractors": ["regretter", "regretté", "regrettais"]
+            }
+        ]
+    },
+    {
+        "title": "⏰ 약속에 늦었을 때 변명 (Excuses pour un retard)",
+        "type": "롤플레잉",
+        "date": "2026-11-12",
+        "questions": [
+            {
+                "ko": "알람 못 듣고 푹 자버렸어. 진짜 미안!",
+                "fr": "Je n'ai pas entendu mon réveil et j'ai dormi comme une souche. Vraiment désolé !",
+                "distractors": ["dormir", "dors", "dormais"]
+            },
+            {
+                "ko": "지금 차가 너무 막혀서 도로에 꼼짝없이 갇혔어.",
+                "fr": "Ça bouchonne trop, je suis complètement coincé sur la route.",
+                "distractors": ["coincer", "coince", "coinçais"]
+            },
+            {
+                "ko": "집에서 막 나오려던 참에 갑자기 급한 일이 생겼어.",
+                "fr": "J'allais juste partir de chez moi quand j'ai eu une urgence.",
+                "distractors": ["partais", "parti", "pars"]
+            },
+            {
+                "ko": "생각보다 일이 늦게 끝나서 이제 막 출발했어.",
+                "fr": "Le travail a fini plus tard que prévu, je viens juste de partir.",
+                "distractors": ["venir", "venu", "venais"]
+            },
+            {
+                "ko": "깜빡하고 지갑을 두고 나와서 다시 집에 다녀오느라 늦었어.",
+                "fr": "J'avais oublié mon portefeuille, j'ai dû repasser chez moi, c'est pour ça que je suis en retard.",
+                "distractors": ["devoir", "dois", "devais"]
+            },
+            {
+                "ko": "버스를 눈앞에서 놓쳐서 다음 거 기다리는 중이야.",
+                "fr": "Le bus m'est passé sous le nez, j'attends le prochain.",
+                "distractors": ["attendre", "attendu", "attendais"]
+            },
+            {
+                "ko": "주차할 곳을 도저히 못 찾아서 계속 빙빙 돌고 있어.",
+                "fr": "Je n'arrive vraiment pas à trouver de place pour me garer, je tourne en rond.",
+                "distractors": ["arriver", "arrivé", "arrivais"]
+            },
+            {
+                "ko": "초행길이라 길을 잘못 들어서 조금 헤매고 있어.",
+                "fr": "Je ne connais pas le chemin, je me suis trompé de route et je suis un peu perdu.",
+                "distractors": ["tromper", "trompe", "trompais"]
+            },
+            {
+                "ko": "비가 와서 그런지 오늘따라 택시가 진짜 안 잡히네.",
+                "fr": "C'est peut-être à cause de la pluie, mais impossible de trouver un taxi aujourd'hui.",
+                "distractors": ["trouvé", "trouve", "trouvais"]
+            },
+            {
+                "ko": "지금 땀나게 뛰어가고 있어! 5분 안에는 무조건 도착해.",
+                "fr": "Je cours à en transpirer ! J'arrive dans cinq minutes, c'est sûr.",
+                "distractors": ["courir", "couru", "courais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 결국 ~하게 되었어 (J'ai fini par ~)",
+        "type": "기초회화",
+        "date": "2026-11-13",
+        "questions": [
+            {
+                "ko": "아무도 요리하고 싶어 하지 않았기 때문에, 결국 프라이드치킨을 주문하게 되었어.",
+                "fr": "Personne ne voulait cuisiner, alors on a fini par commander du poulet frit.",
+                "distractors": ["commande", "commandé", "commandait"]
+            },
+            {
+                "ko": "코드를 계속 바꿨기 때문에, 결국 전체 프로그램을 다시 작성하게 되었어.",
+                "fr": "On a changé le code tellement de fois qu'on a fini par réécrire tout le programme.",
+                "distractors": ["réécris", "réécrit", "réécrivait"]
+            },
+            {
+                "ko": "댄스 연습이 취소되었기 때문에, 결국 집에서 혼자 영화를 보게 되었어.",
+                "fr": "Le cours de danse a été annulé, alors j'ai fini par regarder un film tout seul à la maison.",
+                "distractors": ["regarde", "regardé", "regardais"]
+            },
+            {
+                "ko": "회의가 예상보다 너무 오래 걸렸기 때문에, 결국 그 기차를 놓치게 되었어.",
+                "fr": "La réunion a duré bien plus longtemps que prévu, alors j'ai fini par rater le train.",
+                "distractors": ["rate", "raté", "ratais"]
+            },
+            {
+                "ko": "교통이 정말 나빴기 때문에, 결국 택시 대신 지하철을 타게 되었어.",
+                "fr": "Il y avait vraiment trop de circulation, alors j'ai fini par prendre le métro au lieu du taxi.",
+                "distractors": ["prends", "pris", "prenais"]
+            },
+            {
+                "ko": "무엇을 먹을지 결정할 수 없었기 때문에, 결국 편의점에서 삼각김밥을 사게 되었어.",
+                "fr": "Je n'arrivais pas à décider quoi manger, alors j'ai fini par acheter un onigiri à la supérette.",
+                "distractors": ["achète", "acheté", "achetais"]
+            },
+            {
+                "ko": "그 신발이 너무 불편했기 때문에, 결국 그것을 환불하게 되었어.",
+                "fr": "Ces chaussures étaient trop inconfortables, alors j'ai fini par me les faire rembourser.",
+                "distractors": ["rembourse", "remboursé", "remboursait"]
+            },
+            {
+                "ko": "지도를 잃어버렸기 때문에, 결국 두 시간 동안 그 도시 주변을 걷게 되었어.",
+                "fr": "J'avais perdu la carte, alors j'ai fini par marcher deux heures dans la ville.",
+                "distractors": ["marche", "marché", "marchais"]
+            },
+            {
+                "ko": "다른 선택지들이 없었기 때문에, 결국 원래 아이디어로 돌아가게 되었어.",
+                "fr": "Il n'y avait pas d'autre option, alors on a fini par revenir à l'idée de départ.",
+                "distractors": ["revient", "revenu", "revenait"]
+            },
+            {
+                "ko": "어제 밤늦게까지 유튜브를 봤기 때문에, 결국 오늘 아침에 늦잠을 자게 되었어.",
+                "fr": "J'ai regardé YouTube jusque tard hier soir, alors j'ai fini par me réveiller en retard ce matin.",
+                "distractors": ["réveille", "réveillé", "réveillais"]
+            }
+        ]
+    },
+    {
+        "title": "💸 빌려준 돈 달라고 하기 (Demander à un ami de rembourser)",
+        "type": "롤플레잉",
+        "date": "2026-11-13",
+        "questions": [
+            {
+                "ko": "친구가 저번에 빌려 간 돈을 아직도 안 갚고 있어",
+                "fr": "Mon ami ne m'a toujours pas rendu l'argent qu'il m'a emprunté la dernière fois.",
+                "distractors": ["rendre", "rends", "rendait"]
+            },
+            {
+                "ko": "일부러 모르는 척하는 건지 진짜 까먹은 건지 모르겠어",
+                "fr": "Je ne sais pas s'il fait exprès de ne pas s'en souvenir ou s'il a vraiment oublié.",
+                "distractors": ["faisait", "faire", "fera"]
+            },
+            {
+                "ko": "카톡으로 달라고 말하기가 왜 이렇게 눈치 보일까",
+                "fr": "Pourquoi c'est si gênant de lui demander par message ?",
+                "distractors": ["était", "être", "sera"]
+            },
+            {
+                "ko": "기분 안 나쁘게 돌려 말할 방법을 계속 고민 중이야",
+                "fr": "Je réfléchis encore à une façon de le dire sans le vexer.",
+                "distractors": ["réfléchir", "réfléchi", "réfléchissais"]
+            },
+            {
+                "ko": "방금 그 친구가 인스타에 비싼 식당 간 사진을 올렸네",
+                "fr": "Il vient de poster sur Insta une photo dans un restaurant cher.",
+                "distractors": ["venir", "venu", "venait"]
+            },
+            {
+                "ko": "돈 없다면서 놀러 다닐 돈은 있는 게 너무 얄미워",
+                "fr": "Il dit qu'il n'a pas d'argent, mais il en a pour sortir, ça m'énerve trop.",
+                "distractors": ["disait", "dire", "dira"]
+            },
+            {
+                "ko": "그냥 눈 딱 감고 계좌번호랑 같이 톡 하나 남길래",
+                "fr": "Je vais prendre mon courage à deux mains et lui envoyer un message avec mon RIB.",
+                "distractors": ["envoyé", "envoie", "envoyais"]
+            },
+            {
+                "ko": "돈 문제로 친구랑 사이 어색해지는 거 진짜 피곤해",
+                "fr": "Les histoires d'argent qui rendent une amitié gênante, c'est vraiment épuisant.",
+                "distractors": ["rendre", "rendu", "rendait"]
+            },
+            {
+                "ko": "다음부터는 아무리 친해도 절대 돈거래는 안 할 거야",
+                "fr": "À l'avenir, même avec un ami très proche, je ne prêterai plus jamais d'argent.",
+                "distractors": ["prêter", "prêté", "prêtais"]
+            },
+            {
+                "ko": "겨우 오만 원인데 내가 너무 쪼잔한 사람 된 것 같아",
+                "fr": "Ce n'est que 50 000 wons, j'ai l'impression de passer pour quelqu'un de radin.",
+                "distractors": ["passé", "passe", "passais"]
+            }
+        ]
     }
 ]
