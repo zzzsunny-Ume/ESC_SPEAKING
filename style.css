@@ -68,6 +68,10 @@ body {
 #home-view { display: block; position: absolute; inset: 0; height: auto; padding: 0 var(--px); overflow-y: auto; overflow-anchor: none; scrollbar-width: thin; scrollbar-color: var(--tone-3) transparent; }
 .widget-header { display: flex; align-items: center; gap: 8px; padding: var(--pt) 0 6px; font-size: 21px; font-weight: 650; letter-spacing: -0.02em; }
 .brand-mark { width: 28px; height: 28px; margin-left: -3px; fill: var(--tone-6); }
+.lang-pick { position: relative; display: flex; align-items: center; height: 38px; margin-left: auto; border-radius: 999px; background: var(--tone-2); color: var(--tone-8); }
+.lang-pick:focus-within { box-shadow: 0 0 0 2px var(--tone-6); }
+.lang-pick select { height: 100%; padding: 0 34px 0 14px; border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; font-weight: 600; letter-spacing: 0; color: inherit; cursor: pointer; -webkit-appearance: none; appearance: none; }
+.lang-chevron { position: absolute; right: 12px; width: 16px; height: 16px; fill: none; stroke: var(--tone-5); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 
 .home-tools { position: sticky; top: 0; z-index: 5; margin: 0 calc(-1 * var(--px)); padding: max(8px, env(safe-area-inset-top)) var(--px) 0; background: var(--tone-1); transition: transform 0.25s var(--ease); }
 .home-tools.compact { transform: translateY(-52px); } /* 검색창 높이 44 + 간격 8 */

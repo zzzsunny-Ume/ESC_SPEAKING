@@ -1,3 +1,18 @@
+// 언어마다 데이터 파일이 따로 있다. 영어(data.json)는 그대로 두고, 나머지는 data-xx.json.
+// 형식은 같고, 문장 칸 이름만 언어 코드다 (영어 "en", 스페인어 "es").
+const LANGS = {
+    en: { label: '🇺🇸 English', name: '영어', file: 'data.json', tts: 'en-US' },
+    es: { label: '🇪🇸 Español', name: '스페인어', file: 'data-es.json', tts: 'es-ES' },
+};
+const LANG_KEY = 'escSpeakingLang';
+let lang = (() => {
+    const want = new URLSearchParams(location.search).get('lang');
+    let saved = null;
+    try { saved = localStorage.getItem(LANG_KEY); } catch (e) {}
+    return LANGS[want] ? want : LANGS[saved] ? saved : 'en';
+})();
+const targetText = question => question[lang] ?? question.en;
+
 let homeworkPackages = [];
 let currentQuestions = [];
 let currentIndex = 0;
@@ -78,7 +93,7 @@ function normalizeSearchText(value) {
 function createSearchText(pkg) {
     const questionText = (pkg.questions || [])
         .flatMap(question => [
-            question.ko, question.en, ...(question.distractors || []),
+            question.ko, targetText(question), ...(question.distractors || []),
             question.meaning, question.sentence, ...(question.answers || [])
         ])
         .join(" ");
@@ -86,9 +101,30 @@ function createSearchText(pkg) {
     return normalizeSearchText([pkg.title, pkg.type, pkg.date, questionText].join(" "));
 }
 
+const langSelect = document.getElementById('lang-select');
+langSelect.replaceChildren(...Object.entries(LANGS).map(([code, info]) => {
+    const option = createElement('option', '', info.label);
+    option.value = code;
+    return option;
+}));
+langSelect.addEventListener('change', (e) => {
+    lang = e.target.value;
+    homeworkSearch.value = '';
+    searchQuery = '';
+    currentFilter = 'all';
+    initApp();
+});
+
 async function initApp() {
+    langSelect.value = lang;
+    try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
+    document.getElementById('brand-name').innerText = 'ESC_SPEAKING';
+    document.documentElement.dataset.learn = lang;
+    [selectedArea, availableArea, correctAnswerDisplay].forEach(el => { el.lang = LANGS[lang].tts.split('-')[0]; });
+    homeworkPackages = [];
+    homeworkList.replaceChildren(createElement('p', 'empty-message', '로딩 중...'));
     try {
-        const response = await fetch('data.json');
+        const response = await fetch(LANGS[lang].file, { cache: 'no-cache' });
         if (!response.ok) throw new Error('네트워크 응답 실패');
         
         const rawData = await response.json();
@@ -169,6 +205,7 @@ function renderHomeList() {
         emptyMsg.className = 'empty-message';
         emptyMsg.innerText = searchQuery
             ? `'${homeworkSearch.value}'에 해당하는 숙제가 없습니다.`
+            : currentFilter === 'all' ? `아직 ${LANGS[lang].name} 숙제가 없습니다.`
             : `선택하신 '${currentFilter}' 타입의 숙제가 없습니다.`;
         homeworkList.appendChild(emptyMsg);
         return;
@@ -351,7 +388,7 @@ function loadQuestion(index) {
     }
 
     koreanText.innerText = data.ko;
-    correctAnswerWords = data.en.split(" ");
+    correctAnswerWords = targetText(data).split(" ");
     wordTiles = shuffleArray([...correctAnswerWords, ...data.distractors]);
     selectedTiles = [];
 
@@ -370,7 +407,7 @@ function renderBlank(data) {
     blankInput.spellcheck = false;
     blankInput.enterKeyHint = 'done';
     blankInput.setAttribute('autocorrect', 'off');
-    blankInput.setAttribute('aria-label', '빈칸에 들어갈 영어');
+    blankInput.setAttribute('aria-label', `빈칸에 들어갈 ${LANGS[lang].name}`);
     blankInput.addEventListener('input', () => {
         checkBtn.disabled = !blankInput.value.trim();
     });
@@ -383,7 +420,7 @@ function renderBlank(data) {
     const sentence = createElement('p', 'blank-sentence');
     sentence.append(before, blankInput, after);
     selectedArea.replaceChildren(sentence);
-    availableArea.replaceChildren(createElement('p', 'blank-hint', '빈칸에 들어갈 영어를 입력하세요'));
+    availableArea.replaceChildren(createElement('p', 'blank-hint', `빈칸에 들어갈 ${LANGS[lang].name}를 입력하세요`));
     updateSelectedFade();
     checkBtn.disabled = true;
     blankInput.focus({ preventScroll: true });
