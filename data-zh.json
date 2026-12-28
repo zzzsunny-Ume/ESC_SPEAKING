@@ -8314,5 +8314,461 @@
                 "distractors": ["五十万|wǔshíwàn", "大方|dàfang", "别人|biérén"]
             }
         ]
+    },
+    {
+        "title": "🛑 정중하게 거절하기 (礼貌地拒绝)",
+        "type": "기초회화",
+        "date": "2026-11-13",
+        "questions": [
+            {
+                "ko": "네 말도 일리가 있는데, 내 생각은 조금 달라.",
+                "zh": "你|nǐ 说|shuō 的|de 也|yě 有|yǒu 道理，|dàolǐ， 但|dàn 我|wǒ 的|de 想法|xiǎngfǎ 有点|yǒudiǎn 不同。|bùtóng。",
+                "distractors": ["一样。|yíyàng。", "没有|méiyǒu", "他|tā"]
+            },
+            {
+                "ko": "초대해 준 건 정말 고마운데 이번에는 가기 힘들 것 같아.",
+                "zh": "真的|zhēn de 很|hěn 感谢|gǎnxiè 你|nǐ 邀请|yāoqǐng 我，|wǒ， 不过|búguò 这次|zhè cì 我|wǒ 恐怕|kǒngpà 去|qù 不|bù 了。|liǎo。",
+                "distractors": ["上次|shàng cì", "拒绝|jùjué", "一定|yídìng"]
+            },
+            {
+                "ko": "마음 같아선 도와주고 싶은데 내가 지금 너무 바빠서 안 되겠다.",
+                "zh": "我|wǒ 心里|xīnli 很|hěn 想|xiǎng 帮|bāng 你，|nǐ， 可是|kěshì 我|wǒ 现在|xiànzài 太|tài 忙|máng 了，|le， 实在|shízài 不行。|bù xíng。",
+                "distractors": ["闲|xián", "不想|bù xiǎng", "可以。|kěyǐ。"]
+            },
+            {
+                "ko": "제안은 너무 감사하지만, 저랑은 잘 안 맞는 것 같아요.",
+                "zh": "非常|fēicháng 感谢|gǎnxiè 您|nín 的|de 提议，|tíyì， 但|dàn 我|wǒ 觉得|juéde 不太|bú tài 适合|shìhé 我。|wǒ。",
+                "distractors": ["很|hěn", "反对|fǎnduì", "他。|tā。"]
+            },
+            {
+                "ko": "당장 결정하기 어려우니까 며칠만 더 생각해 보고 알려줄게.",
+                "zh": "现在|xiànzài 很难|hěn nán 马上|mǎshàng 决定，|juédìng， 让|ràng 我|wǒ 再|zài 考虑|kǎolǜ 几天|jǐ tiān 再|zài 告诉|gàosu 你。|nǐ。",
+                "distractors": ["很容易|hěn róngyì", "几个月|jǐ ge yuè", "忘记|wàngjì"]
+            },
+            {
+                "ko": "이 문제는 계속 얘기해 봤자 답이 없으니까 서로 의견이 다른 걸로 해두자.",
+                "zh": "这个|zhège 问题|wèntí 再|zài 聊|liáo 下去|xiàqù 也|yě 没|méi 结果，|jiéguǒ， 我们|wǒmen 就|jiù 求同存异|qiú tóng cún yì 吧。|ba。",
+                "distractors": ["有|yǒu", "那个|nàge", "他们|tāmen"]
+            },
+            {
+                "ko": "기분 나쁘게 하려는 건 아닌데, 그건 현실적으로 불가능해.",
+                "zh": "我|wǒ 不是|bú shì 想|xiǎng 让|ràng 你|nǐ 不|bù 高兴，|gāoxìng， 但|dàn 那|nà 在|zài 现实|xiànshí 中|zhōng 是|shì 不可能|bù kěnéng 的。|de。",
+                "distractors": ["可能|kěnéng", "理想|lǐxiǎng", "就是|jiùshì"]
+            },
+            {
+                "ko": "진짜 미안한데 그 부탁만큼은 절대 들어줄 수 없어.",
+                "zh": "真的|zhēn de 很|hěn 抱歉，|bàoqiàn， 但|dàn 这个|zhège 忙|máng 我|wǒ 绝对|juéduì 帮|bāng 不|bù 了。|liǎo。",
+                "distractors": ["那个|nàge", "一定|yídìng", "得|de"]
+            },
+            {
+                "ko": "지금은 내가 통화하기가 좀 곤란한 상황이라 나중에 다시 걸게.",
+                "zh": "我|wǒ 现在|xiànzài 不太|bú tài 方便|fāngbiàn 接|jiē 电话，|diànhuà， 等|děng 一下|yíxià 再|zài 打|dǎ 给|gěi 你。|nǐ。",
+                "distractors": ["很|hěn", "挂|guà", "他。|tā。"]
+            },
+            {
+                "ko": "지금은 당장 결론 내리기 어려우니까 이 얘기는 나중에 다시 하자.",
+                "zh": "现在|xiànzài 很难|hěn nán 马上|mǎshàng 下|xià 结论，|jiélùn， 这件事|zhè jiàn shì 我们|wǒmen 以后|yǐhòu 再|zài 谈|tán 吧。|ba。",
+                "distractors": ["以前|yǐqián", "很容易|hěn róngyì", "那件事|nà jiàn shì"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~으로 타협하다 / 만족하다 (退而求其次)",
+        "type": "문장반복",
+        "date": "2026-11-17",
+        "questions": [
+            {
+                "ko": "내가 원래 원했던 신발이 매진되었기 때문에, 비슷한 디자인으로 타협했어.",
+                "zh": "我|wǒ 本来|běnlái 想|xiǎng 要|yào 的|de 鞋|xié 卖光|màiguāng 了，|le， 只好|zhǐhǎo 将就|jiāngjiu 买|mǎi 了|le 款式|kuǎnshì 差不多|chàbuduō 的。|de。",
+                "distractors": ["到货|dàohuò", "完全不同|wánquán bùtóng", "衣服|yīfu"]
+            },
+            {
+                "ko": "시간이 충분하지 않았기 때문에, 패스트푸드로 타협했어.",
+                "zh": "时间|shíjiān 不够，|búgòu， 只好|zhǐhǎo 将就|jiāngjiu 吃|chī 了|le 快餐。|kuàicān。",
+                "distractors": ["足够，|zúgòu，", "大餐。|dàcān。", "喝|hē"]
+            },
+            {
+                "ko": "그 완벽한 아파트는 너무 비쌌기 때문에, 약간 더 작은 것으로 타협했어.",
+                "zh": "那套|nà tào 完美|wánměi 的|de 公寓|gōngyù 太|tài 贵|guì 了，|le， 只好|zhǐhǎo 将就|jiāngjiu 选|xuǎn 了|le 小|xiǎo 一点|yìdiǎn 的。|de。",
+                "distractors": ["便宜|piányi", "大|dà", "这套|zhè tào"]
+            },
+            {
+                "ko": "다른 모든 색상들이 품절되었기 때문에, 검은색 모델로 타협했어.",
+                "zh": "其他|qítā 颜色|yánsè 都|dōu 卖完|màiwán 了，|le， 只好|zhǐhǎo 将就|jiāngjiu 买|mǎi 了|le 黑色|hēisè 款。|kuǎn。",
+                "distractors": ["白色|báisè", "到货|dàohuò", "卖|mài"]
+            },
+            {
+                "ko": "아무도 택시를 찾을 수 없었기 때문에, 붐비는 지하철로 타협했어.",
+                "zh": "谁|shéi 都|dōu 打|dǎ 不|bú 到|dào 车，|chē， 只好|zhǐhǎo 将就|jiāngjiu 挤|jǐ 了|le 地铁。|dìtiě。",
+                "distractors": ["公交。|gōngjiāo。", "容易|róngyì", "坐|zuò"]
+            },
+            {
+                "ko": "원래 계획이 취소되었기 때문에, 플랜 B로 타협해야 해.",
+                "zh": "原来|yuánlái 的|de 计划|jìhuà 取消|qǔxiāo 了，|le， 只好|zhǐhǎo 将就|jiāngjiu 用|yòng B 计划|jìhuà 了。|le。",
+                "distractors": ["执行|zhíxíng", "新|xīn", "不用|búyòng"]
+            },
+            {
+                "ko": "그 큰 목표를 달성하기 어렵기 때문에, 당장은 이 작은 성공으로 타협할게.",
+                "zh": "那个|nàge 大|dà 目标|mùbiāo 很难|hěn nán 实现，|shíxiàn， 我|wǒ 暂时|zànshí 先|xiān 满足于|mǎnzú yú 这个|zhège 小|xiǎo 成功。|chénggōng。",
+                "distractors": ["失败。|shībài。", "很容易|hěn róngyì", "永远|yǒngyuǎn"]
+            },
+            {
+                "ko": "테이블을 예약하지 않았기 때문에, 바 좌석들로 타협했어.",
+                "zh": "我们|wǒmen 没|méi 订|dìng 桌，|zhuō， 只好|zhǐhǎo 将就|jiāngjiu 坐|zuò 吧台|bātái 了。|le。",
+                "distractors": ["包间|bāojiān", "订了|dìng le", "站|zhàn"]
+            },
+            {
+                "ko": "예산이 너무 빡빡하기 때문에, 저렴한 장비로 타협해야 해.",
+                "zh": "预算|yùsuàn 太|tài 紧|jǐn 了，|le， 只能|zhǐ néng 将就|jiāngjiu 用|yòng 便宜|piányi 的|de 设备。|shèbèi。",
+                "distractors": ["昂贵|ángguì", "松|sōng", "可以|kěyǐ"]
+            },
+            {
+                "ko": "1등 상이 불가능해 보였기 때문에, 2등 상으로 타협했어.",
+                "zh": "第一名|dì yī míng 看起来|kàn qǐlái 不可能，|bù kěnéng， 我|wǒ 只好|zhǐhǎo 满足于|mǎnzú yú 第二名。|dì èr míng。",
+                "distractors": ["第三名。|dì sān míng。", "很容易，|hěn róngyì，", "放弃|fàngqì"]
+            }
+        ]
+    },
+    {
+        "title": "🍗 야식 참기 (忍住不吃夜宵)",
+        "type": "롤플레잉",
+        "date": "2026-11-17",
+        "questions": [
+            {
+                "ko": "밤 11시인데 치킨 먹방을 봐버려서 미치겠어",
+                "zh": "晚上|wǎnshang 十一点|shíyī diǎn 了，|le， 我|wǒ 居然|jūrán 看|kàn 了|le 炸鸡|zhájī 吃播，|chībō， 快|kuài 疯|fēng 了。|le。",
+                "distractors": ["早上|zǎoshang", "披萨|pīsà", "睡|shuì"]
+            },
+            {
+                "ko": "배에서 꼬르륵 소리가 나는데 미치게 배고파",
+                "zh": "肚子|dùzi 咕咕|gūgū 叫，|jiào， 饿|è 得|de 要命。|yàomìng。",
+                "distractors": ["饱|bǎo", "舒服。|shūfu。", "头|tóu"]
+            },
+            {
+                "ko": "냉장고에 있는 닭가슴살은 진짜 쳐다보기도 싫어",
+                "zh": "冰箱|bīngxiāng 里|lǐ 的|de 鸡胸肉，|jīxiōngròu， 我|wǒ 真的|zhēn de 连|lián 看|kàn 都|dōu 不想|bù xiǎng 看。|kàn。",
+                "distractors": ["冷冻室|lěngdòngshì", "很想|hěn xiǎng", "吃。|chī。"]
+            },
+            {
+                "ko": "배달 앱을 켰다가 껐다가 벌써 열 번은 반복했어",
+                "zh": "外卖|wàimài 软件|ruǎnjiàn 开|kāi 了|le 又|yòu 关，|guān， 已经|yǐjīng 反复|fǎnfù 十次|shí cì 了。|le。",
+                "distractors": ["一次|yí cì", "删|shān", "还没|hái méi"]
+            },
+            {
+                "ko": "지금 시켜 먹으면 오늘 하루 굶은 게 다 날아가",
+                "zh": "现在|xiànzài 点|diǎn 外卖|wàimài 的话，|de huà， 今天|jīntiān 一天|yì tiān 白|bái 饿|è 了。|le。",
+                "distractors": ["昨天|zuótiān", "饱|bǎo", "一周|yì zhōu"]
+            },
+            {
+                "ko": "그냥 물 배 채우려고 생수만 벌컥벌컥 마시는 중이야",
+                "zh": "为了|wèile 用|yòng 水|shuǐ 填|tián 饱|bǎo 肚子，|dùzi， 我|wǒ 正在|zhèngzài 咕咚|gūdōng 咕咚|gūdōng 地|de 喝|hē 矿泉水。|kuàngquánshuǐ。",
+                "distractors": ["吃|chī", "可乐。|kělè。", "饿|è"]
+            },
+            {
+                "ko": "차라리 폰 끄고 일찍 잠들어버리는 게 유일한 답이야",
+                "zh": "关掉|guāndiào 手机|shǒujī 早点|zǎodiǎn 睡|shuì 才|cái 是|shì 唯一|wéiyī 的|de 办法。|bànfǎ。",
+                "distractors": ["打开|dǎkāi", "晚点|wǎndiǎn", "问题。|wèntí。"]
+            },
+            {
+                "ko": "근데 배가 너무 고파서 눈 감아도 도저히 잠이 안 와",
+                "zh": "可是|kěshì 实在|shízài 太|tài 饿|è 了，|le， 闭上|bìshang 眼|yǎn 也|yě 根本|gēnběn 睡|shuì 不|bù 着。|zháo。",
+                "distractors": ["饱|bǎo", "睁开|zhēngkāi", "得|de"]
+            },
+            {
+                "ko": "내일 아침에 눈 뜨자마자 무조건 라면 끓여 먹을 거야",
+                "zh": "明天|míngtiān 早上|zǎoshang 一|yì 睁眼，|zhēng yǎn， 我|wǒ 一定|yídìng 要|yào 煮|zhǔ 碗|wǎn 拉面|lāmiàn 吃。|chī。",
+                "distractors": ["晚上|wǎnshang", "闭眼，|bì yǎn，", "不要|búyào"]
+            },
+            {
+                "ko": "다이어트 시작하겠다고 설레발친 어제의 나를 원망해",
+                "zh": "我|wǒ 恨|hèn 昨天|zuótiān 那个|nàge 大张旗鼓|dà zhāng qí gǔ 宣布|xuānbù 要|yào 减肥|jiǎnféi 的|de 自己。|zìjǐ。",
+                "distractors": ["爱|ài", "今天|jīntiān", "增肥|zēngféi"]
+            }
+        ]
+    },
+    {
+        "title": "🗣️ 스몰토크 & 가벼운 대화 (闲聊破冰)",
+        "type": "기초회화",
+        "date": "2026-11-17",
+        "questions": [
+            {
+                "ko": "오늘 날씨 진짜 좋네요. 이번 주 내내 춥더니 좀 풀렸어요.",
+                "zh": "今天|jīntiān 天气|tiānqì 真|zhēn 好。|hǎo。 这|zhè 周|zhōu 一直|yìzhí 很|hěn 冷，|lěng， 现在|xiànzài 暖和|nuǎnhuo 点|diǎn 了。|le。",
+                "distractors": ["热，|rè，", "上|shàng", "差。|chà。"]
+            },
+            {
+                "ko": "가방이 너무 예뻐요. 어디서 사셨는지 물어봐도 될까요?",
+                "zh": "您|nín 的|de 包|bāo 真|zhēn 好看。|hǎokàn。 可以|kěyǐ 问|wèn 一下|yíxià 在|zài 哪儿|nǎr 买|mǎi 的|de 吗？|ma？",
+                "distractors": ["难看。|nánkàn。", "卖|mài", "不可以|bù kěyǐ"]
+            },
+            {
+                "ko": "대기 줄이 엄청 기네요. 혹시 여기서 얼마나 기다리셨어요?",
+                "zh": "排队|páiduì 的|de 人|rén 好|hǎo 多|duō 啊。|a。 您|nín 在|zài 这儿|zhèr 等|děng 了|le 多久|duōjiǔ 了？|le？",
+                "distractors": ["少|shǎo", "那儿|nàr", "走|zǒu"]
+            },
+            {
+                "ko": "여기는 어떻게 오시게 됐어요? 주최자랑 아는 사이신가요?",
+                "zh": "您|nín 是|shì 怎么|zěnme 来|lái 这儿|zhèr 的？|de？ 您|nín 认识|rènshi 主办方|zhǔbànfāng 吗？|ma？",
+                "distractors": ["参加者|cānjiāzhě", "那儿|nàr", "离开|líkāi"]
+            },
+            {
+                "ko": "평소에 일 안 하시고 쉬는 날에는 주로 뭐 하세요?",
+                "zh": "您|nín 平时|píngshí 不|bú 上班|shàngbān 的|de 日子|rìzi 一般|yìbān 做|zuò 些|xiē 什么？|shénme？",
+                "distractors": ["下班|xiàbān", "特别|tèbié", "哪里？|nǎlǐ？"]
+            },
+            {
+                "ko": "여기까지 오시는 데 길은 안 막히셨어요?",
+                "zh": "您|nín 来|lái 这儿|zhèr 的|de 路上|lùshang 堵|dǔ 不|bù 堵？|dǔ？",
+                "distractors": ["那儿|nàr", "回|huí", "快|kuài"]
+            },
+            {
+                "ko": "혹시 요즘 다들 얘기하는 그 드라마 보셨어요?",
+                "zh": "最近|zuìjìn 大家|dàjiā 都|dōu 在|zài 聊|liáo 的|de 那部|nà bù 剧，|jù， 您|nín 看|kàn 了|le 吗？|ma？",
+                "distractors": ["电影，|diànyǐng，", "以前|yǐqián", "听|tīng"]
+            },
+            {
+                "ko": "커피 좋아하시나 봐요. 근처에 괜찮은 카페 아는 곳 있으세요?",
+                "zh": "看来|kànlái 您|nín 很|hěn 喜欢|xǐhuan 咖啡。|kāfēi。 附近|fùjìn 有|yǒu 不错|búcuò 的|de 咖啡馆|kāfēiguǎn 吗？|ma？",
+                "distractors": ["讨厌|tǎoyàn", "远处|yuǎnchù", "茶。|chá。"]
+            },
+            {
+                "ko": "오늘 하루는 어떠셨어요? 별일 없이 잘 보내셨나요?",
+                "zh": "您|nín 今天|jīntiān 过|guò 得|de 怎么样？|zěnmeyàng？ 一切|yíqiè 都|dōu 顺利|shùnlì 吗？|ma？",
+                "distractors": ["昨天|zuótiān", "不顺|bú shùn", "哪里？|nǎlǐ？"]
+            },
+            {
+                "ko": "대화 정말 즐거웠어요. 남은 하루 잘 보내세요!",
+                "zh": "今天|jīntiān 聊|liáo 得|de 真|zhēn 开心。|kāixīn。 祝|zhù 您|nín 今天|jīntiān 剩下|shèngxià 的|de 时间|shíjiān 愉快！|yúkuài！",
+                "distractors": ["无聊。|wúliáo。", "明天|míngtiān", "难过！|nánguò！"]
+            }
+        ]
+    },
+    {
+        "title": "😜 친구 놀리기 & 장난치기 (和朋友开玩笑)",
+        "type": "기초회화",
+        "date": "2026-11-19",
+        "questions": [
+            {
+                "ko": "그냥 장난친 거야, 너무 진지하게 받아들이지 마.",
+                "zh": "我|wǒ 只是|zhǐshì 开|kāi 个|ge 玩笑，|wánxiào， 别|bié 太|tài 当真|dàngzhēn 了。|le。",
+                "distractors": ["认真|rènzhēn", "他|tā", "一定|yídìng"]
+            },
+            {
+                "ko": "웬일로 오늘 제시간에 다 왔어?",
+                "zh": "今天|jīntiān 怎么|zěnme 回事，|huí shì， 大家|dàjiā 都|dōu 准时|zhǔnshí 到|dào 了？|le？",
+                "distractors": ["迟到|chídào", "昨天|zuótiān", "走|zǒu"]
+            },
+            {
+                "ko": "내가 이럴 줄 알았어! 내 말 맞지?",
+                "zh": "我|wǒ 就|jiù 知道|zhīdào 会|huì 这样！|zhèyàng！ 我|wǒ 说|shuō 得|de 没错|méi cuò 吧？|ba？",
+                "distractors": ["不知道|bù zhīdào", "那样！|nàyàng！", "不对|bú duì"]
+            },
+            {
+                "ko": "꿈 깨, 그런 일은 절대 안 일어나.",
+                "zh": "别|bié 做梦|zuòmèng 了，|le， 那种|nà zhǒng 事|shì 绝对|juéduì 不会|bú huì 发生。|fāshēng。",
+                "distractors": ["这种|zhè zhǒng", "一定|yídìng", "会|huì"]
+            },
+            {
+                "ko": "너 방금 엄청 찔렸지? 얼굴에 다 쓰여 있어.",
+                "zh": "你|nǐ 刚才|gāngcái 心虚|xīnxū 了|le 吧？|ba？ 都|dōu 写|xiě 在|zài 脸上|liǎnshang 了。|le。",
+                "distractors": ["手上|shǒushang", "开心|kāixīn", "现在|xiànzài"]
+            },
+            {
+                "ko": "거짓말하지 마, 나한테는 다 티 나거든.",
+                "zh": "别|bié 骗|piàn 人|rén 了，|le， 我|wǒ 一眼|yì yǎn 就|jiù 看|kàn 出来|chūlái 了。|le。",
+                "distractors": ["两眼|liǎng yǎn", "他|tā", "听|tīng"]
+            },
+            {
+                "ko": "에이, 삐지지 마. 그냥 장난 좀 친 건데.",
+                "zh": "哎呀，|āiyā， 别|bié 生气|shēngqì 嘛，|ma， 我|wǒ 就是|jiùshì 逗|dòu 逗|dòu 你。|nǐ。",
+                "distractors": ["高兴|gāoxìng", "他。|tā。", "骂|mà"]
+            },
+            {
+                "ko": "방금 그거 나 약 올리려고 일부러 한 말이지?",
+                "zh": "你|nǐ 刚才|gāngcái 那句话|nà jù huà 是|shì 故意|gùyì 气|qì 我|wǒ 的|de 吧？|ba？",
+                "distractors": ["这句话|zhè jù huà", "偶然|ǒurán", "逗|dòu"]
+            },
+            {
+                "ko": "역시 너답다, 넌 진짜 하나도 안 변했네.",
+                "zh": "真|zhēn 不愧|búkuì 是|shì 你，|nǐ， 你|nǐ 真的|zhēn de 一点|yìdiǎn 都|dōu 没|méi 变。|biàn。",
+                "distractors": ["他，|tā，", "有|yǒu", "很多|hěn duō"]
+            },
+            {
+                "ko": "지금 나한테 농담하는 거지? 진심 아니지?",
+                "zh": "你|nǐ 是|shì 在|zài 跟|gēn 我|wǒ 开玩笑|kāi wánxiào 吧？|ba？ 不是|bú shì 认真|rènzhēn 的|de 吧？|ba？",
+                "distractors": ["他|tā", "吵架|chǎojià", "就是|jiùshì"]
+            }
+        ]
+    },
+    {
+        "title": "🏪 편의점 야간 알바 (便利店夜班打工)",
+        "type": "롤플레잉",
+        "date": "2026-11-19",
+        "questions": [
+            {
+                "ko": "새벽 세 시인데 왜 이렇게 손님이 계속 들어오지",
+                "zh": "都|dōu 凌晨|língchén 三点|sān diǎn 了，|le， 怎么|zěnme 还|hái 一直|yìzhí 有|yǒu 客人|kèrén 进来？|jìnlái？",
+                "distractors": ["中午|zhōngwǔ", "出去？|chūqù？", "偶尔|ǒu'ěr"]
+            },
+            {
+                "ko": "방금 들어온 물류 박스가 아직 산더미처럼 쌓여 있어",
+                "zh": "刚|gāng 到|dào 的|de 物流|wùliú 箱子|xiāngzi 还|hái 堆|duī 得|de 像|xiàng 山|shān 一样。|yíyàng。",
+                "distractors": ["袋子|dàizi", "搬走|bānzǒu", "海|hǎi"]
+            },
+            {
+                "ko": "진열대 좀 채우려고 하면 어김없이 문이 열리네",
+                "zh": "我|wǒ 一|yì 想|xiǎng 补|bǔ 货|huò 上|shàng 架，|jià， 门|mén 就|jiù 准时|zhǔnshí 开。|kāi。",
+                "distractors": ["关。|guān。", "窗|chuāng", "下|xià"]
+            },
+            {
+                "ko": "손님 여기서 술 드시면 안 된다고 몇 번 말씀드렸잖아요",
+                "zh": "先生，|xiānsheng， 我|wǒ 跟|gēn 您|nín 说|shuō 过|guo 好几次|hǎo jǐ cì 了，|le， 这里|zhèlǐ 不能|bù néng 喝|hē 酒。|jiǔ。",
+                "distractors": ["一次|yí cì", "可以|kěyǐ", "那里|nàlǐ"]
+            },
+            {
+                "ko": "봉투 필요하시면 백 원 추가해서 결제해 드릴게요",
+                "zh": "需要|xūyào 袋子|dàizi 的话，|de huà， 加|jiā 一百|yìbǎi 韩元|hányuán 帮|bāng 您|nín 结账。|jiézhàng。",
+                "distractors": ["不需要|bù xūyào", "一千|yìqiān", "退款。|tuìkuǎn。"]
+            },
+            {
+                "ko": "신분증 없으시면 담배는 절대 판매할 수 없습니다",
+                "zh": "没有|méiyǒu 身份证|shēnfènzhèng 的话，|de huà， 烟|yān 绝对|juéduì 不能|bù néng 卖。|mài。",
+                "distractors": ["有|yǒu", "可以|kěyǐ", "酒|jiǔ"]
+            },
+            {
+                "ko": "유통기한 지난 삼각김밥 폐기 찍을 시간도 없어",
+                "zh": "连|lián 扫描|sǎomiáo 报废|bàofèi 过期|guòqī 饭团|fàntuán 的|de 时间|shíjiān 都|dōu 没有。|méiyǒu。",
+                "distractors": ["新鲜|xīnxiān", "面包|miànbāo", "很多。|hěn duō。"]
+            },
+            {
+                "ko": "지금 너무 졸려서 서서 잠들 것만 같아",
+                "zh": "我|wǒ 现在|xiànzài 困|kùn 得|de 好像|hǎoxiàng 站|zhàn 着|zhe 都|dōu 能|néng 睡着。|shuìzháo。",
+                "distractors": ["坐|zuò", "精神|jīngshen", "醒着。|xǐngzhe。"]
+            },
+            {
+                "ko": "오전 알바생 교대 시간까지 딱 두 시간 남았어",
+                "zh": "离|lí 早班|zǎobān 同事|tóngshì 来|lái 换班|huànbān 只|zhǐ 剩|shèng 两个小时|liǎng ge xiǎoshí 了。|le。",
+                "distractors": ["晚班|wǎnbān", "三个小时|sān ge xiǎoshí", "下班|xiàbān"]
+            },
+            {
+                "ko": "퇴근하자마자 집에 가서 기절하듯 자고 싶어",
+                "zh": "一|yì 下班|xiàbān 我|wǒ 就|jiù 想|xiǎng 回家|huíjiā 倒头|dǎotóu 大睡。|dàshuì。",
+                "distractors": ["上班|shàngbān", "公司|gōngsī", "早起。|zǎoqǐ。"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~을 만회하다 (弥补〜)",
+        "type": "문장반복",
+        "date": "2026-11-19",
+        "questions": [
+            {
+                "ko": "어제 회의를 놓쳤기 때문에, 오늘 야근을 해서 그것을 만회해야 해.",
+                "zh": "昨天|zuótiān 我|wǒ 错过|cuòguò 了|le 会议，|huìyì， 今天|jīntiān 得|děi 加班|jiābān 弥补|míbǔ 一下。|yíxià。",
+                "distractors": ["明天|míngtiān", "参加|cānjiā", "下班|xiàbān"]
+            },
+            {
+                "ko": "지난주에 네 생일을 깜빡했기 때문에, 오늘 맛있는 저녁을 사서 그것을 만회할게.",
+                "zh": "上周|shàngzhōu 我|wǒ 忘了|wàngle 你|nǐ 的|de 生日，|shēngrì， 今天|jīntiān 请|qǐng 你|nǐ 吃|chī 顿|dùn 好|hǎo 的|de 弥补|míbǔ 一下。|yíxià。",
+                "distractors": ["记得|jìde", "下周|xiàzhōu", "他|tā"]
+            },
+            {
+                "ko": "아침에 너무 늦게 출발했기 때문에, 잃어버린 시간을 만회하기 위해 더 빨리 운전해야 해.",
+                "zh": "早上|zǎoshang 出发|chūfā 得|de 太|tài 晚|wǎn 了，|le， 得|děi 开|kāi 快|kuài 点|diǎn 把|bǎ 耽误|dānwu 的|de 时间|shíjiān 补|bǔ 回来。|huílai。",
+                "distractors": ["早|zǎo", "慢|màn", "晚上|wǎnshang"]
+            },
+            {
+                "ko": "어젯밤에 잠을 잘 못 잤기 때문에, 이번 주말에 낮잠을 자서 그것을 만회할 거야.",
+                "zh": "昨晚|zuówǎn 没|méi 睡好，|shuìhǎo， 这个|zhège 周末|zhōumò 我|wǒ 要|yào 睡|shuì 个|ge 午觉|wǔjiào 补|bǔ 回来。|huílai。",
+                "distractors": ["下个|xià ge", "熬夜|áoyè", "睡够，|shuìgòu，"]
+            },
+            {
+                "ko": "지난 경기에서 큰 실수를 했기 때문에, 이번 경기에서 더 열심히 뛰어서 그것을 만회하고 싶어.",
+                "zh": "上|shàng 场|chǎng 比赛|bǐsài 我|wǒ 犯|fàn 了|le 大|dà 错，|cuò， 这|zhè 场|chǎng 我|wǒ 想|xiǎng 更|gèng 努力|nǔlì 地|de 踢|tī 来|lái 弥补。|míbǔ。",
+                "distractors": ["下|xià", "小|xiǎo", "不想|bù xiǎng"]
+            },
+            {
+                "ko": "그 호텔은 위치가 별로지만, 훌륭한 조식이 그것을 만회해 줘.",
+                "zh": "那家|nà jiā 酒店|jiǔdiàn 位置|wèizhi 一般，|yìbān， 但|dàn 很|hěn 棒|bàng 的|de 早餐|zǎocān 弥补|míbǔ 了|le 这一点。|zhè yì diǎn。",
+                "distractors": ["晚餐|wǎncān", "糟糕|zāogāo", "这家|zhè jiā"]
+            },
+            {
+                "ko": "최근에 너무 바빠서 연락을 못 했기 때문에, 이번 금요일에 만나서 그것을 만회하자.",
+                "zh": "最近|zuìjìn 太|tài 忙|máng 了|le 没|méi 联系|liánxì 你，|nǐ， 这个|zhège 周五|zhōuwǔ 见|jiàn 个|ge 面|miàn 补|bǔ 一下|yíxià 吧。|ba。",
+                "distractors": ["闲|xián", "下个|xià ge", "周六|zhōuliù"]
+            },
+            {
+                "ko": "1분기에 매출이 떨어졌기 때문에, 이번 달에 그 손실을 만회해야 해.",
+                "zh": "第一季度|dì yī jìdù 销售额|xiāoshòu'é 下降|xiàjiàng 了，|le， 这个月|zhège yuè 得|děi 把|bǎ 损失|sǔnshī 补|bǔ 回来。|huílai。",
+                "distractors": ["上升|shàngshēng", "第二季度|dì èr jìdù", "上个月|shàng ge yuè"]
+            },
+            {
+                "ko": "어제 운동을 건너뛰었기 때문에, 오늘 두 배로 열심히 해서 그것을 만회할 거야.",
+                "zh": "昨天|zuótiān 没|méi 去|qù 运动，|yùndòng， 今天|jīntiān 我|wǒ 要|yào 加倍|jiābèi 努力|nǔlì 补|bǔ 回来。|huílai。",
+                "distractors": ["明天|míngtiān", "减半|jiǎnbàn", "休息|xiūxi"]
+            },
+            {
+                "ko": "그 식당은 대기 시간이 길지만, 놀라운 맛이 기다림을 충분히 만회해 줘.",
+                "zh": "那家|nà jiā 餐厅|cāntīng 要|yào 等|děng 很|hěn 久，|jiǔ， 但|dàn 惊人|jīngrén 的|de 味道|wèidao 完全|wánquán 弥补|míbǔ 了|le 等待。|děngdài。",
+                "distractors": ["一般|yìbān", "这家|zhè jiā", "价格|jiàgé"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~하게 만들다 (说服〜做〜)",
+        "type": "문장반복",
+        "date": "2026-11-20",
+        "questions": [
+            {
+                "ko": "날씨가 너무 좋았기 때문에, 친구가 설득해서 한강에 가게 만들었어.",
+                "zh": "天气|tiānqì 太|tài 好|hǎo 了，|le， 朋友|péngyou 说服|shuōfú 我|wǒ 去|qù 了|le 汉江。|Hànjiāng。",
+                "distractors": ["差|chà", "家人|jiārén", "拒绝|jùjué"]
+            },
+            {
+                "ko": "혼자 가고 싶지 않았기 때문에, 동생을 설득해서 파티에 같이 가게 했어.",
+                "zh": "我|wǒ 不想|bù xiǎng 一个人|yí ge rén 去，|qù， 就|jiù 说服|shuōfú 弟弟|dìdi 跟|gēn 我|wǒ 一起|yìqǐ 去|qù 了|le 派对。|pàiduì。",
+                "distractors": ["两个人|liǎng ge rén", "分开|fēnkāi", "哥哥|gēge"]
+            },
+            {
+                "ko": "그 옷이 너무 잘 어울렸기 때문에, 점원이 설득해서 두 개나 사게 만들었어.",
+                "zh": "那件|nà jiàn 衣服|yīfu 太|tài 适合|shìhé 我|wǒ 了，|le， 店员|diànyuán 说服|shuōfú 我|wǒ 一下子|yíxiàzi 买|mǎi 了|le 两件。|liǎng jiàn。",
+                "distractors": ["三件。|sān jiàn。", "卖|mài", "这件|zhè jiàn"]
+            },
+            {
+                "ko": "팀장님이 계속 부탁했기 때문에, 결국 설득해서 그 프로젝트를 맡게 만들었어.",
+                "zh": "组长|zǔzhǎng 一直|yìzhí 拜托|bàituō 我，|wǒ， 最后|zuìhòu 说服|shuōfú 我|wǒ 接|jiē 下|xià 了|le 那个|nàge 项目。|xiàngmù。",
+                "distractors": ["拒绝|jùjué", "最先|zuìxiān", "这个|zhège"]
+            },
+            {
+                "ko": "처음에는 무서웠지만, 친구들이 설득해서 롤러코스터를 타게 했어.",
+                "zh": "一开始|yì kāishǐ 我|wǒ 很|hěn 害怕，|hàipà， 但|dàn 朋友们|péngyoumen 说服|shuōfú 我|wǒ 坐|zuò 了|le 过山车。|guòshānchē。",
+                "distractors": ["开心，|kāixīn，", "摩天轮。|mótiānlún。", "最后|zuìhòu"]
+            },
+            {
+                "ko": "예산이 부족했기 때문에, 그들을 설득해서 계획을 변경하게 만들었어.",
+                "zh": "预算|yùsuàn 不够，|búgòu， 我|wǒ 就|jiù 说服|shuōfú 他们|tāmen 改|gǎi 了|le 计划。|jìhuà。",
+                "distractors": ["足够，|zúgòu，", "她|tā", "坚持|jiānchí"]
+            },
+            {
+                "ko": "오늘 너무 피곤했지만, 그녀가 설득해서 저녁을 같이 먹게 만들었어.",
+                "zh": "我|wǒ 今天|jīntiān 很|hěn 累，|lèi， 但|dàn 她|tā 说服|shuōfú 我|wǒ 一起|yìqǐ 吃|chī 了|le 晚饭。|wǎnfàn。",
+                "distractors": ["精神，|jīngshen，", "午饭。|wǔfàn。", "分开|fēnkāi"]
+            },
+            {
+                "ko": "그 영화가 정말 재밌다고 해서, 그를 설득해서 심야 영화를 보게 했어.",
+                "zh": "听说|tīngshuō 那部|nà bù 电影|diànyǐng 特别|tèbié 好看，|hǎokàn， 我|wǒ 就|jiù 说服|shuōfú 他|tā 去|qù 看|kàn 了|le 午夜场。|wǔyèchǎng。",
+                "distractors": ["无聊，|wúliáo，", "白天场。|báitiānchǎng。", "这部|zhè bù"]
+            },
+            {
+                "ko": "원래는 안 하려고 했지만, 멤버들이 설득해서 동아리에 가입하게 만들었어.",
+                "zh": "我|wǒ 本来|běnlái 不想|bù xiǎng 参加，|cānjiā， 但|dàn 成员们|chéngyuánmen 说服|shuōfú 我|wǒ 加入|jiārù 了|le 社团。|shètuán。",
+                "distractors": ["退出|tuìchū", "很想|hěn xiǎng", "公司。|gōngsī。"]
+            },
+            {
+                "ko": "할인이 곧 끝난다고 해서, 그가 설득해서 새 노트북을 사게 만들었어.",
+                "zh": "听说|tīngshuō 打折|dǎzhé 快|kuài 结束|jiéshù 了，|le， 他|tā 说服|shuōfú 我|wǒ 买|mǎi 了|le 新|xīn 笔记本|bǐjìběn 电脑。|diànnǎo。",
+                "distractors": ["开始|kāishǐ", "旧|jiù", "卖|mài"]
+            }
+        ]
     }
 ]

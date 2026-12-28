@@ -8314,5 +8314,461 @@
                 "distractors": ["passé", "passe", "passais"]
             }
         ]
+    },
+    {
+        "title": "🛑 정중하게 거절하기 (Refuser poliment)",
+        "type": "기초회화",
+        "date": "2026-11-13",
+        "questions": [
+            {
+                "ko": "네 말도 일리가 있는데, 내 생각은 조금 달라.",
+                "fr": "Ce que tu dis n'est pas faux, mais je vois les choses un peu différemment.",
+                "distractors": ["voir", "vu", "voyais"]
+            },
+            {
+                "ko": "초대해 준 건 정말 고마운데 이번에는 가기 힘들 것 같아.",
+                "fr": "Merci beaucoup pour l'invitation, mais je ne vais pas pouvoir venir cette fois.",
+                "distractors": ["pu", "peux", "pouvais"]
+            },
+            {
+                "ko": "마음 같아선 도와주고 싶은데 내가 지금 너무 바빠서 안 되겠다.",
+                "fr": "J'aimerais vraiment t'aider, mais je suis trop occupé en ce moment, ça ne va pas être possible.",
+                "distractors": ["aime", "aimé", "aimais"]
+            },
+            {
+                "ko": "제안은 너무 감사하지만, 저랑은 잘 안 맞는 것 같아요.",
+                "fr": "Merci beaucoup pour la proposition, mais je ne pense pas que ce soit fait pour moi.",
+                "distractors": ["penser", "pensé", "pensais"]
+            },
+            {
+                "ko": "당장 결정하기 어려우니까 며칠만 더 생각해 보고 알려줄게.",
+                "fr": "C'est difficile de décider tout de suite, je vais y réfléchir encore quelques jours et je te dirai.",
+                "distractors": ["dire", "dit", "disais"]
+            },
+            {
+                "ko": "이 문제는 계속 얘기해 봤자 답이 없으니까 서로 의견이 다른 걸로 해두자.",
+                "fr": "On tourne en rond sur ce sujet, alors disons simplement qu'on n'est pas d'accord.",
+                "distractors": ["dire", "dit", "disait"]
+            },
+            {
+                "ko": "기분 나쁘게 하려는 건 아닌데, 그건 현실적으로 불가능해.",
+                "fr": "Je ne veux pas te vexer, mais ce n'est pas réalisable concrètement.",
+                "distractors": ["vouloir", "voulu", "voulais"]
+            },
+            {
+                "ko": "진짜 미안한데 그 부탁만큼은 절대 들어줄 수 없어.",
+                "fr": "Je suis vraiment désolé, mais ça, je ne peux absolument pas le faire pour toi.",
+                "distractors": ["pouvoir", "pu", "pouvais"]
+            },
+            {
+                "ko": "지금은 내가 통화하기가 좀 곤란한 상황이라 나중에 다시 걸게.",
+                "fr": "Ce n'est pas trop le moment pour moi de parler au téléphone, je te rappelle plus tard.",
+                "distractors": ["rappeler", "rappelé", "rappelais"]
+            },
+            {
+                "ko": "지금은 당장 결론 내리기 어려우니까 이 얘기는 나중에 다시 하자.",
+                "fr": "C'est difficile de conclure maintenant, reparlons-en plus tard.",
+                "distractors": ["reparler", "reparlé", "reparlait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~으로 타협하다 / 만족하다 (Se contenter de ~)",
+        "type": "문장반복",
+        "date": "2026-11-17",
+        "questions": [
+            {
+                "ko": "내가 원래 원했던 신발이 매진되었기 때문에, 비슷한 디자인으로 타협했어.",
+                "fr": "Les chaussures que je voulais étaient épuisées, alors je me suis contenté d'un modèle similaire.",
+                "distractors": ["contenter", "contente", "contentais"]
+            },
+            {
+                "ko": "시간이 충분하지 않았기 때문에, 패스트푸드로 타협했어.",
+                "fr": "Je n'avais pas assez de temps, alors je me suis contenté d'un fast-food.",
+                "distractors": ["contenter", "contente", "contentais"]
+            },
+            {
+                "ko": "그 완벽한 아파트는 너무 비쌌기 때문에, 약간 더 작은 것으로 타협했어.",
+                "fr": "L'appartement parfait était trop cher, alors je me suis contenté d'un un peu plus petit.",
+                "distractors": ["contenter", "contente", "contentais"]
+            },
+            {
+                "ko": "다른 모든 색상들이 품절되었기 때문에, 검은색 모델로 타협했어.",
+                "fr": "Toutes les autres couleurs étaient en rupture, alors je me suis contenté du modèle noir.",
+                "distractors": ["contenter", "contente", "contentais"]
+            },
+            {
+                "ko": "아무도 택시를 찾을 수 없었기 때문에, 붐비는 지하철로 타협했어.",
+                "fr": "Personne n'arrivait à trouver de taxi, alors on s'est contentés du métro bondé.",
+                "distractors": ["contenter", "contente", "contentait"]
+            },
+            {
+                "ko": "원래 계획이 취소되었기 때문에, 플랜 B로 타협해야 해.",
+                "fr": "Le plan initial a été annulé, alors il faut se contenter du plan B.",
+                "distractors": ["contenté", "contente", "contentait"]
+            },
+            {
+                "ko": "그 큰 목표를 달성하기 어렵기 때문에, 당장은 이 작은 성공으로 타협할게.",
+                "fr": "Le grand objectif est difficile à atteindre, alors pour l'instant, je me contenterai de ce petit succès.",
+                "distractors": ["contenter", "contenté", "contentais"]
+            },
+            {
+                "ko": "테이블을 예약하지 않았기 때문에, 바 좌석들로 타협했어.",
+                "fr": "On n'avait pas réservé de table, alors on s'est contentés de places au bar.",
+                "distractors": ["contenter", "contente", "contentait"]
+            },
+            {
+                "ko": "예산이 너무 빡빡하기 때문에, 저렴한 장비로 타협해야 해.",
+                "fr": "Le budget est trop serré, alors il faut se contenter d'un équipement bon marché.",
+                "distractors": ["contenté", "contente", "contentait"]
+            },
+            {
+                "ko": "1등 상이 불가능해 보였기 때문에, 2등 상으로 타협했어.",
+                "fr": "Le premier prix semblait impossible, alors je me suis contenté du deuxième prix.",
+                "distractors": ["contenter", "contente", "contentais"]
+            }
+        ]
+    },
+    {
+        "title": "🍗 야식 참기 (Résister à l'envie de grignoter la nuit)",
+        "type": "롤플레잉",
+        "date": "2026-11-17",
+        "questions": [
+            {
+                "ko": "밤 11시인데 치킨 먹방을 봐버려서 미치겠어",
+                "fr": "Il est 23 h et j'ai regardé une vidéo de quelqu'un qui mange du poulet frit, ça me rend fou.",
+                "distractors": ["regarder", "regarde", "regardais"]
+            },
+            {
+                "ko": "배에서 꼬르륵 소리가 나는데 미치게 배고파",
+                "fr": "Mon ventre gargouille, j'ai une faim de loup.",
+                "distractors": ["avoir", "eu", "avais"]
+            },
+            {
+                "ko": "냉장고에 있는 닭가슴살은 진짜 쳐다보기도 싫어",
+                "fr": "Je ne supporte même plus de regarder les blancs de poulet dans le frigo.",
+                "distractors": ["supporté", "supportais", "supporterai"]
+            },
+            {
+                "ko": "배달 앱을 켰다가 껐다가 벌써 열 번은 반복했어",
+                "fr": "J'ai ouvert et fermé l'appli de livraison déjà une dizaine de fois.",
+                "distractors": ["ouvrir", "ouvre", "ouvrais"]
+            },
+            {
+                "ko": "지금 시켜 먹으면 오늘 하루 굶은 게 다 날아가",
+                "fr": "Si je commande maintenant, toute la journée de jeûne n'aura servi à rien.",
+                "distractors": ["commander", "commandé", "commandais"]
+            },
+            {
+                "ko": "그냥 물 배 채우려고 생수만 벌컥벌컥 마시는 중이야",
+                "fr": "Je bois de l'eau à grandes gorgées pour me remplir le ventre.",
+                "distractors": ["boire", "bu", "buvais"]
+            },
+            {
+                "ko": "차라리 폰 끄고 일찍 잠들어버리는 게 유일한 답이야",
+                "fr": "La seule solution, c'est d'éteindre mon téléphone et de dormir tôt.",
+                "distractors": ["éteins", "éteint", "éteignait"]
+            },
+            {
+                "ko": "근데 배가 너무 고파서 눈 감아도 도저히 잠이 안 와",
+                "fr": "Mais j'ai tellement faim que même les yeux fermés, je n'arrive pas à dormir.",
+                "distractors": ["arriver", "arrivé", "arrivais"]
+            },
+            {
+                "ko": "내일 아침에 눈 뜨자마자 무조건 라면 끓여 먹을 거야",
+                "fr": "Dès que je me réveille demain matin, je me fais des ramyeon, c'est sûr.",
+                "distractors": ["faire", "fait", "faisais"]
+            },
+            {
+                "ko": "다이어트 시작하겠다고 설레발친 어제의 나를 원망해",
+                "fr": "Je m'en veux de m'être emballé hier en annonçant que je commençais un régime.",
+                "distractors": ["vouloir", "voulu", "voulais"]
+            }
+        ]
+    },
+    {
+        "title": "🗣️ 스몰토크 & 가벼운 대화 (Small talk et conversations légères)",
+        "type": "기초회화",
+        "date": "2026-11-17",
+        "questions": [
+            {
+                "ko": "오늘 날씨 진짜 좋네요. 이번 주 내내 춥더니 좀 풀렸어요.",
+                "fr": "Il fait vraiment beau aujourd'hui. Il a fait froid toute la semaine, mais ça s'est un peu radouci.",
+                "distractors": ["faire", "fera", "faisait"]
+            },
+            {
+                "ko": "가방이 너무 예뻐요. 어디서 사셨는지 물어봐도 될까요?",
+                "fr": "Votre sac est vraiment joli. Je peux vous demander où vous l'avez acheté ?",
+                "distractors": ["demandé", "demande", "demandais"]
+            },
+            {
+                "ko": "대기 줄이 엄청 기네요. 혹시 여기서 얼마나 기다리셨어요?",
+                "fr": "La file d'attente est super longue. Vous attendez depuis combien de temps ?",
+                "distractors": ["attendre", "attendu", "attendiez"]
+            },
+            {
+                "ko": "여기는 어떻게 오시게 됐어요? 주최자랑 아는 사이신가요?",
+                "fr": "Comment vous êtes arrivé ici ? Vous connaissez l'organisateur ?",
+                "distractors": ["arriver", "arrive", "arriviez"]
+            },
+            {
+                "ko": "평소에 일 안 하시고 쉬는 날에는 주로 뭐 하세요?",
+                "fr": "Qu'est-ce que vous faites d'habitude pendant vos jours de repos ?",
+                "distractors": ["faire", "fait", "faisiez"]
+            },
+            {
+                "ko": "여기까지 오시는 데 길은 안 막히셨어요?",
+                "fr": "Il n'y avait pas trop de bouchons pour venir jusqu'ici ?",
+                "distractors": ["venu", "viens", "venait"]
+            },
+            {
+                "ko": "혹시 요즘 다들 얘기하는 그 드라마 보셨어요?",
+                "fr": "Vous avez vu la série dont tout le monde parle en ce moment ?",
+                "distractors": ["voir", "vois", "voyiez"]
+            },
+            {
+                "ko": "커피 좋아하시나 봐요. 근처에 괜찮은 카페 아는 곳 있으세요?",
+                "fr": "Vous avez l'air d'aimer le café. Vous connaissez un bon café dans le coin ?",
+                "distractors": ["connaître", "connu", "connaissiez"]
+            },
+            {
+                "ko": "오늘 하루는 어떠셨어요? 별일 없이 잘 보내셨나요?",
+                "fr": "Comment s'est passée votre journée ? Tout s'est bien passé ?",
+                "distractors": ["passer", "passe", "passait"]
+            },
+            {
+                "ko": "대화 정말 즐거웠어요. 남은 하루 잘 보내세요!",
+                "fr": "J'ai vraiment apprécié cette conversation. Bonne fin de journée !",
+                "distractors": ["apprécier", "apprécie", "appréciais"]
+            }
+        ]
+    },
+    {
+        "title": "😜 친구 놀리기 & 장난치기 (Taquiner ses amis)",
+        "type": "기초회화",
+        "date": "2026-11-19",
+        "questions": [
+            {
+                "ko": "그냥 장난친 거야, 너무 진지하게 받아들이지 마.",
+                "fr": "Je plaisantais, ne le prends pas trop au sérieux.",
+                "distractors": ["plaisanter", "plaisanté", "plaisante"]
+            },
+            {
+                "ko": "웬일로 오늘 제시간에 다 왔어?",
+                "fr": "Qu'est-ce qui se passe, tout le monde est à l'heure aujourd'hui ?",
+                "distractors": ["passer", "passé", "passait"]
+            },
+            {
+                "ko": "내가 이럴 줄 알았어! 내 말 맞지?",
+                "fr": "Je le savais ! J'avais raison, non ?",
+                "distractors": ["savoir", "su", "sais"]
+            },
+            {
+                "ko": "꿈 깨, 그런 일은 절대 안 일어나.",
+                "fr": "Rêve pas, ça n'arrivera jamais.",
+                "distractors": ["rêver", "rêvé", "rêvais"]
+            },
+            {
+                "ko": "너 방금 엄청 찔렸지? 얼굴에 다 쓰여 있어.",
+                "fr": "Tu t'es senti visé, avoue ? C'est écrit sur ton visage.",
+                "distractors": ["avouer", "avoué", "avouais"]
+            },
+            {
+                "ko": "거짓말하지 마, 나한테는 다 티 나거든.",
+                "fr": "Ne mens pas, je vois tout de suite quand tu mens.",
+                "distractors": ["voir", "vu", "voyais"]
+            },
+            {
+                "ko": "에이, 삐지지 마. 그냥 장난 좀 친 건데.",
+                "fr": "Allez, ne boude pas. Je te taquinais juste un peu.",
+                "distractors": ["bouder", "boudé", "boudais"]
+            },
+            {
+                "ko": "방금 그거 나 약 올리려고 일부러 한 말이지?",
+                "fr": "Tu as dit ça exprès pour m'énerver, hein ?",
+                "distractors": ["dire", "dis", "disais"]
+            },
+            {
+                "ko": "역시 너답다, 넌 진짜 하나도 안 변했네.",
+                "fr": "C'est bien toi, tu n'as vraiment pas changé du tout.",
+                "distractors": ["changer", "change", "changeais"]
+            },
+            {
+                "ko": "지금 나한테 농담하는 거지? 진심 아니지?",
+                "fr": "Tu te moques de moi, là ? Tu n'es pas sérieux ?",
+                "distractors": ["moquer", "moqué", "moquais"]
+            }
+        ]
+    },
+    {
+        "title": "🏪 편의점 야간 알바 (Job de nuit à la supérette)",
+        "type": "롤플레잉",
+        "date": "2026-11-19",
+        "questions": [
+            {
+                "ko": "새벽 세 시인데 왜 이렇게 손님이 계속 들어오지",
+                "fr": "Il est trois heures du matin, pourquoi est-ce qu'il y a autant de clients qui entrent ?",
+                "distractors": ["entrer", "entré", "entraient"]
+            },
+            {
+                "ko": "방금 들어온 물류 박스가 아직 산더미처럼 쌓여 있어",
+                "fr": "Les cartons de livraison qui viennent d'arriver forment encore une montagne.",
+                "distractors": ["venir", "venu", "venaient"]
+            },
+            {
+                "ko": "진열대 좀 채우려고 하면 어김없이 문이 열리네",
+                "fr": "Dès que j'essaie de remplir les rayons, la porte s'ouvre à chaque fois.",
+                "distractors": ["ouvrir", "ouvert", "ouvrait"]
+            },
+            {
+                "ko": "손님 여기서 술 드시면 안 된다고 몇 번 말씀드렸잖아요",
+                "fr": "Monsieur, je vous ai dit plusieurs fois qu'on ne peut pas boire d'alcool ici.",
+                "distractors": ["bu", "buvez", "buvait"]
+            },
+            {
+                "ko": "봉투 필요하시면 백 원 추가해서 결제해 드릴게요",
+                "fr": "Si vous voulez un sac, je vous l'ajoute pour cent wons.",
+                "distractors": ["ajouter", "ajouté", "ajoutais"]
+            },
+            {
+                "ko": "신분증 없으시면 담배는 절대 판매할 수 없습니다",
+                "fr": "Sans pièce d'identité, je ne peux absolument pas vous vendre de cigarettes.",
+                "distractors": ["vendu", "vendais", "vend"]
+            },
+            {
+                "ko": "유통기한 지난 삼각김밥 폐기 찍을 시간도 없어",
+                "fr": "Je n'ai même pas le temps de scanner les onigiris périmés pour les jeter.",
+                "distractors": ["scanné", "scanne", "scannais"]
+            },
+            {
+                "ko": "지금 너무 졸려서 서서 잠들 것만 같아",
+                "fr": "J'ai tellement sommeil que j'ai l'impression que je vais m'endormir debout.",
+                "distractors": ["endormir", "endormi", "endormais"]
+            },
+            {
+                "ko": "오전 알바생 교대 시간까지 딱 두 시간 남았어",
+                "fr": "Il reste exactement deux heures avant la relève de l'équipe du matin.",
+                "distractors": ["rester", "resté", "restait"]
+            },
+            {
+                "ko": "퇴근하자마자 집에 가서 기절하듯 자고 싶어",
+                "fr": "Dès que je finis, je veux rentrer et m'écrouler dans mon lit.",
+                "distractors": ["rentré", "rentre", "rentrais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~을 만회하다 (Rattraper / Compenser)",
+        "type": "문장반복",
+        "date": "2026-11-19",
+        "questions": [
+            {
+                "ko": "어제 회의를 놓쳤기 때문에, 오늘 야근을 해서 그것을 만회해야 해.",
+                "fr": "J'ai raté la réunion d'hier, alors je dois rattraper ça en faisant des heures sup aujourd'hui.",
+                "distractors": ["rattrapé", "rattrape", "rattrapais"]
+            },
+            {
+                "ko": "지난주에 네 생일을 깜빡했기 때문에, 오늘 맛있는 저녁을 사서 그것을 만회할게.",
+                "fr": "J'ai oublié ton anniversaire la semaine dernière, alors je vais me rattraper en t'offrant un bon dîner aujourd'hui.",
+                "distractors": ["rattrapé", "rattrape", "rattrapais"]
+            },
+            {
+                "ko": "아침에 너무 늦게 출발했기 때문에, 잃어버린 시간을 만회하기 위해 더 빨리 운전해야 해.",
+                "fr": "Je suis parti trop tard ce matin, alors je dois conduire plus vite pour rattraper le temps perdu.",
+                "distractors": ["rattrapé", "rattrape", "rattrapais"]
+            },
+            {
+                "ko": "어젯밤에 잠을 잘 못 잤기 때문에, 이번 주말에 낮잠을 자서 그것을 만회할 거야.",
+                "fr": "J'ai mal dormi cette nuit, alors je vais rattraper ça en faisant la sieste ce week-end.",
+                "distractors": ["rattrapé", "rattrape", "rattrapais"]
+            },
+            {
+                "ko": "지난 경기에서 큰 실수를 했기 때문에, 이번 경기에서 더 열심히 뛰어서 그것을 만회하고 싶어.",
+                "fr": "J'ai fait une grosse erreur au dernier match, alors je veux me rattraper en jouant plus fort cette fois.",
+                "distractors": ["rattrapé", "rattrape", "rattrapais"]
+            },
+            {
+                "ko": "그 호텔은 위치가 별로지만, 훌륭한 조식이 그것을 만회해 줘.",
+                "fr": "L'hôtel est mal situé, mais l'excellent petit-déjeuner compense.",
+                "distractors": ["compenser", "compensé", "compensait"]
+            },
+            {
+                "ko": "최근에 너무 바빠서 연락을 못 했기 때문에, 이번 금요일에 만나서 그것을 만회하자.",
+                "fr": "J'étais trop occupé pour te donner des nouvelles, alors rattrapons ça en nous voyant ce vendredi.",
+                "distractors": ["rattraper", "rattrapé", "rattrapait"]
+            },
+            {
+                "ko": "1분기에 매출이 떨어졌기 때문에, 이번 달에 그 손실을 만회해야 해.",
+                "fr": "Les ventes ont baissé au premier trimestre, alors il faut compenser cette perte ce mois-ci.",
+                "distractors": ["compensé", "compense", "compensait"]
+            },
+            {
+                "ko": "어제 운동을 건너뛰었기 때문에, 오늘 두 배로 열심히 해서 그것을 만회할 거야.",
+                "fr": "J'ai sauté ma séance de sport hier, alors je vais rattraper ça en travaillant deux fois plus dur aujourd'hui.",
+                "distractors": ["rattrapé", "rattrape", "rattrapais"]
+            },
+            {
+                "ko": "그 식당은 대기 시간이 길지만, 놀라운 맛이 기다림을 충분히 만회해 줘.",
+                "fr": "Il faut attendre longtemps dans ce restaurant, mais le goût incroyable compense largement l'attente.",
+                "distractors": ["compenser", "compensé", "compensait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 ~하게 만들다 (Convaincre quelqu'un de ~)",
+        "type": "문장반복",
+        "date": "2026-11-20",
+        "questions": [
+            {
+                "ko": "날씨가 너무 좋았기 때문에, 친구가 설득해서 한강에 가게 만들었어.",
+                "fr": "Il faisait tellement beau que mon ami m'a convaincu d'aller au bord du Han.",
+                "distractors": ["convaincre", "convainc", "convainquait"]
+            },
+            {
+                "ko": "혼자 가고 싶지 않았기 때문에, 동생을 설득해서 파티에 같이 가게 했어.",
+                "fr": "Je ne voulais pas y aller seul, alors j'ai convaincu ma petite sœur de venir à la fête avec moi.",
+                "distractors": ["convaincre", "convaincs", "convainquais"]
+            },
+            {
+                "ko": "그 옷이 너무 잘 어울렸기 때문에, 점원이 설득해서 두 개나 사게 만들었어.",
+                "fr": "Cette tenue m'allait si bien que le vendeur m'a convaincu d'en acheter deux.",
+                "distractors": ["convaincre", "convainc", "convainquait"]
+            },
+            {
+                "ko": "팀장님이 계속 부탁했기 때문에, 결국 설득해서 그 프로젝트를 맡게 만들었어.",
+                "fr": "Le chef insistait, alors il a fini par me convaincre de prendre ce projet.",
+                "distractors": ["convaincu", "convainc", "convainquait"]
+            },
+            {
+                "ko": "처음에는 무서웠지만, 친구들이 설득해서 롤러코스터를 타게 했어.",
+                "fr": "J'avais peur au début, mais mes amis m'ont convaincu de monter dans les montagnes russes.",
+                "distractors": ["convaincre", "convainquent", "convainquaient"]
+            },
+            {
+                "ko": "예산이 부족했기 때문에, 그들을 설득해서 계획을 변경하게 만들었어.",
+                "fr": "Le budget était insuffisant, alors je les ai convaincus de changer de plan.",
+                "distractors": ["convaincre", "convaincs", "convainquais"]
+            },
+            {
+                "ko": "오늘 너무 피곤했지만, 그녀가 설득해서 저녁을 같이 먹게 만들었어.",
+                "fr": "J'étais très fatigué aujourd'hui, mais elle m'a convaincu de dîner avec elle.",
+                "distractors": ["convaincre", "convainc", "convainquait"]
+            },
+            {
+                "ko": "그 영화가 정말 재밌다고 해서, 그를 설득해서 심야 영화를 보게 했어.",
+                "fr": "On m'avait dit que ce film était génial, alors je l'ai convaincu d'aller à la séance de minuit.",
+                "distractors": ["convaincre", "convaincs", "convainquais"]
+            },
+            {
+                "ko": "원래는 안 하려고 했지만, 멤버들이 설득해서 동아리에 가입하게 만들었어.",
+                "fr": "Au départ, je ne voulais pas, mais les membres m'ont convaincu de rejoindre le club.",
+                "distractors": ["convaincre", "convainquent", "convainquaient"]
+            },
+            {
+                "ko": "할인이 곧 끝난다고 해서, 그가 설득해서 새 노트북을 사게 만들었어.",
+                "fr": "Il m'a dit que la promo finissait bientôt, alors il m'a convaincu d'acheter un nouvel ordinateur portable.",
+                "distractors": ["convaincre", "convainc", "convainquait"]
+            }
+        ]
     }
 ]
