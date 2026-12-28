@@ -541,9 +541,11 @@ function checkAnswer() {
         isCorrect = answers.some(answer => normalizeAnswer(answer) === normalizeAnswer(blankInput.value));
         // answers 는 기본형 → 문장에 맞는 형태 순서라 마지막 답을 문장에 넣어 보여줍니다.
         actualAnswer = sentence.replace("___", answers[answers.length - 1]);
+        answerSpeech = actualAnswer;
     } else {
         isCorrect = selectedTiles.map(tile => wordTiles[tile]).join(" ") === correctAnswerWords.join(" ");
         actualAnswer = correctAnswerWords.map(tileSurface).join(LANGS[lang].joiner);
+        answerSpeech = actualAnswer;
         const readings = correctAnswerWords.map(tileReading);
         if (readings.some(Boolean)) actualAnswer += "\n" + correctAnswerWords.map((w, i) => readings[i] || tileSurface(w)).join(" ");
     }
@@ -566,12 +568,78 @@ function checkAnswer() {
         }
     } else {
         correctAnswerDisplay.innerText = actualAnswer;
+        speakNote.hidden = true;
         errorModal.style.display = "flex";
         document.getElementById('retry-btn').focus({ focusVisible: false });
     }
 }
 
+// --- 올바른 문장 듣기 (기기의 읽기 음성 사용) ---
+const speakBtn = document.getElementById('speak-answer-btn');
+const speakNote = document.getElementById('speak-note');
+let answerSpeech = '';
+let cachedVoices = [];
+function loadVoices() {
+    const v = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+    if (v.length) cachedVoices = v;
+}
+if (window.speechSynthesis) {
+    window.speechSynthesis.onvoiceschanged = loadVoices;
+    loadVoices();
+}
+
+function showSpeakNote(text) {
+    speakNote.textContent = text;
+    speakNote.hidden = false;
+}
+
+function stopSpeaking() {
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    speakBtn.classList.remove('speaking');
+}
+
+function speakAnswer() {
+    speakNote.hidden = true;
+    if (!window.speechSynthesis) {
+        showSpeakNote('카카오톡 안 브라우저에서는 듣기가 안 돼요. 오른쪽 아래 점 세 개를 눌러 다른 브라우저로 열어 주세요.');
+        return;
+    }
+    window.speechSynthesis.cancel();
+    const tts = LANGS[lang].tts;
+    const utt = new SpeechSynthesisUtterance(answerSpeech);
+    utt.lang = tts;
+    utt.rate = 0.9;
+
+    // 안드로이드는 언어 코드에 _를 쓰기도 한다. 기기 안 음성을 먼저 고른다.
+    const voices = cachedVoices.length ? cachedVoices : window.speechSynthesis.getVoices();
+    const code = v => v.lang.replace('_', '-');
+    const base = tts.split('-')[0];
+    const voice = voices.find(v => code(v) === tts && v.localService)
+               || voices.find(v => code(v).startsWith(base + '-') && v.localService)
+               || voices.find(v => code(v) === tts)
+               || voices.find(v => code(v).startsWith(base));
+    if (voice) utt.voice = voice;
+    else if (voices.length && lang !== 'en') {
+        // 그 언어 음성이 없으면 다른 언어 음성으로 엉뚱하게 읽으니 안내만 한다.
+        showSpeakNote(`이 기기에 ${LANGS[lang].name} 읽기 음성이 없어요. 휴대폰 설정의 '텍스트 음성 변환(TTS)'에서 ${LANGS[lang].name} 음성을 추가하면 들을 수 있어요.`);
+        return;
+    }
+
+    utt.onstart = () => speakBtn.classList.add('speaking');
+    utt.onend = () => speakBtn.classList.remove('speaking');
+    utt.onerror = e => {
+        speakBtn.classList.remove('speaking');
+        // interrupted, canceled 는 cancel()로 멈춘 것이라 괜찮다.
+        if (e.error && e.error !== 'interrupted' && e.error !== 'canceled') {
+            showSpeakNote('듣기에 실패했어요. 카카오톡 안 브라우저보다 Safari나 Chrome에서 더 잘 돼요.');
+        }
+    };
+    window.speechSynthesis.speak(utt);
+}
+speakBtn.addEventListener('click', speakAnswer);
+
 function retryQuestion() {
+    stopSpeaking();
     errorModal.style.display = "none";
     loadQuestion(currentIndex);
 }
