@@ -1700,7 +1700,7 @@
             {
                 "ko": "오늘 하루도 정말 고생 많았어, 내일 또 만나자!",
                 "fr": "Bravo pour cette journée, à demain !",
-                "distractors": ["journées", "jour", "demain matin"]
+                "distractors": ["journées", "jour", "matin"]
             }
         ]
     },

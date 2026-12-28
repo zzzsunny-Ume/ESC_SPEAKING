@@ -948,7 +948,7 @@
             },
             {
                 "ko": "그러니까요, 이제라도 서로 찾아서 다행입니다",
-                "zh": "是啊，|shìa， 还好|háihǎo 我们|wǒmen 都|dōu 找到|zhǎodào 了。|le。",
+                "zh": "是啊，|shì'a， 还好|háihǎo 我们|wǒmen 都|dōu 找到|zhǎodào 了。|le。",
                 "distractors": ["丢|diū", "他们|tāmen", "可惜|kěxī"]
             },
             {
@@ -1773,7 +1773,7 @@
             },
             {
                 "ko": "좋아, 안 그래도 안 본 지 오래돼서 보고 싶었어",
-                "zh": "好啊，|hǎoa， 正好|zhènghǎo 好久|hǎojiǔ 没|méi 见，|jiàn， 我|wǒ 很|hěn 想|xiǎng 你。|nǐ。",
+                "zh": "好啊，|hǎo'a， 正好|zhènghǎo 好久|hǎojiǔ 没|méi 见，|jiàn， 我|wǒ 很|hěn 想|xiǎng 你。|nǐ。",
                 "distractors": ["经常|jīngcháng", "不想|bùxiǎng", "他。|tā。"]
             },
             {
@@ -1803,7 +1803,7 @@
             },
             {
                 "ko": "좋네, 내가 인스타에서 봐둔 힙한 파스타집 있어",
-                "zh": "好啊，|hǎoa， 我|wǒ 在|zài Ins 上|shàng 看到|kàndào 一家|yìjiā 很|hěn 潮|cháo 的|de 意面店。|yìmiàndiàn。",
+                "zh": "好啊，|hǎo'a， 我|wǒ 在|zài Ins 上|shàng 看到|kàndào 一家|yìjiā 很|hěn 潮|cháo 的|de 意面店。|yìmiàndiàn。",
                 "distractors": ["火锅店。|huǒguōdiàn。", "听到|tīngdào", "很土|hěntǔ"]
             },
             {
@@ -6461,7 +6461,7 @@
             },
             {
                 "ko": "하나 둘 셋 하면 찍을게. 하나, 둘, 셋!",
-                "zh": "我|wǒ 数|shǔ 一二三|yīèrsān 就|jiù 拍。|pāi。 一，|yī， 二，|èr， 三！|sān！",
+                "zh": "我|wǒ 数|shǔ 一二三|yī'èrsān 就|jiù 拍。|pāi。 一，|yī， 二，|èr， 三！|sān！",
                 "distractors": ["四！|sì！", "删。|shān。", "你|nǐ"]
             },
             {
@@ -8424,7 +8424,7 @@
             },
             {
                 "ko": "1등 상이 불가능해 보였기 때문에, 2등 상으로 타협했어.",
-                "zh": "第一名|dìyīmíng 看起来|kànqǐlái 不可能，|bùkěnéng， 我|wǒ 只好|zhǐhǎo 满足于|mǎnzúyú 第二名。|dìèrmíng。",
+                "zh": "第一名|dìyīmíng 看起来|kànqǐlái 不可能，|bùkěnéng， 我|wǒ 只好|zhǐhǎo 满足于|mǎnzúyú 第二名。|dì'èrmíng。",
                 "distractors": ["第三名。|dìsānmíng。", "很容易，|hěnróngyì，", "放弃|fàngqì"]
             }
         ]
@@ -11212,7 +11212,7 @@
             },
             {
                 "ko": "다음 주에 그 꼬마가 엄마랑 같이 다시 와서 나한테 편지를 건네줬어",
-                "zh": "第二周，|dìèrzhōu， 那个|nàge 小孩|xiǎohái 和|hé 妈妈|māma 一起|yìqǐ 又|yòu 来|lái 了，|le， 递|dì 给|gěi 我|wǒ 一封|yìfēng 信。|xìn。",
+                "zh": "第二周，|dì'èrzhōu， 那个|nàge 小孩|xiǎohái 和|hé 妈妈|māma 一起|yìqǐ 又|yòu 来|lái 了，|le， 递|dì 给|gěi 我|wǒ 一封|yìfēng 信。|xìn。",
                 "distractors": ["爸爸|bàba", "一束|yíshù", "上周，|shàngzhōu，"]
             },
             {
