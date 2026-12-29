@@ -11475,5 +11475,179 @@
                 "distractors": ["brush", "brushed", "brushing"]
             }
         ]
+    },
+
+    {
+        "title": "🎊 연말 인사 & 새해 덕담 (Year-End Greetings & New Year Wishes)",
+        "type":"기초회화",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "올해 나한테 해 준 거 전부 정말 고마워.",
+                "en": "I really appreciate everything you did for me this year.",
+                "distractors": ["appreciates", "appreciated", "appreciating"]
+            },
+            {
+                "ko": "새해 복 많이 받아! 건강하고 행복하길 바라.",
+                "en": "Happy New Year! I hope you stay healthy and happy.",
+                "distractors": ["hopes", "hoped", "hoping"]
+            },
+            {
+                "ko": "올해가 이렇게 빨리 지나가다니 믿기지가 않아.",
+                "en": "I can't believe how fast this year went by.",
+                "distractors": ["go", "goes", "going"]
+            },
+            {
+                "ko": "남은 한 해 잘 보내고 내년에 보자!",
+                "en": "Enjoy the rest of the year, and I'll see you next year!",
+                "distractors": ["enjoys", "enjoyed", "enjoying"]
+            },
+            {
+                "ko": "새해 목표 세운 거 있어?",
+                "en": "Did you make any New Year's resolutions?",
+                "distractors": ["makes", "made", "making"]
+            },
+            {
+                "ko": "내년엔 진짜 운동 꾸준히 할 거야.",
+                "en": "Next year, I'm really going to stick with working out.",
+                "distractors": ["sticks", "stuck", "sticking"]
+            },
+            {
+                "ko": "내년에도 같이 일하는 거 기대할게!",
+                "en": "I'm looking forward to working with you again next year!",
+                "distractors": ["look", "looks", "looked"]
+            },
+            {
+                "ko": "너도! 새해에는 좋은 일만 가득하길.",
+                "en": "You too! I hope the new year brings you lots of good things.",
+                "distractors": ["bring", "brought", "bringing"]
+            },
+            {
+                "ko": "올해 힘든 일 많았는데, 잘 버텨 줘서 고마워.",
+                "en": "You went through a lot this year, so thanks for hanging in there.",
+                "distractors": ["hang", "hangs", "hung"]
+            },
+            {
+                "ko": "우리 자정 카운트다운 같이 할래?",
+                "en": "Do you want to count down to midnight together?",
+                "distractors": ["counts", "counted", "counting"]
+            }
+        ]
+    },
+
+    {
+        "title": "🐟 붕어빵 사장님의 겨울 저녁 (A Winter Evening at a Fish Bread Stand)",
+        "type":"롤플레잉",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "오늘 같은 날씨엔 붕어빵이 불티나게 팔려",
+                "en": "On a cold day like this, fish bread sells like hotcakes.",
+                "distractors": ["sell", "sold", "selling"]
+            },
+            {
+                "ko": "어서 들어오세요 세 개에 이천 원이에요",
+                "en": "Come on in! It's three for 2,000 won.",
+                "distractors": ["comes", "came", "coming"]
+            },
+            {
+                "ko": "팥이랑 슈크림 중에 뭐로 드릴까요",
+                "en": "Would you like red bean or custard?",
+                "distractors": ["likes", "liked", "liking"]
+            },
+            {
+                "ko": "금방 나오니까 조금만 기다려 주세요",
+                "en": "They'll be ready soon, so please hold on a minute.",
+                "distractors": ["holds", "held", "holding"]
+            },
+            {
+                "ko": "고등학생 단골이 오늘도 학원 끝나고 들렀다",
+                "en": "My high school regular came by after his academy again today.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "주머니를 뒤지더니 천 원밖에 없다고 머쓱하게 웃었다",
+                "en": "He dug through his pockets and said with an awkward smile that he only had 1,000 won.",
+                "distractors": ["dig", "digs", "digging"]
+            },
+            {
+                "ko": "괜찮아 오늘은 아저씨가 세 개 서비스로 줄게",
+                "en": "It's okay, I'll give you three on the house today.",
+                "distractors": ["gives", "gave", "giving"]
+            },
+            {
+                "ko": "그 천 원은 넣어 두고 따뜻한 거 사 마셔",
+                "en": "Keep your 1,000 won and grab something warm to drink.",
+                "distractors": ["grabs", "grabbed", "grabbing"]
+            },
+            {
+                "ko": "한 시간 뒤에 그 학생이 핫팩 두 개를 들고 다시 왔다",
+                "en": "An hour later, the kid came back with two hand warmers.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "내 손 시리지 말라고 사 왔다는 말에 마음이 사르르 녹았다",
+                "en": "He said he got them so my hands wouldn't get cold, and my heart just melted.",
+                "distractors": ["melt", "melts", "melting"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 마무리하다 / 끝내다 (wrap up ~)",
+        "type":"문장반복",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "연말 전에 이 프로젝트 마무리하자.",
+                "en": "Let's wrap up this project before the end of the year.",
+                "distractors": ["wraps", "wrapped", "wrapping"]
+            },
+            {
+                "ko": "회의는 5분 뒤에 마무리할 거예요.",
+                "en": "We're wrapping up the meeting in five minutes.",
+                "distractors": ["wrap", "wraps", "wrapped"]
+            },
+            {
+                "ko": "이거 마무리하고 바로 갈게.",
+                "en": "I'll come right after I wrap this up.",
+                "distractors": ["wraps", "wrapped", "wrapping"]
+            },
+            {
+                "ko": "그녀는 아직 보고서를 마무리하지 못했어.",
+                "en": "She hasn't wrapped up the report yet.",
+                "distractors": ["wrap", "wraps", "wrapping"]
+            },
+            {
+                "ko": "오늘은 이쯤에서 마무리할까요?",
+                "en": "Should we wrap things up for today?",
+                "distractors": ["wraps", "wrapped", "wrapping"]
+            },
+            {
+                "ko": "그는 농담 하나로 발표를 마무리했어.",
+                "en": "He wrapped up his presentation with a joke.",
+                "distractors": ["wrap", "wraps", "wrapping"]
+            },
+            {
+                "ko": "몇 시쯤 일 끝날 것 같아?",
+                "en": "What time do you think you'll wrap up work?",
+                "distractors": ["wraps", "wrapped", "wrapping"]
+            },
+            {
+                "ko": "우리 촬영은 생각보다 일찍 끝났어.",
+                "en": "We wrapped up the shoot earlier than we expected.",
+                "distractors": ["wrap", "wraps", "wrapping"]
+            },
+            {
+                "ko": "마무리하기 전에 질문 있으신 분?",
+                "en": "Before we wrap up, does anyone have any questions?",
+                "distractors": ["wraps", "wrapped", "wrapping"]
+            },
+            {
+                "ko": "연말정산 서류는 이번 주 안에 마무리해야 해.",
+                "en": "I need to wrap up my year-end tax paperwork this week.",
+                "distractors": ["wraps", "wrapped", "wrapping"]
+            }
+        ]
     }
 ]
