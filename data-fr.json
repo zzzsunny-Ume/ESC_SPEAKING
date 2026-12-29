@@ -11278,5 +11278,176 @@
                 "distractors": ["entretenir", "entretenu", "entretenait"]
             }
         ]
+    },
+    {
+        "title": "🎊 연말 인사 & 새해 덕담 (Vœux de fin d'année)",
+        "type": "기초회화",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "올해 나한테 해 준 거 전부 정말 고마워.",
+                "fr": "Merci vraiment pour tout ce que tu as fait pour moi cette année.",
+                "distractors": ["faire", "fais", "fera"]
+            },
+            {
+                "ko": "새해 복 많이 받아! 건강하고 행복하길 바라.",
+                "fr": "Bonne année ! Je te souhaite la santé et le bonheur.",
+                "distractors": ["souhaitais", "souhaiter", "souhaité"]
+            },
+            {
+                "ko": "올해가 이렇게 빨리 지나가다니 믿기지가 않아.",
+                "fr": "Je n'arrive pas à croire que l'année soit passée si vite.",
+                "distractors": ["passer", "passe", "passera"]
+            },
+            {
+                "ko": "남은 한 해 잘 보내고 내년에 보자!",
+                "fr": "Profite bien de la fin d'année, et on se voit l'année prochaine !",
+                "distractors": ["profiter", "profité", "profites"]
+            },
+            {
+                "ko": "새해 목표 세운 거 있어?",
+                "fr": "Tu as pris des bonnes résolutions pour la nouvelle année ?",
+                "distractors": ["prendre", "prends", "prendra"]
+            },
+            {
+                "ko": "내년엔 진짜 운동 꾸준히 할 거야.",
+                "fr": "L'année prochaine, je vais vraiment faire du sport régulièrement.",
+                "distractors": ["fais", "faisais", "fait"]
+            },
+            {
+                "ko": "내년에도 같이 일하는 거 기대할게!",
+                "fr": "J'ai hâte de continuer à travailler avec toi l'année prochaine !",
+                "distractors": ["travaille", "travaillé", "travaillais"]
+            },
+            {
+                "ko": "너도! 새해에는 좋은 일만 가득하길.",
+                "fr": "Toi aussi ! Que la nouvelle année t'apporte plein de bonnes choses.",
+                "distractors": ["apporter", "apporte", "apporté"]
+            },
+            {
+                "ko": "올해 힘든 일 많았는데, 잘 버텨 줘서 고마워.",
+                "fr": "Cette année a été dure, alors merci d'avoir tenu le coup.",
+                "distractors": ["tenir", "tiens", "tient"]
+            },
+            {
+                "ko": "우리 자정 카운트다운 같이 할래?",
+                "fr": "On fait le compte à rebours de minuit ensemble ?",
+                "distractors": ["faire", "faisons", "fera"]
+            }
+        ]
+    },
+    {
+        "title": "🐟 붕어빵 사장님의 겨울 저녁 (Un soir d'hiver au stand de bungeoppang)",
+        "type": "롤플레잉",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "오늘 같은 날씨엔 붕어빵이 불티나게 팔려",
+                "fr": "Par ce froid, les bungeoppang partent comme des petits pains.",
+                "distractors": ["partir", "part", "partaient"]
+            },
+            {
+                "ko": "어서 들어오세요 세 개에 이천 원이에요",
+                "fr": "Entrez, entrez ! C'est trois pour deux mille wons.",
+                "distractors": ["entrer", "entre", "entré"]
+            },
+            {
+                "ko": "팥이랑 슈크림 중에 뭐로 드릴까요",
+                "fr": "Vous les voulez à la pâte de haricot rouge ou à la crème ?",
+                "distractors": ["veux", "voulait", "vouloir"]
+            },
+            {
+                "ko": "금방 나오니까 조금만 기다려 주세요",
+                "fr": "Ils arrivent tout de suite, patientez un petit instant.",
+                "distractors": ["arriver", "arrivé", "patienter"]
+            },
+            {
+                "ko": "고등학생 단골이 오늘도 학원 끝나고 들렀다",
+                "fr": "Mon habitué, un lycéen, est encore passé après ses cours du soir.",
+                "distractors": ["passer", "passe", "passait"]
+            },
+            {
+                "ko": "주머니를 뒤지더니 천 원밖에 없다고 머쓱하게 웃었다",
+                "fr": "Il a fouillé ses poches et m'a dit avec un sourire gêné qu'il n'avait que mille wons.",
+                "distractors": ["fouiller", "fouille", "fouillait"]
+            },
+            {
+                "ko": "괜찮아 오늘은 아저씨가 세 개 서비스로 줄게",
+                "fr": "Ce n'est pas grave, aujourd'hui je t'en offre trois.",
+                "distractors": ["offrir", "offert", "offrait"]
+            },
+            {
+                "ko": "그 천 원은 넣어 두고 따뜻한 거 사 마셔",
+                "fr": "Garde tes mille wons et achète-toi quelque chose de chaud à boire.",
+                "distractors": ["garder", "gardé", "gardais"]
+            },
+            {
+                "ko": "한 시간 뒤에 그 학생이 핫팩 두 개를 들고 다시 왔다",
+                "fr": "Une heure plus tard, le gamin est revenu avec deux chauffe-mains.",
+                "distractors": ["revenir", "revient", "reviendra"]
+            },
+            {
+                "ko": "내 손 시리지 말라고 사 왔다는 말에 마음이 사르르 녹았다",
+                "fr": "Il m'a dit qu'il les avait achetés pour que je n'aie pas froid aux mains, et ça m'a fait fondre.",
+                "distractors": ["fond", "fondu", "fondait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 마무리하다 / 끝내다 (Terminer)",
+        "type": "문장반복",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "연말 전에 이 프로젝트 마무리하자.",
+                "fr": "Terminons ce projet avant la fin de l'année.",
+                "distractors": ["terminer", "termine", "terminé"]
+            },
+            {
+                "ko": "회의는 5분 뒤에 마무리할 거예요.",
+                "fr": "On termine la réunion dans cinq minutes.",
+                "distractors": ["terminer", "terminé", "terminera"]
+            },
+            {
+                "ko": "이거 마무리하고 바로 갈게.",
+                "fr": "J'arrive dès que j'ai terminé ça.",
+                "distractors": ["terminer", "termine", "terminais"]
+            },
+            {
+                "ko": "그녀는 아직 보고서를 마무리하지 못했어.",
+                "fr": "Elle n'a pas encore terminé son rapport.",
+                "distractors": ["terminer", "termine", "terminera"]
+            },
+            {
+                "ko": "오늘은 이쯤에서 마무리할까요?",
+                "fr": "On termine ici pour aujourd'hui ?",
+                "distractors": ["terminer", "terminé", "terminons"]
+            },
+            {
+                "ko": "그는 농담 하나로 발표를 마무리했어.",
+                "fr": "Il a terminé sa présentation par une blague.",
+                "distractors": ["terminer", "termine", "terminait"]
+            },
+            {
+                "ko": "몇 시쯤 일 끝날 것 같아?",
+                "fr": "Tu penses terminer le travail vers quelle heure ?",
+                "distractors": ["termine", "terminé", "termineras"]
+            },
+            {
+                "ko": "우리 촬영은 생각보다 일찍 끝났어.",
+                "fr": "On a terminé le tournage plus tôt que prévu.",
+                "distractors": ["terminer", "termine", "terminera"]
+            },
+            {
+                "ko": "마무리하기 전에 질문 있으신 분?",
+                "fr": "Avant de terminer, est-ce que quelqu'un a des questions ?",
+                "distractors": ["termine", "terminé", "terminons"]
+            },
+            {
+                "ko": "연말정산 서류는 이번 주 안에 마무리해야 해.",
+                "fr": "Je dois terminer les papiers de ma déclaration d'impôts cette semaine.",
+                "distractors": ["termine", "terminé", "terminais"]
+            }
+        ]
     }
 ]

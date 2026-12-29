@@ -11278,5 +11278,176 @@
                 "distractors": ["晚上|wǎnshang", "爸爸|bàba", "丢掉|diūdiào"]
             }
         ]
+    },
+    {
+        "title": "🎊 연말 인사 & 새해 덕담 (年末问候与新年祝福)",
+        "type": "기초회화",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "올해 나한테 해 준 거 전부 정말 고마워.",
+                "zh": "真的|zhēnde 谢谢|xièxie 你|nǐ 今年|jīnnián 为|wèi 我|wǒ 做|zuò 的|de 一切。|yíqiè。",
+                "distractors": ["去年|qùnián", "他|tā", "对不起|duìbuqǐ"]
+            },
+            {
+                "ko": "새해 복 많이 받아! 건강하고 행복하길 바라.",
+                "zh": "新年|xīnnián 快乐！|kuàilè！ 祝|zhù 你|nǐ 健康|jiànkāng 幸福。|xìngfú。",
+                "distractors": ["难过！|nánguò！", "生病|shēngbìng", "他|tā"]
+            },
+            {
+                "ko": "올해가 이렇게 빨리 지나가다니 믿기지가 않아.",
+                "zh": "真|zhēn 不敢|bùgǎn 相信|xiāngxìn 今年|jīnnián 过得|guòde 这么|zhème 快。|kuài。",
+                "distractors": ["慢。|màn。", "明年|míngnián", "那么|nàme"]
+            },
+            {
+                "ko": "남은 한 해 잘 보내고 내년에 보자!",
+                "zh": "好好|hǎohǎo 过|guò 年底，|niándǐ， 明年|míngnián 见！|jiàn！",
+                "distractors": ["年初，|niánchū，", "去年|qùnián", "再见！|zàijiàn！"]
+            },
+            {
+                "ko": "새해 목표 세운 거 있어?",
+                "zh": "你|nǐ 定|dìng 了|le 新年|xīnnián 目标|mùbiāo 吗？|ma？",
+                "distractors": ["旧年|jiùnián", "他|tā", "梦想|mèngxiǎng"]
+            },
+            {
+                "ko": "내년엔 진짜 운동 꾸준히 할 거야.",
+                "zh": "明年|míngnián 我|wǒ 真的|zhēnde 要|yào 坚持|jiānchí 运动。|yùndòng。",
+                "distractors": ["放弃|fàngqì", "今年|jīnnián", "学习。|xuéxí。"]
+            },
+            {
+                "ko": "내년에도 같이 일하는 거 기대할게!",
+                "zh": "期待|qīdài 明年|míngnián 继续|jìxù 和|hé 你|nǐ 一起|yìqǐ 工作！|gōngzuò！",
+                "distractors": ["停止|tíngzhǐ", "去年|qùnián", "分开|fēnkāi"]
+            },
+            {
+                "ko": "너도! 새해에는 좋은 일만 가득하길.",
+                "zh": "你|nǐ 也|yě 是！|shì！ 祝|zhù 你|nǐ 新|xīn 的|de 一年|yìnián 好事|hǎoshì 连连。|liánlián。",
+                "distractors": ["旧|jiù", "坏事|huàishì", "他|tā"]
+            },
+            {
+                "ko": "올해 힘든 일 많았는데, 잘 버텨 줘서 고마워.",
+                "zh": "今年|jīnnián 你|nǐ 经历|jīnglì 了|le 很多，|hěnduō， 谢谢|xièxie 你|nǐ 一直|yìzhí 坚持|jiānchí 下来。|xiàlái。",
+                "distractors": ["去年|qùnián", "放弃|fàngqì", "很少，|hěnshǎo，"]
+            },
+            {
+                "ko": "우리 자정 카운트다운 같이 할래?",
+                "zh": "我们|wǒmen 一起|yìqǐ 倒数|dàoshǔ 迎接|yíngjiē 零点|língdiǎn 吧？|ba？",
+                "distractors": ["分开|fēnkāi", "中午|zhōngwǔ", "他们|tāmen"]
+            }
+        ]
+    },
+    {
+        "title": "🐟 붕어빵 사장님의 겨울 저녁 (鲫鱼饼摊老板的冬夜)",
+        "type": "롤플레잉",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "오늘 같은 날씨엔 붕어빵이 불티나게 팔려",
+                "zh": "这么|zhème 冷|lěng 的|de 天，|tiān， 鲫鱼饼|jìyúbǐng 卖得|màide 特别|tèbié 火。|huǒ。",
+                "distractors": ["热|rè", "买得|mǎide", "冷清。|lěngqīng。"]
+            },
+            {
+                "ko": "어서 들어오세요 세 개에 이천 원이에요",
+                "zh": "欢迎光临！|huānyíngguānglín！ 三个|sānge 两千|liǎngqiān 韩元。|hányuán。",
+                "distractors": ["两个|liǎngge", "一千|yìqiān", "美元。|měiyuán。"]
+            },
+            {
+                "ko": "팥이랑 슈크림 중에 뭐로 드릴까요",
+                "zh": "您|nín 要|yào 红豆|hóngdòu 的|de 还是|háishi 奶油|nǎiyóu 的？|de？",
+                "distractors": ["绿豆|lǜdòu", "巧克力|qiǎokèlì", "不要|búyào"]
+            },
+            {
+                "ko": "금방 나오니까 조금만 기다려 주세요",
+                "zh": "马上|mǎshàng 就|jiù 好，|hǎo， 请|qǐng 稍等|shāoděng 一下。|yíxià。",
+                "distractors": ["慢慢|mànmàn", "别|bié", "很久。|hěnjiǔ。"]
+            },
+            {
+                "ko": "고등학생 단골이 오늘도 학원 끝나고 들렀다",
+                "zh": "高中生|gāozhōngshēng 老顾客|lǎogùkè 今天|jīntiān 下了|xiàle 补习班|bǔxíbān 又|yòu 来|lái 了。|le。",
+                "distractors": ["初中生|chūzhōngshēng", "昨天|zuótiān", "走|zǒu"]
+            },
+            {
+                "ko": "주머니를 뒤지더니 천 원밖에 없다고 머쓱하게 웃었다",
+                "zh": "他|tā 翻|fān 了|le 翻|fān 口袋，|kǒudai， 不好意思|bùhǎoyìsi 地|de 笑着|xiàozhe 说|shuō 只有|zhǐyǒu 一千|yìqiān 韩元。|hányuán。",
+                "distractors": ["哭着|kūzhe", "一万|yíwàn", "书包，|shūbāo，"]
+            },
+            {
+                "ko": "괜찮아 오늘은 아저씨가 세 개 서비스로 줄게",
+                "zh": "没关系，|méiguānxi， 今天|jīntiān 叔叔|shūshu 送|sòng 你|nǐ 三个。|sānge。",
+                "distractors": ["阿姨|āyí", "卖|mài", "明天|míngtiān"]
+            },
+            {
+                "ko": "그 천 원은 넣어 두고 따뜻한 거 사 마셔",
+                "zh": "那|nà 一千|yìqiān 韩元|hányuán 你|nǐ 留着，|liúzhe， 买|mǎi 点|diǎn 热|rè 的|de 喝。|hē。",
+                "distractors": ["冷|lěng", "卖|mài", "吃。|chī。"]
+            },
+            {
+                "ko": "한 시간 뒤에 그 학생이 핫팩 두 개를 들고 다시 왔다",
+                "zh": "一个|yíge 小时|xiǎoshí 后，|hòu， 那个|nàge 学生|xuésheng 拿着|názhe 两个|liǎngge 暖宝宝|nuǎnbǎobao 回来|huílai 了。|le。",
+                "distractors": ["前，|qián，", "三个|sānge", "离开|líkāi"]
+            },
+            {
+                "ko": "내 손 시리지 말라고 사 왔다는 말에 마음이 사르르 녹았다",
+                "zh": "听|tīng 他|tā 说|shuō 是|shì 怕|pà 我|wǒ 手|shǒu 冷|lěng 才|cái 买|mǎi 的，|de， 我|wǒ 的|de 心|xīn 一下子|yíxiàzi 就|jiù 化|huà 了。|le。",
+                "distractors": ["脚|jiǎo", "热|rè", "卖|mài"]
+            }
+        ]
+    },
+    {
+        "title": "📜 마무리하다 / 끝내다 (收尾)",
+        "type": "문장반복",
+        "date": "2026-12-29",
+        "questions": [
+            {
+                "ko": "연말 전에 이 프로젝트 마무리하자.",
+                "zh": "年底|niándǐ 前|qián 把|bǎ 这个|zhège 项目|xiàngmù 收尾|shōuwěi 吧。|ba。",
+                "distractors": ["年初|niánchū", "开始|kāishǐ", "那个|nàge"]
+            },
+            {
+                "ko": "회의는 5분 뒤에 마무리할 거예요.",
+                "zh": "会议|huìyì 五分钟|wǔfēnzhōng 后|hòu 收尾。|shōuwěi。",
+                "distractors": ["十分钟|shífēnzhōng", "开始。|kāishǐ。", "前|qián"]
+            },
+            {
+                "ko": "이거 마무리하고 바로 갈게.",
+                "zh": "我|wǒ 把|bǎ 这个|zhège 收尾|shōuwěi 了|le 就|jiù 过去。|guòqù。",
+                "distractors": ["那个|nàge", "开头|kāitóu", "回来。|huílái。"]
+            },
+            {
+                "ko": "그녀는 아직 보고서를 마무리하지 못했어.",
+                "zh": "她|tā 还|hái 没|méi 把|bǎ 报告|bàogào 收尾。|shōuwěi。",
+                "distractors": ["他|tā", "已经|yǐjīng", "开始。|kāishǐ。"]
+            },
+            {
+                "ko": "오늘은 이쯤에서 마무리할까요?",
+                "zh": "今天|jīntiān 就|jiù 到|dào 这儿|zhèr 收尾|shōuwěi 吧？|ba？",
+                "distractors": ["明天|míngtiān", "那儿|nàr", "开始|kāishǐ"]
+            },
+            {
+                "ko": "그는 농담 하나로 발표를 마무리했어.",
+                "zh": "他|tā 用|yòng 一个|yíge 笑话|xiàohua 为|wèi 演讲|yǎnjiǎng 收尾。|shōuwěi。",
+                "distractors": ["她|tā", "两个|liǎngge", "开头。|kāitóu。"]
+            },
+            {
+                "ko": "몇 시쯤 일 끝날 것 같아?",
+                "zh": "你|nǐ 觉得|juéde 几点|jǐdiǎn 能|néng 收尾？|shōuwěi？",
+                "distractors": ["不能|bùnéng", "开工？|kāigōng？", "几天|jǐtiān"]
+            },
+            {
+                "ko": "우리 촬영은 생각보다 일찍 끝났어.",
+                "zh": "拍摄|pāishè 比|bǐ 预想|yùxiǎng 的|de 更早|gèngzǎo 收尾|shōuwěi 了。|le。",
+                "distractors": ["更晚|gèngwǎn", "开始|kāishǐ", "练习|liànxí"]
+            },
+            {
+                "ko": "마무리하기 전에 질문 있으신 분?",
+                "zh": "收尾|shōuwěi 之前，|zhīqián， 大家|dàjiā 有|yǒu 什么|shénme 问题|wèntí 吗？|ma？",
+                "distractors": ["之后，|zhīhòu，", "答案|dá'àn", "没有|méiyǒu"]
+            },
+            {
+                "ko": "연말정산 서류는 이번 주 안에 마무리해야 해.",
+                "zh": "年终|niánzhōng 结算|jiésuàn 的|de 材料|cáiliào 这周|zhèzhōu 必须|bìxū 收尾。|shōuwěi。",
+                "distractors": ["下周|xiàzhōu", "开始。|kāishǐ。", "照片|zhàopiàn"]
+            }
+        ]
     }
 ]
