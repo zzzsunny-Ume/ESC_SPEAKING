@@ -11449,5 +11449,176 @@
                 "distractors": ["termino", "terminé", "terminado"]
             }
         ]
+    },
+    {
+        "title": "🥱 피곤하고 졸릴 때 (Cansado y con sueño)",
+        "type": "기초회화",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "나 너무 피곤해서 눈을 뜨고 있을 수가 없어.",
+                "es": "Estoy tan cansado que no puedo mantener los ojos abiertos.",
+                "distractors": ["mantengo", "mantuve", "mantiene"]
+            },
+            {
+                "ko": "어젯밤에 한숨도 못 잤어.",
+                "es": "Anoche no pegué ojo.",
+                "distractors": ["pego", "pegaba", "pegaré"]
+            },
+            {
+                "ko": "나 완전 녹초가 됐어.",
+                "es": "Estoy hecho polvo.",
+                "distractors": ["hice", "hago", "hacer"]
+            },
+            {
+                "ko": "나 오늘 하루 종일 졸려.",
+                "es": "Hoy llevo todo el día con sueño.",
+                "distractors": ["llevaba", "llevé", "llevar"]
+            },
+            {
+                "ko": "나 잠깐 낮잠 좀 잘게.",
+                "es": "Voy a echarme una siesta rápida.",
+                "distractors": ["echo", "eché", "echaba"]
+            },
+            {
+                "ko": "정신 차리려면 커피 한 잔 필요해.",
+                "es": "Necesito un café para despejarme.",
+                "distractors": ["necesitaba", "necesité", "necesitar"]
+            },
+            {
+                "ko": "너 피곤해 보인다. 어젯밤에 늦게까지 안 잤어?",
+                "es": "Pareces cansado. ¿Anoche te quedaste despierto hasta tarde?",
+                "distractors": ["quedabas", "quedarás", "quedé"]
+            },
+            {
+                "ko": "나 집에 가자마자 바로 뻗을 거야.",
+                "es": "En cuanto llegue a casa, voy a caer rendido.",
+                "distractors": ["caigo", "caí", "caía"]
+            },
+            {
+                "ko": "오늘 밤은 일찍 자야겠다.",
+                "es": "Creo que esta noche me acostaré temprano.",
+                "distractors": ["acuesto", "acosté", "acostaba"]
+            },
+            {
+                "ko": "푹 자고 나니까 완전 개운해.",
+                "es": "Después de dormir bien, me siento como nuevo.",
+                "distractors": ["sentía", "sentí", "sentir"]
+            }
+        ]
+    },
+    {
+        "title": "🔔 보신각 제야의 종 보러 간 날 (Nochevieja en Bosingak)",
+        "type": "롤플레잉",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "올해는 친구랑 보신각 종 치는 거 보러 왔어",
+                "es": "Este año he venido con mi amigo a ver las campanadas de Bosingak.",
+                "distractors": ["vengo", "vine", "vendré"]
+            },
+            {
+                "ko": "밤 11시밖에 안 됐는데 벌써 사람이 꽉 차 있었어",
+                "es": "Solo eran las once de la noche, pero ya estaba todo a reventar.",
+                "distractors": ["está", "estuvo", "estará"]
+            },
+            {
+                "ko": "편의점에 잠깐 들렀다 나왔더니 친구가 사라졌어",
+                "es": "Entré un momento en una tienda 24 horas y, al salir, mi amigo había desaparecido.",
+                "distractors": ["desaparece", "desapareció", "desaparecer"]
+            },
+            {
+                "ko": "친구한테 전화하려는데 폰 배터리가 3퍼센트였어",
+                "es": "Intenté llamar a mi amigo, pero al móvil le quedaba un tres por ciento.",
+                "distractors": ["queda", "quedó", "quedará"]
+            },
+            {
+                "ko": "그러다 폰이 꺼져 버려서 완전 멘붕이 왔어",
+                "es": "Entonces el móvil se apagó y me entró el pánico.",
+                "distractors": ["apaga", "apagaba", "apagará"]
+            },
+            {
+                "ko": "옆에 있던 아주머니가 핫팩을 하나 주셨어",
+                "es": "Una señora que estaba a mi lado me dio un calentador de manos.",
+                "distractors": ["da", "daba", "dará"]
+            },
+            {
+                "ko": "친구를 잃어버렸다고 하니까 같이 찾아 주겠다고 하셨어",
+                "es": "Cuando le dije que había perdido a mi amigo, se ofreció a ayudarme a buscarlo.",
+                "distractors": ["ofrece", "ofrecía", "ofrecerá"]
+            },
+            {
+                "ko": "결국 아주머니네 가족이랑 같이 카운트다운했어",
+                "es": "Al final hice la cuenta atrás con su familia.",
+                "distractors": ["hago", "hacía", "haré"]
+            },
+            {
+                "ko": "종이 울리는 순간 누가 내 어깨를 툭 쳤어",
+                "es": "Justo cuando sonó la campana, alguien me dio un toque en el hombro.",
+                "distractors": ["suena", "sonaba", "sonará"]
+            },
+            {
+                "ko": "돌아보니까 친구가 활짝 웃으면서 서 있었어",
+                "es": "Me di la vuelta y ahí estaba mi amigo con una sonrisa enorme.",
+                "distractors": ["doy", "daba", "daré"]
+            }
+        ]
+    },
+    {
+        "title": "📜 요령이 생기다 / 익숙해지다 (Pillarle el truco)",
+        "type": "문장반복",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "처음엔 어려웠는데 이제 좀 요령이 생기고 있어.",
+                "es": "Al principio era difícil, pero ya le estoy pillando el truco.",
+                "distractors": ["pillo", "pillé", "pillar"]
+            },
+            {
+                "ko": "걱정 마, 금방 익숙해질 거야.",
+                "es": "No te preocupes, pronto le pillarás el truco.",
+                "distractors": ["pillas", "pillaste", "pillaba"]
+            },
+            {
+                "ko": "나 아직 이 새 키보드에 적응을 못 했어.",
+                "es": "Todavía no le he pillado el truco a este teclado nuevo.",
+                "distractors": ["pillo", "pillé", "pillaré"]
+            },
+            {
+                "ko": "그녀는 딱 일주일 만에 스노보드 요령을 터득했어.",
+                "es": "Ella le pilló el truco al snowboard en solo una semana.",
+                "distractors": ["pilla", "pillaba", "pillará"]
+            },
+            {
+                "ko": "엑셀 함수는 한번 요령이 생기면 시간이 엄청 절약돼.",
+                "es": "Cuando le pillas el truco a las fórmulas de Excel, ahorras muchísimo tiempo.",
+                "distractors": ["pillé", "pillaba", "pillará"]
+            },
+            {
+                "ko": "우리 아빠는 아직도 키오스크 쓰는 게 익숙하지 않으셔.",
+                "es": "Mi padre todavía no le ha pillado el truco a los quioscos.",
+                "distractors": ["pilla", "pilló", "pillará"]
+            },
+            {
+                "ko": "운전 요령이 생기기까지 몇 달 걸렸어.",
+                "es": "Tardé unos meses en pillarle el truco a conducir.",
+                "distractors": ["tardo", "tardaba", "tardaré"]
+            },
+            {
+                "ko": "너 벌써 요령 터득했구나!",
+                "es": "¡Ya le has pillado el truco!",
+                "distractors": ["pillas", "pillaste", "pillarás"]
+            },
+            {
+                "ko": "요령만 생기면 생각보다 쉬워.",
+                "es": "En cuanto le pillas el truco, es más fácil de lo que crees.",
+                "distractors": ["pillé", "pillaba", "pillarás"]
+            },
+            {
+                "ko": "나 새 회계 프로그램에 아직 익숙해지는 중이야.",
+                "es": "Todavía le estoy pillando el truco al nuevo programa de contabilidad.",
+                "distractors": ["pillo", "pillé", "pillaré"]
+            }
+        ]
     }
 ]

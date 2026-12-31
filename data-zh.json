@@ -11449,5 +11449,176 @@
                 "distractors": ["下周|xiàzhōu", "开始。|kāishǐ。", "照片|zhàopiàn"]
             }
         ]
+    },
+    {
+        "title": "🥱 피곤하고 졸릴 때 (又累又困的时候)",
+        "type": "기초회화",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "나 너무 피곤해서 눈을 뜨고 있을 수가 없어.",
+                "zh": "我|wǒ 累得|lèide 眼睛|yǎnjing 都|dōu 睁不开了。|zhēngbukāile。",
+                "distractors": ["睁开了。|zhēngkāile。", "饿得|ède", "耳朵|ěrduo"]
+            },
+            {
+                "ko": "어젯밤에 한숨도 못 잤어.",
+                "zh": "我|wǒ 昨晚|zuówǎn 一夜|yíyè 没|méi 合眼。|héyǎn。",
+                "distractors": ["今晚|jīnwǎn", "睁眼。|zhēngyǎn。", "有|yǒu"]
+            },
+            {
+                "ko": "나 완전 녹초가 됐어.",
+                "zh": "我|wǒ 彻底|chèdǐ 累瘫了。|lèitānle。",
+                "distractors": ["有点|yǒudiǎn", "精神了。|jīngshenle。", "饿瘫了。|ètānle。"]
+            },
+            {
+                "ko": "나 오늘 하루 종일 졸려.",
+                "zh": "我|wǒ 今天|jīntiān 一整天|yìzhěngtiān 都|dōu 很|hěn 困。|kùn。",
+                "distractors": ["昨天|zuótiān", "半天|bàntiān", "饿。|è。"]
+            },
+            {
+                "ko": "나 잠깐 낮잠 좀 잘게.",
+                "zh": "我|wǒ 去|qù 打个|dǎge 小盹儿。|xiǎodǔnr。",
+                "distractors": ["大觉。|dàjiào。", "睡个|shuìge", "来|lái"]
+            },
+            {
+                "ko": "정신 차리려면 커피 한 잔 필요해.",
+                "zh": "我|wǒ 需要|xūyào 一杯|yìbēi 咖啡|kāfēi 提提神。|títíshén。",
+                "distractors": ["两杯|liǎngbēi", "茶|chá", "不要|búyào"]
+            },
+            {
+                "ko": "너 피곤해 보인다. 어젯밤에 늦게까지 안 잤어?",
+                "zh": "你|nǐ 看起来|kànqǐlái 很|hěn 累。|lèi。 昨晚|zuówǎn 熬夜了吗？|áoyèlema？",
+                "distractors": ["今晚|jīnwǎn", "精神。|jīngshen。", "睡觉了吗？|shuìjiàolema？"]
+            },
+            {
+                "ko": "나 집에 가자마자 바로 뻗을 거야.",
+                "zh": "我|wǒ 一|yí 到家|dàojiā 就|jiù 倒头|dǎotóu 大睡。|dàshuì。",
+                "distractors": ["出门|chūmén", "不|bù", "起床。|qǐchuáng。"]
+            },
+            {
+                "ko": "오늘 밤은 일찍 자야겠다.",
+                "zh": "我|wǒ 今晚|jīnwǎn 得|děi 早点|zǎodiǎn 睡。|shuì。",
+                "distractors": ["晚点|wǎndiǎn", "昨晚|zuówǎn", "起。|qǐ。"]
+            },
+            {
+                "ko": "푹 자고 나니까 완전 개운해.",
+                "zh": "睡了|shuìle 个|ge 好觉，|hǎojiào， 我|wǒ 觉得|juéde 神清气爽。|shénqīngqìshuǎng。",
+                "distractors": ["很累。|hěnlèi。", "坏觉，|huàijiào，", "没睡|méishuì"]
+            }
+        ]
+    },
+    {
+        "title": "🔔 보신각 제야의 종 보러 간 날 (去普信阁听跨年钟声)",
+        "type": "롤플레잉",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "올해는 친구랑 보신각 종 치는 거 보러 왔어",
+                "zh": "今年|jīnnián 我|wǒ 和|hé 朋友|péngyou 来|lái 普信阁|Pǔxìngé 看|kàn 敲钟。|qiāozhōng。",
+                "distractors": ["去年|qùnián", "家人|jiārén", "听歌。|tīnggē。"]
+            },
+            {
+                "ko": "밤 11시밖에 안 됐는데 벌써 사람이 꽉 차 있었어",
+                "zh": "才|cái 晚上|wǎnshang 十一点，|shíyīdiǎn， 人|rén 就|jiù 已经|yǐjīng 挤满了。|jǐmǎnle。",
+                "distractors": ["早上|zǎoshang", "空荡荡。|kōngdàngdàng。", "十点，|shídiǎn，"]
+            },
+            {
+                "ko": "편의점에 잠깐 들렀다 나왔더니 친구가 사라졌어",
+                "zh": "我|wǒ 进|jìn 便利店|biànlìdiàn 待了|dāile 一会儿，|yíhuìr， 出来|chūlái 朋友|péngyou 就|jiù 不见了。|bújiànle。",
+                "distractors": ["超市|chāoshì", "看见了。|kànjiànle。", "进去|jìnqù"]
+            },
+            {
+                "ko": "친구한테 전화하려는데 폰 배터리가 3퍼센트였어",
+                "zh": "我|wǒ 想|xiǎng 给|gěi 朋友|péngyou 打|dǎ 电话，|diànhuà， 可是|kěshì 手机|shǒujī 只剩|zhǐshèng 百分之三|bǎifēnzhīsān 的|de 电。|diàn。",
+                "distractors": ["发|fā", "百分之百|bǎifēnzhībǎi", "电脑|diànnǎo"]
+            },
+            {
+                "ko": "그러다 폰이 꺼져 버려서 완전 멘붕이 왔어",
+                "zh": "接着|jiēzhe 手机|shǒujī 关机了，|guānjīle， 我|wǒ 彻底|chèdǐ 慌了。|huāngle。",
+                "distractors": ["开机了，|kāijīle，", "有点|yǒudiǎn", "笑了。|xiàole。"]
+            },
+            {
+                "ko": "옆에 있던 아주머니가 핫팩을 하나 주셨어",
+                "zh": "旁边|pángbiān 的|de 一位|yíwèi 阿姨|āyí 给了|gěile 我|wǒ 一个|yíge 暖宝宝。|nuǎnbǎobao。",
+                "distractors": ["叔叔|shūshu", "拿走|názǒu", "两个|liǎngge"]
+            },
+            {
+                "ko": "친구를 잃어버렸다고 하니까 같이 찾아 주겠다고 하셨어",
+                "zh": "我|wǒ 说|shuō 我|wǒ 跟|gēn 朋友|péngyou 走散了，|zǒusànle， 她|tā 说|shuō 要|yào 帮|bāng 我|wǒ 一起|yìqǐ 找。|zhǎo。",
+                "distractors": ["见面了，|jiànmiànle，", "躲。|duǒ。", "他|tā"]
+            },
+            {
+                "ko": "결국 아주머니네 가족이랑 같이 카운트다운했어",
+                "zh": "最后|zuìhòu 我|wǒ 跟|gēn 阿姨|āyí 一家人|yìjiārén 一起|yìqǐ 倒数了。|dàoshǔle。",
+                "distractors": ["最先|zuìxiān", "叔叔|shūshu", "唱歌了。|chànggēle。"]
+            },
+            {
+                "ko": "종이 울리는 순간 누가 내 어깨를 툭 쳤어",
+                "zh": "钟声|zhōngshēng 响起|xiǎngqǐ 的|de 那一刻，|nàyíkè， 有人|yǒurén 拍了|pāile 拍|pāi 我的|wǒde 肩膀。|jiānbǎng。",
+                "distractors": ["停下|tíngxià", "头。|tóu。", "没人|méirén"]
+            },
+            {
+                "ko": "돌아보니까 친구가 활짝 웃으면서 서 있었어",
+                "zh": "我|wǒ 回头|huítóu 一看，|yíkàn， 朋友|péngyou 正|zhèng 满脸笑容|mǎnliǎnxiàoróng 地|de 站在|zhànzài 那儿。|nàr。",
+                "distractors": ["哭着|kūzhe", "坐在|zuòzài", "往前|wǎngqián"]
+            }
+        ]
+    },
+    {
+        "title": "📜 요령이 생기다 / 익숙해지다 (找到窍门)",
+        "type": "문장반복",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "처음엔 어려웠는데 이제 좀 요령이 생기고 있어.",
+                "zh": "一开始|yìkāishǐ 很难，|hěnnán， 不过|búguò 现在|xiànzài 我|wǒ 慢慢|mànmàn 找到|zhǎodào 窍门了。|qiàoménle。",
+                "distractors": ["很简单，|hěnjiǎndān，", "忘了|wàngle", "以前|yǐqián"]
+            },
+            {
+                "ko": "걱정 마, 금방 익숙해질 거야.",
+                "zh": "别|bié 担心，|dānxīn， 你|nǐ 很快|hěnkuài 就会|jiùhuì 找到|zhǎodào 窍门的。|qiàoménde。",
+                "distractors": ["很慢|hěnmàn", "丢掉|diūdiào", "不会|búhuì"]
+            },
+            {
+                "ko": "나 아직 이 새 키보드에 적응을 못 했어.",
+                "zh": "我|wǒ 还|hái 没|méi 找到|zhǎodào 这个|zhège 新|xīn 键盘|jiànpán 的|de 窍门。|qiàomén。",
+                "distractors": ["旧|jiù", "那个|nàge", "鼠标|shǔbiāo"]
+            },
+            {
+                "ko": "그녀는 딱 일주일 만에 스노보드 요령을 터득했어.",
+                "zh": "她|tā 才|cái 一个星期|yígexīngqī 就|jiù 掌握了|zhǎngwòle 滑雪板|huáxuěbǎn 的|de 窍门。|qiàomén。",
+                "distractors": ["一个月|yígeyuè", "滑冰|huábīng", "忘记了|wàngjìle"]
+            },
+            {
+                "ko": "엑셀 함수는 한번 요령이 생기면 시간이 엄청 절약돼.",
+                "zh": "Excel 函数|hánshù 一旦|yídàn 找到|zhǎodào 窍门，|qiàomén， 能|néng 省|shěng 很多|hěnduō 时间。|shíjiān。",
+                "distractors": ["不能|bùnéng", "钱。|qián。", "浪费|làngfèi"]
+            },
+            {
+                "ko": "우리 아빠는 아직도 키오스크 쓰는 게 익숙하지 않으셔.",
+                "zh": "我|wǒ 爸|bà 到现在|dàoxiànzài 还|hái 不|bù 习惯|xíguàn 用|yòng 自助点餐机。|zìzhùdiǎncānjī。",
+                "distractors": ["妈|mā", "喜欢|xǐhuan", "已经|yǐjīng"]
+            },
+            {
+                "ko": "운전 요령이 생기기까지 몇 달 걸렸어.",
+                "zh": "我|wǒ 花了|huāle 好几个月|hǎojǐgeyuè 才|cái 掌握|zhǎngwò 开车|kāichē 的|de 窍门。|qiàomén。",
+                "distractors": ["好几天|hǎojǐtiān", "做饭|zuòfàn", "忘记|wàngjì"]
+            },
+            {
+                "ko": "너 벌써 요령 터득했구나!",
+                "zh": "你|nǐ 已经|yǐjīng 找到|zhǎodào 窍门了！|qiàoménle！",
+                "distractors": ["还没|háiméi", "丢了|diūle", "问题了！|wèntíle！"]
+            },
+            {
+                "ko": "요령만 생기면 생각보다 쉬워.",
+                "zh": "只要|zhǐyào 找到|zhǎodào 窍门，|qiàomén， 其实|qíshí 比|bǐ 想象中|xiǎngxiàngzhōng 简单。|jiǎndān。",
+                "distractors": ["难。|nán。", "忘掉|wàngdiào", "其次|qícì"]
+            },
+            {
+                "ko": "나 새 회계 프로그램에 아직 익숙해지는 중이야.",
+                "zh": "我|wǒ 还在|háizài 慢慢|mànmàn 熟悉|shúxī 新的|xīnde 会计|kuàijì 软件。|ruǎnjiàn。",
+                "distractors": ["旧的|jiùde", "游戏。|yóuxì。", "忘记|wàngjì"]
+            }
+        ]
     }
 ]

@@ -11649,5 +11649,179 @@
                 "distractors": ["wraps", "wrapped", "wrapping"]
             }
         ]
+    },
+
+    {
+        "title": "🥱 피곤하고 졸릴 때 (Feeling Tired & Sleepy)",
+        "type":"기초회화",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "나 너무 피곤해서 눈을 뜨고 있을 수가 없어.",
+                "en": "I'm so tired I can't keep my eyes open.",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "어젯밤에 한숨도 못 잤어.",
+                "en": "I didn't sleep a wink last night.",
+                "distractors": ["sleeps", "slept", "sleeping"]
+            },
+            {
+                "ko": "나 완전 녹초가 됐어.",
+                "en": "I'm completely worn out.",
+                "distractors": ["wear", "wears", "wore"]
+            },
+            {
+                "ko": "나 오늘 하루 종일 졸려.",
+                "en": "I've been feeling sleepy all day.",
+                "distractors": ["feel", "feels", "felt"]
+            },
+            {
+                "ko": "나 잠깐 낮잠 좀 잘게.",
+                "en": "I'm going to take a quick nap.",
+                "distractors": ["takes", "took", "taken"]
+            },
+            {
+                "ko": "정신 차리려면 커피 한 잔 필요해.",
+                "en": "I need a cup of coffee to wake me up.",
+                "distractors": ["wakes", "woke", "waking"]
+            },
+            {
+                "ko": "너 피곤해 보인다. 어젯밤에 늦게까지 안 잤어?",
+                "en": "You look tired. Did you stay up late last night?",
+                "distractors": ["stays", "stayed", "staying"]
+            },
+            {
+                "ko": "나 집에 가자마자 바로 뻗을 거야.",
+                "en": "I'm going to crash as soon as I get home.",
+                "distractors": ["crashes", "crashed", "crashing"]
+            },
+            {
+                "ko": "오늘 밤은 일찍 자야겠다.",
+                "en": "I think I'll go to bed early tonight.",
+                "distractors": ["goes", "went", "gone"]
+            },
+            {
+                "ko": "푹 자고 나니까 완전 개운해.",
+                "en": "I feel so refreshed after a good night's sleep.",
+                "distractors": ["feels", "felt", "feeling"]
+            }
+        ]
+    },
+
+    {
+        "title": "🔔 보신각 제야의 종 보러 간 날 (Ringing in the New Year at Bosingak)",
+        "type":"롤플레잉",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "올해는 친구랑 보신각 종 치는 거 보러 왔어",
+                "en": "This year, I came to watch the bell ringing at Bosingak with my friend.",
+                "distractors": ["come", "comes", "coming"]
+            },
+            {
+                "ko": "밤 11시밖에 안 됐는데 벌써 사람이 꽉 차 있었어",
+                "en": "It was only 11 p.m., but the place was already packed.",
+                "distractors": ["pack", "packs", "packing"]
+            },
+            {
+                "ko": "편의점에 잠깐 들렀다 나왔더니 친구가 사라졌어",
+                "en": "I popped into a convenience store, and my friend was gone when I came out.",
+                "distractors": ["pop", "pops", "popping"]
+            },
+            {
+                "ko": "친구한테 전화하려는데 폰 배터리가 3퍼센트였어",
+                "en": "I tried to call my friend, but my phone was at 3 percent.",
+                "distractors": ["try", "tries", "trying"]
+            },
+            {
+                "ko": "그러다 폰이 꺼져 버려서 완전 멘붕이 왔어",
+                "en": "Then my phone died, and I totally freaked out.",
+                "distractors": ["die", "dies", "dying"]
+            },
+            {
+                "ko": "옆에 있던 아주머니가 핫팩을 하나 주셨어",
+                "en": "A woman next to me gave me a hand warmer.",
+                "distractors": ["give", "gives", "giving"]
+            },
+            {
+                "ko": "친구를 잃어버렸다고 하니까 같이 찾아 주겠다고 하셨어",
+                "en": "When I told her I'd lost my friend, she offered to help me look.",
+                "distractors": ["offer", "offers", "offering"]
+            },
+            {
+                "ko": "결국 아주머니네 가족이랑 같이 카운트다운했어",
+                "en": "I ended up counting down with her family.",
+                "distractors": ["end", "ends", "ending"]
+            },
+            {
+                "ko": "종이 울리는 순간 누가 내 어깨를 툭 쳤어",
+                "en": "Right when the bell rang, someone tapped me on the shoulder.",
+                "distractors": ["rings", "rung", "ringing"]
+            },
+            {
+                "ko": "돌아보니까 친구가 활짝 웃으면서 서 있었어",
+                "en": "I turned around, and there was my friend with a huge smile.",
+                "distractors": ["turn", "turns", "turning"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 요령이 생기다 / 익숙해지다 (get the hang of ~)",
+        "type":"문장반복",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "처음엔 어려웠는데 이제 좀 요령이 생기고 있어.",
+                "en": "It was hard at first, but I'm getting the hang of it now.",
+                "distractors": ["get", "gets", "got"]
+            },
+            {
+                "ko": "걱정 마, 금방 익숙해질 거야.",
+                "en": "Don't worry, you'll get the hang of it soon.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "나 아직 이 새 키보드에 적응을 못 했어.",
+                "en": "I still haven't gotten the hang of this new keyboard.",
+                "distractors": ["get", "gets", "getting"]
+            },
+            {
+                "ko": "그녀는 딱 일주일 만에 스노보드 요령을 터득했어.",
+                "en": "She got the hang of snowboarding in just a week.",
+                "distractors": ["get", "gets", "getting"]
+            },
+            {
+                "ko": "엑셀 함수는 한번 요령이 생기면 시간이 엄청 절약돼.",
+                "en": "Once you get the hang of Excel formulas, they save you a lot of time.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "우리 아빠는 아직도 키오스크 쓰는 게 익숙하지 않으셔.",
+                "en": "My dad still hasn't gotten the hang of using kiosks.",
+                "distractors": ["get", "gets", "getting"]
+            },
+            {
+                "ko": "운전 요령이 생기기까지 몇 달 걸렸어.",
+                "en": "It took me a few months to get the hang of driving.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "너 벌써 요령 터득했구나!",
+                "en": "You already got the hang of it!",
+                "distractors": ["get", "gets", "getting"]
+            },
+            {
+                "ko": "요령만 생기면 생각보다 쉬워.",
+                "en": "It's easier than you think once you get the hang of it.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "나 새 회계 프로그램에 아직 익숙해지는 중이야.",
+                "en": "I'm still getting the hang of the new accounting software.",
+                "distractors": ["get", "gets", "got"]
+            }
+        ]
     }
 ]

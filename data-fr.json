@@ -11449,5 +11449,176 @@
                 "distractors": ["termine", "terminé", "terminais"]
             }
         ]
+    },
+    {
+        "title": "🥱 피곤하고 졸릴 때 (Fatigué et somnolent)",
+        "type": "기초회화",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "나 너무 피곤해서 눈을 뜨고 있을 수가 없어.",
+                "fr": "Je suis tellement fatigué que je n'arrive pas à garder les yeux ouverts.",
+                "distractors": ["arrivais", "arrivé", "arriver"]
+            },
+            {
+                "ko": "어젯밤에 한숨도 못 잤어.",
+                "fr": "Je n'ai pas fermé l'œil de la nuit.",
+                "distractors": ["fermer", "ferme", "fermais"]
+            },
+            {
+                "ko": "나 완전 녹초가 됐어.",
+                "fr": "Je suis complètement crevé.",
+                "distractors": ["crever", "crève", "crevais"]
+            },
+            {
+                "ko": "나 오늘 하루 종일 졸려.",
+                "fr": "Aujourd'hui, j'ai sommeil toute la journée.",
+                "distractors": ["avais", "aurai", "avoir"]
+            },
+            {
+                "ko": "나 잠깐 낮잠 좀 잘게.",
+                "fr": "Je vais faire une petite sieste.",
+                "distractors": ["fais", "faisais", "fait"]
+            },
+            {
+                "ko": "정신 차리려면 커피 한 잔 필요해.",
+                "fr": "J'ai besoin d'un café pour me réveiller.",
+                "distractors": ["réveille", "réveillé", "réveillais"]
+            },
+            {
+                "ko": "너 피곤해 보인다. 어젯밤에 늦게까지 안 잤어?",
+                "fr": "Tu as l'air fatigué. Tu t'es couché tard hier soir ?",
+                "distractors": ["coucher", "couche", "couchais"]
+            },
+            {
+                "ko": "나 집에 가자마자 바로 뻗을 거야.",
+                "fr": "Je vais m'écrouler dès que je rentre à la maison.",
+                "distractors": ["écroule", "écroulé", "écroulais"]
+            },
+            {
+                "ko": "오늘 밤은 일찍 자야겠다.",
+                "fr": "Je crois que je vais me coucher tôt ce soir.",
+                "distractors": ["couche", "couché", "couchais"]
+            },
+            {
+                "ko": "푹 자고 나니까 완전 개운해.",
+                "fr": "Je me sens tellement reposé après une bonne nuit de sommeil.",
+                "distractors": ["sentir", "sentais", "senti"]
+            }
+        ]
+    },
+    {
+        "title": "🔔 보신각 제야의 종 보러 간 날 (Le Nouvel An à Bosingak)",
+        "type": "롤플레잉",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "올해는 친구랑 보신각 종 치는 거 보러 왔어",
+                "fr": "Cette année, je suis venu voir les cloches de Bosingak avec mon ami.",
+                "distractors": ["venir", "viens", "viendrai"]
+            },
+            {
+                "ko": "밤 11시밖에 안 됐는데 벌써 사람이 꽉 차 있었어",
+                "fr": "Il n'était que 23 heures, mais c'était déjà bondé.",
+                "distractors": ["est", "sera", "été"]
+            },
+            {
+                "ko": "편의점에 잠깐 들렀다 나왔더니 친구가 사라졌어",
+                "fr": "Je suis entré deux minutes dans une supérette, et en sortant, mon ami avait disparu.",
+                "distractors": ["disparaît", "disparaître", "disparaissait"]
+            },
+            {
+                "ko": "친구한테 전화하려는데 폰 배터리가 3퍼센트였어",
+                "fr": "J'ai essayé d'appeler mon ami, mais mon portable était à trois pour cent.",
+                "distractors": ["essayer", "essaie", "essayais"]
+            },
+            {
+                "ko": "그러다 폰이 꺼져 버려서 완전 멘붕이 왔어",
+                "fr": "Puis mon portable s'est éteint, et j'ai complètement paniqué.",
+                "distractors": ["paniquer", "panique", "paniquais"]
+            },
+            {
+                "ko": "옆에 있던 아주머니가 핫팩을 하나 주셨어",
+                "fr": "Une dame à côté de moi m'a donné une chaufferette.",
+                "distractors": ["donner", "donne", "donnait"]
+            },
+            {
+                "ko": "친구를 잃어버렸다고 하니까 같이 찾아 주겠다고 하셨어",
+                "fr": "Quand je lui ai dit que j'avais perdu mon ami, elle a proposé de m'aider à le chercher.",
+                "distractors": ["proposer", "propose", "proposait"]
+            },
+            {
+                "ko": "결국 아주머니네 가족이랑 같이 카운트다운했어",
+                "fr": "Finalement, j'ai fait le compte à rebours avec sa famille.",
+                "distractors": ["faire", "fais", "faisait"]
+            },
+            {
+                "ko": "종이 울리는 순간 누가 내 어깨를 툭 쳤어",
+                "fr": "Pile au moment où la cloche a sonné, quelqu'un m'a tapé sur l'épaule.",
+                "distractors": ["sonner", "sonne", "sonnait"]
+            },
+            {
+                "ko": "돌아보니까 친구가 활짝 웃으면서 서 있었어",
+                "fr": "Je me suis retourné, et mon ami était là, avec un grand sourire.",
+                "distractors": ["retourner", "retourne", "retournais"]
+            }
+        ]
+    },
+    {
+        "title": "📜 요령이 생기다 / 익숙해지다 (Prendre le coup de main)",
+        "type": "문장반복",
+        "date": "2026-12-31",
+        "questions": [
+            {
+                "ko": "처음엔 어려웠는데 이제 좀 요령이 생기고 있어.",
+                "fr": "Au début, c'était dur, mais je commence à prendre le coup de main.",
+                "distractors": ["prends", "pris", "prenais"]
+            },
+            {
+                "ko": "걱정 마, 금방 익숙해질 거야.",
+                "fr": "Ne t'inquiète pas, tu vas vite prendre le coup de main.",
+                "distractors": ["prends", "pris", "prendra"]
+            },
+            {
+                "ko": "나 아직 이 새 키보드에 적응을 못 했어.",
+                "fr": "Je n'ai toujours pas pris le coup de main avec ce nouveau clavier.",
+                "distractors": ["prendre", "prends", "prenais"]
+            },
+            {
+                "ko": "그녀는 딱 일주일 만에 스노보드 요령을 터득했어.",
+                "fr": "Elle a pris le coup de main au snowboard en une semaine seulement.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "엑셀 함수는 한번 요령이 생기면 시간이 엄청 절약돼.",
+                "fr": "Une fois qu'on a pris le coup de main avec les formules Excel, on gagne un temps fou.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "우리 아빠는 아직도 키오스크 쓰는 게 익숙하지 않으셔.",
+                "fr": "Mon père n'a toujours pas pris le coup de main avec les bornes de commande.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "운전 요령이 생기기까지 몇 달 걸렸어.",
+                "fr": "J'ai mis quelques mois à prendre le coup de main au volant.",
+                "distractors": ["mettre", "mets", "mettais"]
+            },
+            {
+                "ko": "너 벌써 요령 터득했구나!",
+                "fr": "Tu as déjà pris le coup de main !",
+                "distractors": ["prendre", "prends", "prenais"]
+            },
+            {
+                "ko": "요령만 생기면 생각보다 쉬워.",
+                "fr": "Une fois qu'on a pris le coup de main, c'est plus facile qu'on ne le croit.",
+                "distractors": ["prendre", "prend", "prenait"]
+            },
+            {
+                "ko": "나 새 회계 프로그램에 아직 익숙해지는 중이야.",
+                "fr": "Je suis encore en train de prendre le coup de main avec le nouveau logiciel de comptabilité.",
+                "distractors": ["prends", "pris", "prenais"]
+            }
+        ]
     }
 ]
