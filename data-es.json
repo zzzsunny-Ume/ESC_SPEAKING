@@ -11620,5 +11620,176 @@
                 "distractors": ["pillo", "pillé", "pillaré"]
             }
         ]
+    },
+    {
+        "title": "🤷 잘 모르겠을 때 & 확신 없을 때 (Cuando no estás seguro)",
+        "type": "기초회화",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "잘 모르겠어. 생각 좀 해 볼게.",
+                "es": "No estoy seguro. Déjame pensarlo.",
+                "distractors": ["pienso", "pensé", "pensaba"]
+            },
+            {
+                "ko": "아마 그럴 거야. 근데 장담은 못 해.",
+                "es": "Seguramente sí, pero no te lo puedo prometer.",
+                "distractors": ["prometo", "prometí", "prometía"]
+            },
+            {
+                "ko": "기억이 잘 안 나.",
+                "es": "No me acuerdo bien.",
+                "distractors": ["acordaba", "acordé", "acordar"]
+            },
+            {
+                "ko": "확실하진 않은데, 금요일인 것 같아.",
+                "es": "No estoy seguro, pero creo que es el viernes.",
+                "distractors": ["creía", "creí", "creer"]
+            },
+            {
+                "ko": "그건 상황 봐야 알 것 같아.",
+                "es": "Supongo que depende de la situación.",
+                "distractors": ["dependía", "dependerá", "depender"]
+            },
+            {
+                "ko": "내가 확인해 보고 알려 줄게.",
+                "es": "Lo compruebo y te digo algo.",
+                "distractors": ["comprobé", "comprobaba", "comprobar"]
+            },
+            {
+                "ko": "누구한테 물어보는 게 좋겠어.",
+                "es": "Mejor se lo preguntamos a alguien.",
+                "distractors": ["pregunté", "preguntaba", "preguntar"]
+            },
+            {
+                "ko": "그 남자 이름이 입에서 맴도는데 생각이 안 나.",
+                "es": "Tengo su nombre en la punta de la lengua, pero no me sale.",
+                "distractors": ["salía", "salió", "saldrá"]
+            },
+            {
+                "ko": "솔직히 나도 전혀 모르겠어.",
+                "es": "Sinceramente, yo tampoco tengo ni idea.",
+                "distractors": ["tenía", "tuve", "tener"]
+            },
+            {
+                "ko": "아직 결정 못 했어. 조금만 더 시간 줘.",
+                "es": "Todavía no lo he decidido. Dame un poco más de tiempo.",
+                "distractors": ["decido", "decidí", "decidir"]
+            }
+        ]
+    },
+    {
+        "title": "🧘 필라테스 강사의 새해 첫 수업 (La primera clase de pilates del año)",
+        "type": "롤플레잉",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "새해라 그런지 오늘 수업에 새로운 회원님이 다섯 분이나 오셨어",
+                "es": "Como es Año Nuevo, hoy han venido cinco alumnos nuevos a mi clase.",
+                "distractors": ["vienen", "vinieron", "vendrán"]
+            },
+            {
+                "ko": "자 매트 위에 편하게 누워 보세요",
+                "es": "Venga, tumbaos cómodamente en la esterilla.",
+                "distractors": ["tumbo", "tumbé", "tumbar"]
+            },
+            {
+                "ko": "숨을 깊게 들이마시고 천천히 내쉬세요",
+                "es": "Inspirad profundamente y soltad el aire despacio.",
+                "distractors": ["inspiro", "inspiré", "inspirar"]
+            },
+            {
+                "ko": "배에 힘 꽉 주세요",
+                "es": "Apretad bien el abdomen.",
+                "distractors": ["aprieto", "apreté", "apretar"]
+            },
+            {
+                "ko": "다리가 덜덜 떨리는 거 정상이에요",
+                "es": "Es normal que os tiemblen las piernas.",
+                "distractors": ["tiemblan", "temblaron", "temblar"]
+            },
+            {
+                "ko": "딱 열 개만 더 하고 끝낼게요",
+                "es": "Diez más y terminamos.",
+                "distractors": ["termino", "terminé", "terminar"]
+            },
+            {
+                "ko": "그때 맨 뒤에서 누가 코 고는 소리가 들렸어",
+                "es": "Entonces oí a alguien roncar al fondo.",
+                "distractors": ["oigo", "oía", "oiré"]
+            },
+            {
+                "ko": "한 회원님이 스트레칭하다가 잠드신 거였어",
+                "es": "Una alumna se había quedado dormida mientras estiraba.",
+                "distractors": ["queda", "quedó", "quedará"]
+            },
+            {
+                "ko": "다들 웃음을 참느라 자세가 다 무너졌어",
+                "es": "Todos intentaban aguantarse la risa y las posturas se vinieron abajo.",
+                "distractors": ["intento", "intenté", "intentar"]
+            },
+            {
+                "ko": "그래도 첫날부터 이렇게 편안하면 그게 성공이라고 말씀드렸어",
+                "es": "Aun así, les dije que estar tan relajados el primer día ya es un éxito.",
+                "distractors": ["digo", "decía", "diré"]
+            }
+        ]
+    },
+    {
+        "title": "📜 지켜보다 / 잠깐 봐 주다 (Echar un ojo)",
+        "type": "문장반복",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "화장실 다녀오는 동안 내 가방 좀 봐 줄래?",
+                "es": "¿Me echas un ojo al bolso mientras voy al baño?",
+                "distractors": ["echo", "eché", "echaba"]
+            },
+            {
+                "ko": "냄비 좀 잘 보고 있어, 넘칠 수도 있으니까.",
+                "es": "Échale un ojo a la olla, que se puede salir.",
+                "distractors": ["echo", "eché", "echaba"]
+            },
+            {
+                "ko": "우리 엄마가 주말 동안 내 강아지를 봐 주셨어.",
+                "es": "Mi madre le echó un ojo a mi perro durante el fin de semana.",
+                "distractors": ["echa", "echaba", "echará"]
+            },
+            {
+                "ko": "나 요즘 비트코인 가격을 계속 지켜보고 있어.",
+                "es": "Últimamente le estoy echando un ojo al precio del bitcoin.",
+                "distractors": ["echo", "eché", "echaba"]
+            },
+            {
+                "ko": "새로 온 직원 좀 잘 봐 주세요.",
+                "es": "Échale un ojo al empleado nuevo, por favor.",
+                "distractors": ["echo", "eché", "echaba"]
+            },
+            {
+                "ko": "내가 날씨 계속 확인할게.",
+                "es": "Yo le echo un ojo al tiempo.",
+                "distractors": ["eché", "echaba", "echaré"]
+            },
+            {
+                "ko": "선생님이 시험 내내 우리를 지켜보셨어.",
+                "es": "El profesor nos echó un ojo durante todo el examen.",
+                "distractors": ["echa", "echaba", "echará"]
+            },
+            {
+                "ko": "너 그 남자 좀 지켜보는 게 좋겠어.",
+                "es": "Deberías echarle un ojo a ese tío.",
+                "distractors": ["echo", "eché", "echaba"]
+            },
+            {
+                "ko": "애들 잠깐만 봐 줄 수 있어?",
+                "es": "¿Puedes echarles un ojo a los niños un momento?",
+                "distractors": ["echo", "eché", "echaba"]
+            },
+            {
+                "ko": "가게 보는 사람이 아무도 없어서 그냥 기다렸어.",
+                "es": "No había nadie echándole un ojo a la tienda, así que esperé.",
+                "distractors": ["echo", "eché", "echaba"]
+            }
+        ]
     }
 ]

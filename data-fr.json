@@ -11620,5 +11620,176 @@
                 "distractors": ["prends", "pris", "prenais"]
             }
         ]
+    },
+    {
+        "title": "🤷 잘 모르겠을 때 & 확신 없을 때 (Quand on n'est pas sûr)",
+        "type": "기초회화",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "잘 모르겠어. 생각 좀 해 볼게.",
+                "fr": "Je ne suis pas sûr. Laisse-moi réfléchir.",
+                "distractors": ["réfléchis", "réfléchi", "réfléchissais"]
+            },
+            {
+                "ko": "아마 그럴 거야. 근데 장담은 못 해.",
+                "fr": "Sûrement, mais je ne peux pas te le promettre.",
+                "distractors": ["promets", "promis", "promettais"]
+            },
+            {
+                "ko": "기억이 잘 안 나.",
+                "fr": "Je ne m'en souviens pas bien.",
+                "distractors": ["souvenir", "souvenais", "souviendrai"]
+            },
+            {
+                "ko": "확실하진 않은데, 금요일인 것 같아.",
+                "fr": "Je ne suis pas sûr, mais je crois que c'est vendredi.",
+                "distractors": ["croire", "croyais", "cru"]
+            },
+            {
+                "ko": "그건 상황 봐야 알 것 같아.",
+                "fr": "Je suppose que ça dépend de la situation.",
+                "distractors": ["dépendre", "dépendait", "dépendra"]
+            },
+            {
+                "ko": "내가 확인해 보고 알려 줄게.",
+                "fr": "Je vérifie et je te redis ça.",
+                "distractors": ["vérifier", "vérifiais", "vérifié"]
+            },
+            {
+                "ko": "누구한테 물어보는 게 좋겠어.",
+                "fr": "On ferait mieux de demander à quelqu'un.",
+                "distractors": ["demande", "demandé", "demandait"]
+            },
+            {
+                "ko": "그 남자 이름이 입에서 맴도는데 생각이 안 나.",
+                "fr": "J'ai son nom sur le bout de la langue, mais ça ne me revient pas.",
+                "distractors": ["revenir", "revenait", "reviendra"]
+            },
+            {
+                "ko": "솔직히 나도 전혀 모르겠어.",
+                "fr": "Honnêtement, je n'en ai aucune idée non plus.",
+                "distractors": ["avoir", "avais", "aurai"]
+            },
+            {
+                "ko": "아직 결정 못 했어. 조금만 더 시간 줘.",
+                "fr": "Je n'ai pas encore décidé. Laisse-moi encore un peu de temps.",
+                "distractors": ["décider", "décide", "décidais"]
+            }
+        ]
+    },
+    {
+        "title": "🧘 필라테스 강사의 새해 첫 수업 (Le premier cours de Pilates de l'année)",
+        "type": "롤플레잉",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "새해라 그런지 오늘 수업에 새로운 회원님이 다섯 분이나 오셨어",
+                "fr": "Comme c'est la nouvelle année, cinq nouveaux élèves sont venus à mon cours aujourd'hui.",
+                "distractors": ["venir", "viennent", "viendront"]
+            },
+            {
+                "ko": "자 매트 위에 편하게 누워 보세요",
+                "fr": "Allez, allongez-vous confortablement sur votre tapis.",
+                "distractors": ["allonger", "allonge", "allongeait"]
+            },
+            {
+                "ko": "숨을 깊게 들이마시고 천천히 내쉬세요",
+                "fr": "Inspirez profondément et expirez lentement.",
+                "distractors": ["inspirer", "inspire", "inspirait"]
+            },
+            {
+                "ko": "배에 힘 꽉 주세요",
+                "fr": "Serrez bien les abdos.",
+                "distractors": ["serrer", "serre", "serrait"]
+            },
+            {
+                "ko": "다리가 덜덜 떨리는 거 정상이에요",
+                "fr": "C'est normal que vos jambes tremblent.",
+                "distractors": ["trembler", "tremblait", "tremblé"]
+            },
+            {
+                "ko": "딱 열 개만 더 하고 끝낼게요",
+                "fr": "Encore dix, et on termine.",
+                "distractors": ["terminer", "terminé", "terminait"]
+            },
+            {
+                "ko": "그때 맨 뒤에서 누가 코 고는 소리가 들렸어",
+                "fr": "C'est là que j'ai entendu quelqu'un ronfler au fond.",
+                "distractors": ["entendre", "entends", "entendais"]
+            },
+            {
+                "ko": "한 회원님이 스트레칭하다가 잠드신 거였어",
+                "fr": "Une élève s'était endormie pendant les étirements.",
+                "distractors": ["endormir", "endort", "endormait"]
+            },
+            {
+                "ko": "다들 웃음을 참느라 자세가 다 무너졌어",
+                "fr": "Tout le monde se retenait de rire, et les postures se sont effondrées.",
+                "distractors": ["retenir", "retient", "retenu"]
+            },
+            {
+                "ko": "그래도 첫날부터 이렇게 편안하면 그게 성공이라고 말씀드렸어",
+                "fr": "Je leur ai quand même dit qu'être aussi détendu dès le premier jour, c'est une réussite.",
+                "distractors": ["dire", "dis", "disait"]
+            }
+        ]
+    },
+    {
+        "title": "📜 지켜보다 / 잠깐 봐 주다 (Garder un œil sur)",
+        "type": "문장반복",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "화장실 다녀오는 동안 내 가방 좀 봐 줄래?",
+                "fr": "Tu peux garder un œil sur mon sac pendant que je vais aux toilettes ?",
+                "distractors": ["garde", "gardé", "gardais"]
+            },
+            {
+                "ko": "냄비 좀 잘 보고 있어, 넘칠 수도 있으니까.",
+                "fr": "Garde un œil sur la casserole, ça risque de déborder.",
+                "distractors": ["garder", "gardé", "gardais"]
+            },
+            {
+                "ko": "우리 엄마가 주말 동안 내 강아지를 봐 주셨어.",
+                "fr": "Ma mère a gardé un œil sur mon chien pendant le week-end.",
+                "distractors": ["garder", "garde", "gardait"]
+            },
+            {
+                "ko": "나 요즘 비트코인 가격을 계속 지켜보고 있어.",
+                "fr": "Ces temps-ci, je garde un œil sur le prix du bitcoin.",
+                "distractors": ["garder", "gardé", "gardais"]
+            },
+            {
+                "ko": "새로 온 직원 좀 잘 봐 주세요.",
+                "fr": "Gardez un œil sur le nouvel employé, s'il vous plaît.",
+                "distractors": ["garder", "garde", "gardé"]
+            },
+            {
+                "ko": "내가 날씨 계속 확인할게.",
+                "fr": "Je vais garder un œil sur la météo.",
+                "distractors": ["garde", "gardé", "gardais"]
+            },
+            {
+                "ko": "선생님이 시험 내내 우리를 지켜보셨어.",
+                "fr": "Le prof a gardé un œil sur nous pendant tout l'examen.",
+                "distractors": ["garder", "garde", "gardait"]
+            },
+            {
+                "ko": "너 그 남자 좀 지켜보는 게 좋겠어.",
+                "fr": "Tu devrais garder un œil sur ce mec.",
+                "distractors": ["garde", "gardé", "gardais"]
+            },
+            {
+                "ko": "애들 잠깐만 봐 줄 수 있어?",
+                "fr": "Tu peux garder un œil sur les enfants une minute ?",
+                "distractors": ["garde", "gardé", "gardais"]
+            },
+            {
+                "ko": "가게 보는 사람이 아무도 없어서 그냥 기다렸어.",
+                "fr": "Personne ne gardait un œil sur la boutique, alors j'ai attendu.",
+                "distractors": ["garder", "garde", "gardé"]
+            }
+        ]
     }
 ]

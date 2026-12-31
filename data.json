@@ -11823,5 +11823,179 @@
                 "distractors": ["get", "gets", "got"]
             }
         ]
+    },
+
+    {
+        "title": "🤷 잘 모르겠을 때 & 확신 없을 때 (Expressing Uncertainty)",
+        "type":"기초회화",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "잘 모르겠어. 생각 좀 해 볼게.",
+                "en": "I'm not sure. Let me think about it.",
+                "distractors": ["thinks", "thought", "thinking"]
+            },
+            {
+                "ko": "아마 그럴 거야. 근데 장담은 못 해.",
+                "en": "Probably, but I can't promise.",
+                "distractors": ["promises", "promised", "promising"]
+            },
+            {
+                "ko": "기억이 잘 안 나.",
+                "en": "I can't really remember.",
+                "distractors": ["remembers", "remembered", "remembering"]
+            },
+            {
+                "ko": "확실하진 않은데, 금요일인 것 같아.",
+                "en": "I'm not sure, but I believe it's on Friday.",
+                "distractors": ["believes", "believed", "believing"]
+            },
+            {
+                "ko": "그건 상황 봐야 알 것 같아.",
+                "en": "I guess it depends on the situation.",
+                "distractors": ["depend", "depended", "depending"]
+            },
+            {
+                "ko": "내가 확인해 보고 알려 줄게.",
+                "en": "Let me check and get back to you.",
+                "distractors": ["gets", "got", "getting"]
+            },
+            {
+                "ko": "누구한테 물어보는 게 좋겠어.",
+                "en": "We'd better ask someone.",
+                "distractors": ["asks", "asked", "asking"]
+            },
+            {
+                "ko": "그 남자 이름이 입에서 맴도는데 생각이 안 나.",
+                "en": "His name is on the tip of my tongue, but it's not coming to me.",
+                "distractors": ["come", "comes", "came"]
+            },
+            {
+                "ko": "솔직히 나도 전혀 모르겠어.",
+                "en": "Honestly, I have no idea either.",
+                "distractors": ["has", "had", "having"]
+            },
+            {
+                "ko": "아직 결정 못 했어. 조금만 더 시간 줘.",
+                "en": "I haven't decided yet. Give me a little more time.",
+                "distractors": ["decide", "decides", "deciding"]
+            }
+        ]
+    },
+
+    {
+        "title": "🧘 필라테스 강사의 새해 첫 수업 (A Pilates Instructor's First Class of the Year)",
+        "type":"롤플레잉",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "새해라 그런지 오늘 수업에 새로운 회원님이 다섯 분이나 오셨어",
+                "en": "Since it's the new year, five new members showed up to my class today.",
+                "distractors": ["show", "shows", "showing"]
+            },
+            {
+                "ko": "자 매트 위에 편하게 누워 보세요",
+                "en": "Okay, go ahead and lie down on your mat.",
+                "distractors": ["lies", "lay", "lying"]
+            },
+            {
+                "ko": "숨을 깊게 들이마시고 천천히 내쉬세요",
+                "en": "Take a deep breath in and slowly breathe out.",
+                "distractors": ["breathes", "breathed", "breathing"]
+            },
+            {
+                "ko": "배에 힘 꽉 주세요",
+                "en": "Squeeze your core tight.",
+                "distractors": ["squeezes", "squeezed", "squeezing"]
+            },
+            {
+                "ko": "다리가 덜덜 떨리는 거 정상이에요",
+                "en": "It's normal for your legs to shake.",
+                "distractors": ["shakes", "shook", "shaking"]
+            },
+            {
+                "ko": "딱 열 개만 더 하고 끝낼게요",
+                "en": "Ten more reps, and then we'll finish.",
+                "distractors": ["finishes", "finished", "finishing"]
+            },
+            {
+                "ko": "그때 맨 뒤에서 누가 코 고는 소리가 들렸어",
+                "en": "Then I heard someone snoring in the back.",
+                "distractors": ["hear", "hears", "hearing"]
+            },
+            {
+                "ko": "한 회원님이 스트레칭하다가 잠드신 거였어",
+                "en": "One member had fallen asleep while stretching.",
+                "distractors": ["fall", "falls", "fell"]
+            },
+            {
+                "ko": "다들 웃음을 참느라 자세가 다 무너졌어",
+                "en": "Everyone was trying so hard not to laugh that their poses fell apart.",
+                "distractors": ["try", "tries", "tried"]
+            },
+            {
+                "ko": "그래도 첫날부터 이렇게 편안하면 그게 성공이라고 말씀드렸어",
+                "en": "I told them that being this relaxed on day one is a win.",
+                "distractors": ["tell", "tells", "telling"]
+            }
+        ]
+    },
+
+    {
+        "title": "📜 지켜보다 / 잠깐 봐 주다 (keep an eye on ~)",
+        "type":"문장반복",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "화장실 다녀오는 동안 내 가방 좀 봐 줄래?",
+                "en": "Can you keep an eye on my bag while I go to the restroom?",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "냄비 좀 잘 보고 있어, 넘칠 수도 있으니까.",
+                "en": "Keep an eye on the pot because it might boil over.",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "우리 엄마가 주말 동안 내 강아지를 봐 주셨어.",
+                "en": "My mom kept an eye on my dog over the weekend.",
+                "distractors": ["keep", "keeps", "keeping"]
+            },
+            {
+                "ko": "나 요즘 비트코인 가격을 계속 지켜보고 있어.",
+                "en": "I've been keeping an eye on Bitcoin prices lately.",
+                "distractors": ["keep", "keeps", "kept"]
+            },
+            {
+                "ko": "새로 온 직원 좀 잘 봐 주세요.",
+                "en": "Please keep an eye on the new hire.",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "내가 날씨 계속 확인할게.",
+                "en": "I'll keep an eye on the weather.",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "선생님이 시험 내내 우리를 지켜보셨어.",
+                "en": "The teacher kept an eye on us during the whole exam.",
+                "distractors": ["keep", "keeps", "keeping"]
+            },
+            {
+                "ko": "너 그 남자 좀 지켜보는 게 좋겠어.",
+                "en": "You should keep an eye on that guy.",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "애들 잠깐만 봐 줄 수 있어?",
+                "en": "Can you keep an eye on the kids for a minute?",
+                "distractors": ["keeps", "kept", "keeping"]
+            },
+            {
+                "ko": "가게 보는 사람이 아무도 없어서 그냥 기다렸어.",
+                "en": "Nobody was keeping an eye on the store, so I just waited.",
+                "distractors": ["keep", "keeps", "kept"]
+            }
+        ]
     }
 ]

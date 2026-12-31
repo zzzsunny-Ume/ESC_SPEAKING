@@ -11620,5 +11620,176 @@
                 "distractors": ["旧的|jiùde", "游戏。|yóuxì。", "忘记|wàngjì"]
             }
         ]
+    },
+    {
+        "title": "🤷 잘 모르겠을 때 & 확신 없을 때 (不太确定的时候)",
+        "type": "기초회화",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "잘 모르겠어. 생각 좀 해 볼게.",
+                "zh": "我|wǒ 不太|bútài 确定。|quèdìng。 让|ràng 我|wǒ 想想。|xiǎngxiang。",
+                "distractors": ["知道。|zhīdào。", "说说。|shuōshuo。", "他|tā"]
+            },
+            {
+                "ko": "아마 그럴 거야. 근데 장담은 못 해.",
+                "zh": "应该|yīnggāi 是|shì 吧，|ba， 不过|búguò 我|wǒ 不敢|bùgǎn 保证。|bǎozhèng。",
+                "distractors": ["敢|gǎn", "拒绝。|jùjué。", "肯定|kěndìng"]
+            },
+            {
+                "ko": "기억이 잘 안 나.",
+                "zh": "我|wǒ 记不太清了。|jìbutàiqīngle。",
+                "distractors": ["记得很清楚。|jìdehěnqīngchu。", "你|nǐ", "忘不了。|wàngbuliǎo。"]
+            },
+            {
+                "ko": "확실하진 않은데, 금요일인 것 같아.",
+                "zh": "我|wǒ 不太|bútài 确定，|quèdìng， 不过|búguò 应该|yīnggāi 是|shì 星期五。|xīngqīwǔ。",
+                "distractors": ["星期一。|xīngqīyī。", "肯定，|kěndìng，", "不是|búshì"]
+            },
+            {
+                "ko": "그건 상황 봐야 알 것 같아.",
+                "zh": "这个|zhège 我|wǒ 觉得|juéde 得|děi 看|kàn 情况。|qíngkuàng。",
+                "distractors": ["心情。|xīnqíng。", "不用|búyòng", "听|tīng"]
+            },
+            {
+                "ko": "내가 확인해 보고 알려 줄게.",
+                "zh": "我|wǒ 确认|quèrèn 一下|yíxià 再|zài 告诉|gàosu 你。|nǐ。",
+                "distractors": ["忘记|wàngjì", "隐瞒|yǐnmán", "他。|tā。"]
+            },
+            {
+                "ko": "누구한테 물어보는 게 좋겠어.",
+                "zh": "我们|wǒmen 最好|zuìhǎo 问问|wènwen 别人。|biérén。",
+                "distractors": ["最坏|zuìhuài", "骂骂|màma", "自己。|zìjǐ。"]
+            },
+            {
+                "ko": "그 남자 이름이 입에서 맴도는데 생각이 안 나.",
+                "zh": "他的|tāde 名字|míngzi 就在|jiùzài 嘴边，|zuǐbiān， 可|kě 就是|jiùshì 想不起来。|xiǎngbuqǐlái。",
+                "distractors": ["想起来了。|xiǎngqǐláile。", "脸|liǎn", "心里，|xīnli，"]
+            },
+            {
+                "ko": "솔직히 나도 전혀 모르겠어.",
+                "zh": "说实话，|shuōshíhuà， 我|wǒ 也|yě 完全|wánquán 不知道。|bùzhīdào。",
+                "distractors": ["知道。|zhīdào。", "有点|yǒudiǎn", "说假话，|shuōjiǎhuà，"]
+            },
+            {
+                "ko": "아직 결정 못 했어. 조금만 더 시간 줘.",
+                "zh": "我|wǒ 还|hái 没|méi 决定。|juédìng。 再|zài 给|gěi 我|wǒ 一点|yìdiǎn 时间。|shíjiān。",
+                "distractors": ["钱。|qián。", "很多|hěnduō", "拒绝。|jùjué。"]
+            }
+        ]
+    },
+    {
+        "title": "🧘 필라테스 강사의 새해 첫 수업 (普拉提老师的新年第一课)",
+        "type": "롤플레잉",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "새해라 그런지 오늘 수업에 새로운 회원님이 다섯 분이나 오셨어",
+                "zh": "可能|kěnéng 是|shì 新年|xīnnián 的|de 关系，|guānxi， 今天|jīntiān 课上|kèshang 来了|láile 五位|wǔwèi 新|xīn 会员。|huìyuán。",
+                "distractors": ["走了|zǒule", "三位|sānwèi", "老|lǎo"]
+            },
+            {
+                "ko": "자 매트 위에 편하게 누워 보세요",
+                "zh": "好，|hǎo， 大家|dàjiā 舒服地|shūfude 躺在|tǎngzài 垫子上。|diànzishang。",
+                "distractors": ["坐在|zuòzài", "站在|zhànzài", "地上。|dìshang。"]
+            },
+            {
+                "ko": "숨을 깊게 들이마시고 천천히 내쉬세요",
+                "zh": "深深地|shēnshēnde 吸气，|xīqì， 再|zài 慢慢|mànmàn 呼气。|hūqì。",
+                "distractors": ["快快|kuàikuài", "憋气，|biēqì，", "浅浅地|qiǎnqiǎnde"]
+            },
+            {
+                "ko": "배에 힘 꽉 주세요",
+                "zh": "腹部|fùbù 用力|yònglì 收紧。|shōujǐn。",
+                "distractors": ["放松。|fàngsōng。", "腿部|tuǐbù", "休息|xiūxi"]
+            },
+            {
+                "ko": "다리가 덜덜 떨리는 거 정상이에요",
+                "zh": "腿|tuǐ 一直|yìzhí 发抖|fādǒu 是|shì 正常的。|zhèngchángde。",
+                "distractors": ["手|shǒu", "奇怪的。|qíguàide。", "停止|tíngzhǐ"]
+            },
+            {
+                "ko": "딱 열 개만 더 하고 끝낼게요",
+                "zh": "再|zài 做|zuò 十个|shíge 就|jiù 结束。|jiéshù。",
+                "distractors": ["开始。|kāishǐ。", "一百个|yìbǎige", "休息|xiūxi"]
+            },
+            {
+                "ko": "그때 맨 뒤에서 누가 코 고는 소리가 들렸어",
+                "zh": "这时|zhèshí 我|wǒ 听到|tīngdào 后面|hòumian 有人|yǒurén 在|zài 打呼噜。|dǎhūlu。",
+                "distractors": ["看到|kàndào", "前面|qiánmian", "唱歌。|chànggē。"]
+            },
+            {
+                "ko": "한 회원님이 스트레칭하다가 잠드신 거였어",
+                "zh": "原来|yuánlái 有|yǒu 一位|yíwèi 会员|huìyuán 拉伸|lāshēn 的时候|deshíhou 睡着了。|shuìzháole。",
+                "distractors": ["醒了。|xǐngle。", "跳舞|tiàowǔ", "两位|liǎngwèi"]
+            },
+            {
+                "ko": "다들 웃음을 참느라 자세가 다 무너졌어",
+                "zh": "大家|dàjiā 都|dōu 憋着|biēzhe 不笑，|búxiào， 结果|jiéguǒ 动作|dòngzuò 全|quán 乱了。|luànle。",
+                "distractors": ["哭，|kū，", "整齐了。|zhěngqíle。", "声音|shēngyīn"]
+            },
+            {
+                "ko": "그래도 첫날부터 이렇게 편안하면 그게 성공이라고 말씀드렸어",
+                "zh": "不过|búguò 我|wǒ 跟|gēn 他们|tāmen 说，|shuō， 第一天|dìyītiān 就|jiù 这么|zhème 放松|fàngsōng 就是|jiùshì 成功。|chénggōng。",
+                "distractors": ["失败。|shībài。", "最后|zuìhòu", "紧张|jǐnzhāng"]
+            }
+        ]
+    },
+    {
+        "title": "📜 지켜보다 / 잠깐 봐 주다 (帮忙盯着)",
+        "type": "문장반복",
+        "date": "2027-01-01",
+        "questions": [
+            {
+                "ko": "화장실 다녀오는 동안 내 가방 좀 봐 줄래?",
+                "zh": "我|wǒ 去|qù 洗手间，|xǐshǒujiān， 你|nǐ 能|néng 帮|bāng 我|wǒ 盯着|dīngzhe 包|bāo 吗？|ma？",
+                "distractors": ["拿着|názhe", "扔掉|rēngdiào", "手机|shǒujī"]
+            },
+            {
+                "ko": "냄비 좀 잘 보고 있어, 넘칠 수도 있으니까.",
+                "zh": "盯着|dīngzhe 点|diǎn 锅，|guō， 可能|kěnéng 会|huì 溢出来。|yìchūlái。",
+                "distractors": ["碗，|wǎn，", "忘了|wàngle", "凉下来。|liángxiàlái。"]
+            },
+            {
+                "ko": "우리 엄마가 주말 동안 내 강아지를 봐 주셨어.",
+                "zh": "周末|zhōumò 我|wǒ 妈|mā 帮|bāng 我|wǒ 盯着|dīngzhe 狗。|gǒu。",
+                "distractors": ["爸|bà", "猫。|māo。", "卖掉|màidiào"]
+            },
+            {
+                "ko": "나 요즘 비트코인 가격을 계속 지켜보고 있어.",
+                "zh": "我|wǒ 最近|zuìjìn 一直|yìzhí 盯着|dīngzhe 比特币|bǐtèbì 的|de 价格。|jiàgé。",
+                "distractors": ["从前|cóngqián", "颜色。|yánsè。", "忘了|wàngle"]
+            },
+            {
+                "ko": "새로 온 직원 좀 잘 봐 주세요.",
+                "zh": "请|qǐng 帮忙|bāngmáng 盯着|dīngzhe 新来的|xīnláide 员工。|yuángōng。",
+                "distractors": ["老|lǎo", "老板。|lǎobǎn。", "忘掉|wàngdiào"]
+            },
+            {
+                "ko": "내가 날씨 계속 확인할게.",
+                "zh": "天气|tiānqì 我|wǒ 会|huì 一直|yìzhí 盯着的。|dīngzhede。",
+                "distractors": ["你|nǐ", "不会|búhuì", "有时|yǒushí"]
+            },
+            {
+                "ko": "선생님이 시험 내내 우리를 지켜보셨어.",
+                "zh": "考试|kǎoshì 的时候|deshíhou 老师|lǎoshī 一直|yìzhí 盯着|dīngzhe 我们。|wǒmen。",
+                "distractors": ["学生|xuésheng", "下课|xiàkè", "他们。|tāmen。"]
+            },
+            {
+                "ko": "너 그 남자 좀 지켜보는 게 좋겠어.",
+                "zh": "你|nǐ 最好|zuìhǎo 盯着|dīngzhe 那个|nàge 男的。|nánde。",
+                "distractors": ["女的。|nǚde。", "最坏|zuìhuài", "这个|zhège"]
+            },
+            {
+                "ko": "애들 잠깐만 봐 줄 수 있어?",
+                "zh": "你|nǐ 能|néng 帮|bāng 我|wǒ 盯一下|dīngyíxià 孩子|háizi 吗？|ma？",
+                "distractors": ["大人|dàren", "骂一下|màyíxià", "他|tā"]
+            },
+            {
+                "ko": "가게 보는 사람이 아무도 없어서 그냥 기다렸어.",
+                "zh": "店里|diànli 没人|méirén 盯着，|dīngzhe， 我|wǒ 就|jiù 在|zài 那儿|nàr 等着。|děngzhe。",
+                "distractors": ["有人|yǒurén", "走了。|zǒule。", "家里|jiāli"]
+            }
+        ]
     }
 ]
